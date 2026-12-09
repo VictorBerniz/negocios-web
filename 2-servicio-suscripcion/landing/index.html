@@ -41,10 +41,12 @@ h1,h2,h3{font-family:var(--sans);color:#f1f3f7;margin:0;text-wrap:balance}
 h1{font-size:clamp(1.9rem,3.9vw,2.85rem);line-height:1.1;font-weight:600;letter-spacing:-.025em}
 h2{font-size:clamp(1.5rem,2.8vw,2.05rem);line-height:1.15;font-weight:600;letter-spacing:-.02em}
 h3{font-size:1.125rem;font-weight:600;letter-spacing:-.01em;line-height:1.3}
-p{margin:0}
+p{margin:0;text-wrap:pretty}
+a,button,summary{touch-action:manipulation}
+main:focus{outline:none}
 .mono,.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
 .etq{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);display:inline-flex;align-items:center;gap:10px}
-.punto{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none;animation:latido 2.4s ease-in-out infinite}
+.punto{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none;animation:latido 2.4s ease-in-out 3}
 @keyframes latido{0%,100%{opacity:1}50%{opacity:.35}}
 
 /* cabecera */
@@ -79,7 +81,7 @@ p{margin:0}
 .hero-dato b{color:var(--texto);font-weight:500}
 
 /* maqueta del informe */
-.maq{position:relative;border:1px solid var(--linea2);border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 30px 60px -30px rgba(3,6,12,.9),0 12px 30px -18px rgba(79,127,217,.25);overflow:hidden;animation:flota 9s ease-in-out infinite}
+.maq{position:relative;border:1px solid var(--linea2);border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 30px 60px -30px rgba(3,6,12,.9),0 12px 30px -18px rgba(79,127,217,.25);overflow:hidden;animation:flota 9s ease-in-out 2}
 @keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .maq-barra{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--linea);font-family:var(--mono);font-size:.74rem;color:var(--suave);flex-wrap:wrap}
 .maq-barra .pts{display:flex;gap:6px;margin-right:4px}
@@ -105,7 +107,7 @@ p{margin:0}
 .esq{display:grid;gap:9px;padding:6px 18px 16px;border-top:1px solid var(--linea);position:relative;overflow:hidden}
 .esq .sk{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding-top:9px}
 .esq .sk em{font-style:normal;font-family:var(--mono);font-size:.78rem;color:var(--tenue)}
-.esq .sk span{height:8px;border-radius:4px;background:var(--linea);animation:sk 2.8s ease-in-out infinite}
+.esq .sk span{height:8px;border-radius:4px;background:var(--linea);animation:sk 2.8s ease-in-out 3}
 .esq .sk:nth-child(2) span{width:82%;animation-delay:.3s}
 .esq .sk:nth-child(3) span{width:64%;animation-delay:.6s}
 .esq .sk:nth-child(4) span{width:74%;animation-delay:.9s}
@@ -113,7 +115,7 @@ p{margin:0}
 .esq .sk b i{width:14px;height:5px;border-radius:2px;background:var(--linea)}
 @keyframes sk{0%,100%{opacity:.5}50%{opacity:1}}
 .maq-pie{padding:12px 18px;border-top:1px solid var(--linea);font-family:var(--mono);font-size:.72rem;color:var(--tenue);line-height:1.5}
-.maq::after{content:"";position:absolute;left:0;right:0;top:0;height:60px;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(107,151,234,.07),transparent);animation:barrido 7s linear infinite;will-change:transform}
+.maq::after{content:"";position:absolute;left:0;right:0;top:0;height:60px;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(107,151,234,.07),transparent);animation:barrido 7s linear 2;will-change:transform}
 @keyframes barrido{0%{transform:translateY(-70px)}100%{transform:translateY(560px)}}
 
 /* secciones */
@@ -131,7 +133,7 @@ section{padding:88px 0;position:relative}
 .lista .n{font-family:var(--mono);font-size:.82rem;color:var(--acento);padding-top:4px}
 .lista h3{margin-bottom:8px}
 .lista p{color:var(--suave);max-width:58ch}
-.lista li{transition:background-color .3s}
+
 
 /* muestra en texto */
 .term{border:1px solid var(--linea2);border-radius:14px;background:#0b0e14;box-shadow:inset 0 1px 0 rgba(255,255,255,.05);overflow:hidden}
@@ -259,7 +261,7 @@ footer a{color:var(--acento)}
   </nav>
 </div></header>
 
-<main id="contenido">
+<main id="contenido" tabindex="-1">
 <section class="hero" style="padding-top:56px">
   <div class="c">
     <div>
@@ -284,7 +286,7 @@ footer a{color:var(--acento)}
           <div>
             <h3>Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO</h3>
             <p class="org">Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz</p>
-            <p class="datos"><span><span>Presupuesto sin IVA </span>6.500 €</span><span><span>Plazo </span>10/12/2026 15:00</span></p>
+            <p class="datos"><span><span>Presupuesto sin IVA </span>6.500&nbsp;€</span><span><span>Plazo </span>10/12/2026&nbsp;15:00</span></p>
             <div class="encaje"><span class="barras"><i class="on" style="--i:0"></i><i class="on" style="--i:1"></i><i class="on" style="--i:2"></i><i class="on" style="--i:3"></i><i style="--i:4"></i></span><span>4/5</span></div>
             <p class="por"><b>Por qué encaja:</b> CPV 50112000 dentro del sector; en Cádiz</p>
           </div>
@@ -325,7 +327,7 @@ footer a{color:var(--acento)}
       <div class="term-b" aria-hidden="true"><i></i><i></i><i></i><span>informe_lunes.txt</span></div>
 <pre><span class="p">1. [4/5]</span> <span class="t">Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO</span>
    <span class="k">Órgano:</span> Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz
-   <span class="k">Presupuesto sin IVA:</span> 6.500 € | <span class="k">Plazo de ofertas:</span> 10/12/2026 15:00
+   <span class="k">Presupuesto sin IVA:</span> 6.500&nbsp;€ | <span class="k">Plazo de ofertas:</span> 10/12/2026&nbsp;15:00
    <span class="k">Por qué encaja:</span> CPV 50112000 dentro del sector; en Cádiz
    <span class="k">Expediente oficial:</span> https://contrataciondelestado.es/…</pre>
     </div>
@@ -361,9 +363,9 @@ footer a{color:var(--acento)}
       <h2>Tarifa simple, sin permanencia.</h2>
     </div>
     <div class="bento">
-      <div class="cel grande rv"><div><p class="tipo">Mensual</p></div><div><p class="imp">29 €<small>/mes + IVA</small></p><p class="d">Un sector y zona. Sin permanencia.</p></div></div>
-      <div class="cel rv" style="--i:1"><p class="tipo">Anual</p><div><p class="imp">290 €<small>/año + IVA</small></p><p class="d">Dos meses gratis frente al mensual.</p></div></div>
-      <div class="cel rv" style="--i:2"><p class="tipo">Ampliación</p><div><p class="imp">+15 €<small>/mes + IVA</small></p><p class="d">Por cada sector o zona extra.</p></div></div>
+      <div class="cel grande rv"><div><p class="tipo">Mensual</p></div><div><p class="imp">29&nbsp;€<small>/mes + IVA</small></p><p class="d">Un sector y zona. Sin permanencia.</p></div></div>
+      <div class="cel rv" style="--i:1"><p class="tipo">Anual</p><div><p class="imp">290&nbsp;€<small>/año + IVA</small></p><p class="d">Dos meses gratis frente al mensual.</p></div></div>
+      <div class="cel rv" style="--i:2"><p class="tipo">Ampliación</p><div><p class="imp">+15&nbsp;€<small>/mes + IVA</small></p><p class="d">Por cada sector o zona extra.</p></div></div>
     </div>
     <p class="nota rv">Precios previstos, pueden cambiar antes del lanzamiento. Ahora no se puede contratar.</p>
   </div>

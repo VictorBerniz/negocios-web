@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagaplazo para asesorías: reclama las facturas de todos tus clientes desde un panel</title>
+<script>document.documentElement.classList.add("js")</script>
 <meta name="description" content="Panel multiempresa para asesorías y gestorías: avisos de pago escalonados por email a nombre de cada cliente tuyo. Holded, Quipu o CSV. Desde 39 € al mes + IVA por 10 empresas.">
+<meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f4ef">
 <!-- BORRADOR. No publicar con cobro hasta resolver los [PENDIENTE]: botones de pago, textos legales, datos del titular y revisión legal de plazo de baja/devolución (propuestas). Conectores Holded y Quipu sin probar con cuenta real. Interés de demora 2.º sem. 2026 verificado en BOE. Versión para despachos 9-dic-2026. -->
 <link rel="stylesheet" href="../../comun/fonts/fonts.css">
@@ -23,7 +25,9 @@
   --le-linea:var(--linea-f); --le-radio:14px; --le-fondo:var(--papel); --le-borde:#6b756e; --le-foco:var(--verde-osc); --le-acento:var(--verde);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+main:focus{outline:none}
+a,button,summary,input{touch-action:manipulation}
+html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--cuerpo);color:var(--texto);background:var(--base);line-height:1.6;font-size:17px;-webkit-tap-highlight-color:transparent}
 img,svg{max-width:100%}
 a{color:var(--verde-osc);text-underline-offset:3px}
@@ -92,10 +96,10 @@ nav.menu a.enlace:hover{background:var(--hundido);color:var(--tinta)}
 .panel tr.total td:last-child{padding-right:10px;border-radius:0 8px 8px 0}
 .panel tr.total td{padding-top:12px}
 .chip{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;padding:0 8px;border-radius:99px;background:var(--verde-tinte);color:var(--verde-osc);font-family:var(--mono);font-size:.78rem;font-weight:600}
-.sello{position:absolute;right:16px;top:-15px;display:flex;align-items:center;gap:8px;background:var(--tinta);color:#f1efe8;font-size:.78rem;font-weight:500;padding:8px 12px;border-radius:10px;box-shadow:0 14px 26px -14px rgba(20,30,25,.6);animation:flota 5s ease-in-out infinite}
+.sello{position:absolute;right:16px;top:-15px;display:flex;align-items:center;gap:8px;background:var(--tinta);color:#f1efe8;font-size:.78rem;font-weight:500;padding:8px 12px;border-radius:10px;box-shadow:0 14px 26px -14px rgba(20,30,25,.6);animation:flota 5s ease-in-out 3}
 .sello b{font-weight:600}
 .pulso{position:relative;width:8px;height:8px;border-radius:50%;background:#7ec2a7;flex:none}
-.pulso::after{content:"";position:absolute;inset:0;border-radius:50%;background:#7ec2a7;animation:pulso 2.2s ease-out infinite}
+.pulso::after{content:"";position:absolute;inset:0;border-radius:50%;background:#7ec2a7;animation:pulso 2.2s ease-out 4}
 .pulso.v{background:var(--verde)}.pulso.v::after{background:var(--verde)}
 @keyframes pulso{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
 @keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
@@ -106,7 +110,7 @@ nav.menu a.enlace:hover{background:var(--hundido);color:var(--tinta)}
 .tp i{width:16px;height:16px;border-radius:50%;background:var(--papel);border:1.5px solid var(--verde);position:relative}
 .tp.on{color:var(--verde-osc);font-weight:600}
 .tp.on i{background:var(--verde)}
-.tp.on i::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--verde);animation:pulso 2.4s ease-out infinite}
+.tp.on i::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--verde);animation:pulso 2.4s ease-out 4}
 /* linea de tiempo */
 .tiempo{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
 .tiempo li{position:relative;display:grid;grid-template-columns:28px 1fr;column-gap:14px;padding-bottom:20px}
@@ -115,7 +119,7 @@ nav.menu a.enlace:hover{background:var(--hundido);color:var(--tinta)}
 .tiempo li:last-child::before{display:none}
 .tiempo .nodo{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--verde);background:var(--papel);display:grid;place-items:center;font-family:var(--mono);font-size:.7rem;font-weight:600;color:var(--verde-osc);position:relative}
 .tiempo .nodo.activo{background:var(--verde);color:#fff}
-.tiempo .nodo.activo::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--verde);animation:pulso 2.4s ease-out infinite}
+.tiempo .nodo.activo::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--verde);animation:pulso 2.4s ease-out 4}
 .tiempo b{display:block;font-family:var(--sans);color:var(--tinta);font-size:.95rem;line-height:1.35;padding-top:3px}
 .tiempo small{display:block;color:var(--suave);font-size:.84rem;line-height:1.4}
 
@@ -222,7 +226,7 @@ footer{background:var(--tinta);color:#c3cbc4;padding:52px 0 32px;font-size:.92re
 footer a{color:#e6ece7}
 footer a:hover{color:#fff}
 footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px}
-footer h4{color:#fff;margin:0 0 12px;font-size:.92rem;font-family:var(--sans)}
+footer h3{color:#fff;margin:0 0 12px;font-size:.92rem;font-family:var(--sans)}
 footer ul{list-style:none;margin:0;padding:0}
 footer li{margin-bottom:8px}
 .pie{border-top:1px solid #34413a;margin-top:32px;padding-top:20px;font-size:.84rem;color:#a7b1aa}
@@ -285,7 +289,7 @@ footer li{margin-bottom:8px}
   <div class="contenedor barra">
     <a class="marca" href="#inicio" aria-label="Pagaplazo, inicio">
       <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="23" rx="7" stroke="#1f6a56" stroke-width="1.5"/><path d="M7 17.5V8.5M7 12h6.2a3.3 3.3 0 0 0 0-6.6H7" transform="translate(0 2.4)" stroke="#1f6a56" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.6" cy="18.4" r="1.6" fill="#1f6a56"/></svg>
-      <span style="color:var(--tinta)">Paga<span>plazo</span></span>
+      <span translate="no" style="color:var(--tinta)">Paga<span>plazo</span></span>
     </a>
     <nav class="menu" aria-label="Principal">
       <a class="enlace" href="#panel">Panel</a>
@@ -298,7 +302,7 @@ footer li{margin-bottom:8px}
   </div>
 </header>
 
-<main id="inicio">
+<main id="inicio" tabindex="-1">
 
 <section class="hero">
   <div class="contenedor hero-grid">
@@ -308,12 +312,12 @@ footer li{margin-bottom:8px}
       <p class="sub entra" style="--i:2">Pagaplazo manda avisos de pago educados por email a los deudores de cada cliente tuyo, a nombre de su empresa y con su enlace de pago. Tú lo ves todo en un panel y dejas de recordar facturas una a una. Nunca tocamos el dinero.</p>
       <div class="acciones entra" style="--i:3">
         <a class="boton" href="#lista-espera-0">Apuntarme a la lista de espera <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="boton sec" href="#planes">Ver planes desde 39 €/mes</a>
+        <a class="boton sec" href="#planes">Ver planes desde 39&nbsp;€/mes</a>
       </div>
       <ul class="garantias entra" style="--i:4">
         <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Holded, Quipu o CSV por cada empresa</li>
         <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Sin WhatsApp ni llamadas</li>
-        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Precios + IVA, 10 empresas por 39 €</li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Precios + IVA, 10 empresas por 39&nbsp;€</li>
       </ul>
     </div>
     <aside class="maqueta entra" style="--i:3" aria-label="Ejemplo del panel multiempresa">
@@ -323,10 +327,10 @@ footer li{margin-bottom:8px}
         <table class="panel">
           <thead><tr><th scope="col">Empresa</th><th scope="col" class="num">Pendiente</th><th scope="col" class="num">Vencido</th><th scope="col" class="num">Avisos</th></tr></thead>
           <tbody>
-            <tr><td>Panadería Uno SL</td><td class="num">4.250,00 €</td><td class="num venc">1.800,00 €</td><td class="num"><span class="chip">3</span></td></tr>
-            <tr><td>Taller Dos SL</td><td class="num">12.900,50 €</td><td class="num venc">5.120,00 €</td><td class="num"><span class="chip">5</span></td></tr>
-            <tr><td>Estudio Tres</td><td class="num">980,00 €</td><td class="num cero">0,00 €</td><td class="num"><span class="chip">1</span></td></tr>
-            <tr class="total"><td>Total del despacho</td><td class="num">18.130,50 €</td><td class="num">6.920,00 €</td><td class="num">9</td></tr>
+            <tr><td>Panadería Uno SL</td><td class="num">4.250,00&nbsp;€</td><td class="num venc">1.800,00&nbsp;€</td><td class="num"><span class="chip">3</span></td></tr>
+            <tr><td>Taller Dos SL</td><td class="num">12.900,50&nbsp;€</td><td class="num venc">5.120,00&nbsp;€</td><td class="num"><span class="chip">5</span></td></tr>
+            <tr><td>Estudio Tres</td><td class="num">980,00&nbsp;€</td><td class="num cero">0,00&nbsp;€</td><td class="num"><span class="chip">1</span></td></tr>
+            <tr class="total"><td>Total del despacho</td><td class="num">18.130,50&nbsp;€</td><td class="num">6.920,00&nbsp;€</td><td class="num">9</td></tr>
           </tbody>
         </table>
         </div>
@@ -415,7 +419,7 @@ footer li{margin-bottom:8px}
       <span class="etiqueta">Calculadora</span>
       <h2>Cuánto cuesta hoy reclamar a mano</h2>
       <p class="sub">Pon tus propios números: el cálculo es tuyo y orientativo. Te decimos qué plan encaja y cuánto te saldría por empresa.</p>
-      <p class="letra-pequena">Según el Observatorio de Morosidad de CEPYME, las pymes españolas tardaron de media 80,5 días en pagar en 2025, por encima del máximo legal de 60 días. Es una media y puede no reflejar a tus clientes. El interés de demora legal en operaciones comerciales es del 10,40 % anual en el segundo semestre de 2026 (<a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">Resolución de 30 de junio de 2026, BOE de 1 de julio</a>); además, la Ley 3/2004 prevé una indemnización mínima de 40 € por factura en cobro.</p>
+      <p class="letra-pequena">Según el Observatorio de Morosidad de CEPYME, las pymes españolas tardaron de media 80,5 días en pagar en 2025, por encima del máximo legal de 60 días. Es una media y puede no reflejar a tus clientes. El interés de demora legal en operaciones comerciales es del 10,40 % anual en el segundo semestre de 2026 (<a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">Resolución de 30 de junio de 2026, BOE de 1 de julio</a>); además, la Ley 3/2004 prevé una indemnización mínima de 40&nbsp;€ por factura en cobro.</p>
     </div>
     <div class="calc rv" style="--i:1">
       <div class="campos">
@@ -425,7 +429,7 @@ footer li{margin-bottom:8px}
         <div class="campo"><label for="hora">Lo que vale una hora de tu equipo (€)</label><input id="hora" name="hora" type="number" min="0" step="1" value="30" inputmode="decimal" autocomplete="off" aria-describedby="e-hora"><p class="err" id="e-hora" role="alert"></p></div>
       </div>
       <div class="resultado" aria-live="polite">
-        <div class="grande" id="horas">0 h al mes</div>
+        <div class="grande" id="horas">0&nbsp;h al mes</div>
         <p id="coste"></p>
         <p id="plan"></p>
       </div>
@@ -448,8 +452,8 @@ footer li{margin-bottom:8px}
           <p class="letra-pequena" style="margin:0">Para empezar con tus clientes con más impagos.</p>
         </div>
         <div>
-          <div class="precio">39 €<span>/mes + IVA</span></div>
-          <p class="porempresa">3,90 € por empresa con las 10 incluidas</p>
+          <div class="precio">39&nbsp;€<span>/mes + IVA</span></div>
+          <p class="porempresa">3,90&nbsp;€ por empresa con las 10 incluidas</p>
         </div>
         <ul>
           <li>Hasta 10 empresas</li>
@@ -469,8 +473,8 @@ footer li{margin-bottom:8px}
           <p class="letra-pequena" style="margin:0">Para despachos con cartera media.</p>
         </div>
         <div>
-          <div class="precio">69 €<span>/mes + IVA</span></div>
-          <p class="porempresa">2,30 € por empresa con las 30 incluidas</p>
+          <div class="precio">69&nbsp;€<span>/mes + IVA</span></div>
+          <p class="porempresa">2,30&nbsp;€ por empresa con las 30 incluidas</p>
         </div>
         <ul>
           <li>Hasta 30 empresas</li>
@@ -485,8 +489,8 @@ footer li{margin-bottom:8px}
           <p class="letra-pequena" style="margin:0">Para despachos con muchos clientes.</p>
         </div>
         <div>
-          <div class="precio">119 €<span>/mes + IVA</span></div>
-          <p class="porempresa">1,49 € por empresa con las 80 incluidas</p>
+          <div class="precio">119&nbsp;€<span>/mes + IVA</span></div>
+          <p class="porempresa">1,49&nbsp;€ por empresa con las 80 incluidas</p>
         </div>
         <ul>
           <li>Hasta 80 empresas</li>
@@ -519,7 +523,7 @@ footer li{margin-bottom:8px}
       <thead><tr><th scope="col">Opción</th><th scope="col">Pensada para</th><th scope="col">Lo que cambia</th></tr></thead>
       <tbody>
         <tr><td>AvisaFactura</td><td>Autónomos y micropymes</td><td>Una cuenta por negocio. <span class="pendiente">Precio y panel para despachos sin verificar (suposición).</span></td></tr>
-        <tr><td>Paymefy</td><td>Empresas medianas y grandes</td><td>Desde unos 79 €/mes por empresa según terceros, sin verificar.</td></tr>
+        <tr><td>Paymefy</td><td>Empresas medianas y grandes</td><td>Desde unos 79&nbsp;€/mes por empresa según terceros, sin verificar.</td></tr>
         <tr class="nosotros"><td>Pagaplazo</td><td>Asesorías y gestorías</td><td>Un panel y un precio para todas las empresas de tu cartera.</td></tr>
       </tbody>
     </table>
@@ -562,19 +566,19 @@ footer li{margin-bottom:8px}
   <div class="contenedor">
     <div class="cols">
       <div>
-        <strong style="color:#fff;font-size:1.1rem;font-family:var(--sans)">Pagaplazo</strong>
+        <strong translate="no" style="color:#fff;font-size:1.1rem;font-family:var(--sans)">Pagaplazo</strong>
         <p style="margin-top:8px">Avisos de pago por email para asesorías y gestorías.</p>
-        <p>Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></p>
+        <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></p>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h3>Legal</h3>
         <ul>
           <li><a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></li>
           <li>Las condiciones de contratación se publicarán antes de abrir las ventas.</li>
         </ul>
       </div>
       <div>
-        <h4>Producto</h4>
+        <h3>Producto</h3>
         <ul>
           <li><a href="#como">Cómo funciona</a></li>
           <li><a href="#planes">Planes</a></li>
@@ -612,12 +616,12 @@ document.documentElement.classList.add('js');
     return isFinite(v)&&v>0?v:0;}
   function calcular(){
     var e=num(el.emp), f=num(el.fac), h=e*f*num(el.min)/60, abiertas=e*f;
-    horas.textContent=dec.format(h)+' h al mes';
+    horas.textContent=dec.format(h)+'\u00a0h al mes';
     coste.textContent=h>0?'Son unos '+euro.format(h*num(el.hora))+' al mes en tiempo de tu equipo.':'';
     var elegido=null;
     for(var i=0;i<PLANES.length;i++){if(e<=PLANES[i].e&&abiertas<=PLANES[i].f){elegido=PLANES[i];break;}}
     if(e===0){plan.textContent='';}
-    else if(elegido){plan.textContent='Te encajaría el plan '+elegido.n+': '+elegido.p+' € al mes + IVA, unos '+euro2.format(elegido.p/e)+' por cada una de tus '+e+' empresas.';}
+    else if(elegido){plan.textContent='Te encajaría el plan '+elegido.n+': '+elegido.p+'\u00a0€ al mes + IVA, unos '+euro2.format(elegido.p/e)+' por cada una de tus '+e+' empresas.';}
     else{plan.textContent='Con ese volumen superas el plan Max (80 empresas o 4.000 facturas). Aún no hay un plan mayor.';}
   }
   ids.forEach(function(i){el[i].addEventListener('input',calcular);});

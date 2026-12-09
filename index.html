@@ -1,8 +1,264 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Landings</title><body>
-<ul>
-<li><a href="1-automatizacion-ia/registro-retributivo/">1-automatizacion-ia/registro-retributivo</a></li>
-<li><a href="2-servicio-suscripcion/landing/">2-servicio-suscripcion/landing</a></li>
-<li><a href="3-software-nicho/landing/">3-software-nicho/landing</a></li>
-<li><a href="4-newsletter-sector/landing/">4-newsletter-sector/landing</a></li>
-<li><a href="5-formacion-profesionales/landing/">5-formacion-profesionales/landing</a></li>
-</ul></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3f1ea">
+<title>Mis 5 negocios: vista previa</title>
+<meta name="description" content="Vista previa de cinco negocios en lista de espera. Todavía no se vende nada.">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="comun/fonts/fonts.css">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{
+  --papel:#f3f1ea;--tinta:#1f211e;--suave:#565a54;--linea:#d9d5c9;
+  --sans:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+p{margin:0}
+.salto{position:absolute;left:12px;top:-60px;background:var(--tinta);color:#fff;padding:12px 16px;border-radius:8px;z-index:20;text-decoration:none}
+.salto:focus{top:12px}
+.c{width:100%;max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* cabecera */
+.cab{padding:clamp(28px,5vw,56px) 0 clamp(36px,6vw,72px)}
+.marca{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em;margin-bottom:clamp(40px,8vw,96px)}
+.marca svg{width:26px;height:26px;flex:none}
+.cab-g{display:grid;gap:32px;grid-template-columns:1fr}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.08;font-weight:600;letter-spacing:-.03em;margin:0;max-width:18ch;text-wrap:balance}
+.intro{color:var(--suave);max-width:46ch;font-size:1.06rem}
+.aviso{border-top:1px solid var(--tinta);padding-top:14px;font-size:.95rem;max-width:52ch}
+.aviso strong{font-weight:600}
+@media(min-width:900px){.cab-g{grid-template-columns:1.5fr 1fr;gap:72px;align-items:end}}
+
+/* filas */
+.fila{--ac:#0e6a66;--fondo:#f3f1ea;--txt:#1f211e;--sua:#565a54;--lin:#d9d5c9;background:var(--fondo);color:var(--txt);border-top:1px solid var(--lin);padding:clamp(36px,6vw,72px) 0}
+.fila a{color:inherit}
+.f1{--ac:#0e6a66}
+.f2{--ac:#6b97ea;--fondo:#0f1218;--txt:#e4e7ed;--sua:#a3abba;--lin:#262d3b}
+.f3{--ac:#1f6a56;--fondo:#e9eee9;--lin:#cbd6cd}
+.f4{--ac:#9a5408;--fondo:#faf5e6;--lin:#e6dcc0}
+.f5{--ac:#a24a30;--fondo:#f3e6df;--lin:#e0cbc0}
+.fila .c{display:grid;gap:28px;grid-template-columns:1fr;align-items:start}
+.n{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(5rem,16vw,9.5rem);line-height:.8;color:var(--ac);letter-spacing:-.04em}
+.cuerpo h2{margin:0 0 10px;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.15;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+.desc{color:var(--sua);max-width:48ch}
+.precio{margin-top:18px;display:inline-block;font-family:var(--mono);font-size:.9rem;font-weight:500;color:var(--ac);border-bottom:1px solid var(--ac);padding-bottom:3px}
+.f1 .precio,.f4 .precio{color:var(--ac)}
+.enl{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.enl a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--lin);border-radius:999px;text-decoration:none;font-size:.95rem;transition:transform .2s var(--ease),background-color .2s,border-color .2s}
+.enl a:hover{transform:translateY(-1px);border-color:var(--ac)}
+.enl a:active{transform:scale(.98)}
+.enl .p{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:500}
+.f2 .enl .p{color:#0b0e14}
+.enl .p:hover{filter:brightness(1.08)}
+.enl svg{width:16px;height:16px;flex:none}
+.vis{border-top:1px solid var(--lin);padding-top:20px}
+.vis svg{display:block;width:100%;height:auto;max-width:340px}
+.vis .et{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--sua);margin-top:12px}
+.s-ac{stroke:var(--ac);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.f-ac{fill:var(--ac)}
+.s-lin{stroke:var(--lin);fill:none;stroke-width:1.5}
+.t-sv{font-family:var(--mono);font-size:11px;fill:var(--sua)}
+.t-ac{font-family:var(--mono);font-size:12px;fill:var(--ac);font-weight:600}
+
+@media(min-width:900px){
+  .fila .c{align-items:start;column-gap:clamp(24px,4vw,64px)}
+  .f1 .c{grid-template-columns:1fr 1.7fr 1fr}
+  .f2 .c{grid-template-columns:1.1fr 1.6fr .6fr}
+  .f2 .n{grid-column:3;grid-row:1}.f2 .cuerpo{grid-column:2;grid-row:1}.f2 .vis{grid-column:1;grid-row:1}
+  .f3 .c{grid-template-columns:.8fr 1.4fr 1fr;padding-left:clamp(48px,12vw,180px)}
+  .f4 .c{grid-template-columns:1.2fr 1fr 1.2fr}
+  .f4 .n{grid-column:2;grid-row:1;text-align:right}.f4 .cuerpo{grid-column:1;grid-row:1}.f4 .vis{grid-column:3;grid-row:1}
+  .f5 .c{grid-template-columns:1fr 1.6fr 1fr}
+  .vis{border-top:0;border-left:1px solid var(--lin);padding:0 0 0 clamp(20px,3vw,40px)}
+  .f2 .vis,.f4 .vis{padding:0 clamp(20px,3vw,40px) 0 0;border-left:0;border-right:1px solid var(--lin)}
+  .f4 .vis{padding:0 0 0 clamp(20px,3vw,40px);border-right:0;border-left:1px solid var(--lin)}
+}
+
+/* animaciones */
+@keyframes ent{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.cab .marca,.cab h1,.cab .intro,.cab .aviso{animation:ent .8s var(--ease) both}
+.cab h1{animation-delay:.08s}.cab .intro{animation-delay:.16s}.cab .aviso{animation-delay:.24s}
+.js .rev{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rev.ve{opacity:1;transform:none}
+.js .rev .cuerpo{transition-delay:.08s}
+@keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+.pulso{animation:pulso 2.6s ease-in-out infinite}
+@keyframes dib{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+.dib{stroke-dasharray:var(--l);animation:dib 1.6s var(--ease) both}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .js .rev{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+/* pie */
+.pie{padding:40px 0 56px;border-top:1px solid var(--tinta);font-size:.92rem;color:var(--suave)}
+.pie .c{display:grid;gap:10px}
+.pie a{color:var(--tinta)}
+</style>
+</head>
+<body>
+<a class="salto" href="#negocios">Saltar a los negocios</a>
+<header class="cab"><div class="c">
+  <div class="marca"><svg viewBox="0 0 26 26" aria-hidden="true"><g fill="none" stroke="#1f211e" stroke-width="1.5"><rect x="2" y="2" width="9" height="9" rx="1"/><rect x="15" y="2" width="9" height="9" rx="1"/><rect x="2" y="15" width="9" height="9" rx="1"/><rect x="15" y="15" width="9" height="9" rx="1" fill="#1f211e"/></g></svg>Mis 5 negocios</div>
+  <div class="cab-g">
+    <div><h1>Cinco negocios pequeños, cada uno con su lista de espera</h1></div>
+    <div style="display:grid;gap:22px">
+      <p class="intro">Cada fila es un producto con su página, su precio y sus guías. Mira el que te interese y apúntate para que te avisen del lanzamiento.</p>
+      <p class="aviso" role="note"><strong>Vista previa.</strong> Todavía no se vende nada. Los formularios de lista de espera aún no están activados.</p>
+    </div>
+  </div>
+</div></header>
+
+<main id="negocios">
+
+<section class="fila f1 rev" aria-labelledby="t1"><div class="c">
+  <p class="n" aria-hidden="true">1</p>
+  <div class="cuerpo">
+    <h2 id="t1">Registro retributivo fácil</h2>
+    <p class="desc">Calculadora del registro retributivo obligatorio (RDL 39/2026) para empresas: subes el Excel y obtienes las diferencias y los textos.</p>
+    <p class="precio">Desde 99&nbsp;€ al año + IVA</p>
+    <ul class="enl">
+      <li><a class="p" href="1-automatizacion-ia/registro-retributivo/index.html">Ver la calculadora <svg viewBox="0 0 16 16" aria-hidden="true"><path class="s-ac" style="stroke:currentColor" d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+      <li><a href="1-automatizacion-ia/registro-retributivo/guias/registro-retributivo-obligatorio.html">Guía: registro obligatorio</a></li>
+    </ul>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <svg viewBox="0 0 300 150">
+      <rect x="2" y="12" width="78" height="100" rx="3" class="s-lin"/>
+      <path class="s-lin" d="M2 38h78M2 64h78M2 90h78M41 12v100"/>
+      <path class="s-ac" d="M96 62h50M138 54l8 8-8 8"/>
+      <rect x="164" y="40" width="22" height="72" class="f-ac" opacity=".25"/>
+      <rect x="196" y="64" width="22" height="48" class="f-ac"/>
+      <path class="s-lin" d="M158 112h72"/>
+      <path class="s-ac pulso" d="M240 52v60M234 58l6-6 6 6"/>
+      <text x="2" y="136" class="t-sv">Excel</text><text x="164" y="136" class="t-sv">Diferencias</text>
+    </svg>
+    <p class="et">Excel, diferencias, textos</p>
+  </div>
+</div></section>
+
+<section class="fila f2 rev" aria-labelledby="t2"><div class="c">
+  <p class="n" aria-hidden="true">2</p>
+  <div class="cuerpo">
+    <h2 id="t2">Informe semanal de licitaciones</h2>
+    <p class="desc">Cada lunes las 10 licitaciones públicas de tu sector que merecen tu tiempo, puntuadas y con plazos.</p>
+    <p class="precio">29&nbsp;€ al mes</p>
+    <ul class="enl">
+      <li><a class="p" href="2-servicio-suscripcion/landing/index.html">Ver el informe <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+    </ul>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <svg viewBox="0 0 300 150">
+      <g class="f-ac">
+        <rect x="2" y="6" width="250" height="8" rx="2"/><rect x="2" y="20" width="224" height="8" rx="2" opacity=".9"/>
+        <rect x="2" y="34" width="200" height="8" rx="2" opacity=".8"/><rect x="2" y="48" width="176" height="8" rx="2" opacity=".7"/>
+        <rect x="2" y="62" width="150" height="8" rx="2" opacity=".6"/><rect x="2" y="76" width="128" height="8" rx="2" opacity=".5"/>
+        <rect x="2" y="90" width="104" height="8" rx="2" opacity=".4"/><rect x="2" y="104" width="84" height="8" rx="2" opacity=".3"/>
+        <rect x="2" y="118" width="62" height="8" rx="2" opacity=".22"/><rect x="2" y="132" width="44" height="8" rx="2" opacity=".15"/>
+      </g>
+      <circle cx="276" cy="10" r="4" class="f-ac pulso"/>
+    </svg>
+    <p class="et">Lunes: 10 puntuadas</p>
+  </div>
+</div></section>
+
+<section class="fila f3 rev" aria-labelledby="t3"><div class="c">
+  <p class="n" aria-hidden="true">3</p>
+  <div class="cuerpo">
+    <h2 id="t3">Pagaplazo</h2>
+    <p class="desc">Avisos de cobro por email para asesorías y gestorías, con panel multiempresa.</p>
+    <p class="precio">39, 69 o 119&nbsp;€ al mes + IVA</p>
+    <ul class="enl">
+      <li><a class="p" href="3-software-nicho/landing/index.html">Ver Pagaplazo <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+    </ul>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <svg viewBox="0 0 300 150">
+      <path class="s-lin" d="M2 128h296"/>
+      <rect x="10" y="88" width="70" height="40" class="f-ac" opacity=".35"/>
+      <rect x="110" y="58" width="70" height="70" class="f-ac" opacity=".65"/>
+      <rect x="210" y="16" width="70" height="112" class="f-ac"/>
+      <text x="22" y="82" class="t-ac">39 €</text><text x="122" y="52" class="t-ac">69 €</text><text x="218" y="10" class="t-ac">119 €</text>
+      <text x="10" y="144" class="t-sv">mes</text>
+    </svg>
+    <p class="et">Tres planes</p>
+  </div>
+</div></section>
+
+<section class="fila f4 rev" aria-labelledby="t4"><div class="c">
+  <p class="n" aria-hidden="true">4</p>
+  <div class="cuerpo">
+    <h2 id="t4">Vigía CAE</h2>
+    <p class="desc">Boletín para el sector de certificados de ahorro energético: alertas de cambios, análisis semanal y calendario de plazos.</p>
+    <p class="precio">49&nbsp;€ al mes o 490&nbsp;€ al año + IVA</p>
+    <ul class="enl">
+      <li><a class="p" href="4-newsletter-sector/landing/index.html">Ver el boletín <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+      <li><a href="4-newsletter-sector/articulos/index.html">10 artículos</a></li>
+    </ul>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <svg viewBox="0 0 300 150">
+      <path class="s-lin" d="M2 20h296M2 130h296"/>
+      <g class="s-lin"><path d="M2 20v110M52 20v110M102 20v110M152 20v110M202 20v110M252 20v110"/></g>
+      <path class="s-ac" d="M2 100h50l50-24 50 8 50-48 50 14 42-30"/>
+      <circle cx="294" cy="30" r="4" class="f-ac pulso"/>
+      <text x="6" y="146" class="t-sv">semanas</text>
+    </svg>
+    <p class="et">Alertas y plazos</p>
+  </div>
+</div></section>
+
+<section class="fila f5 rev" aria-labelledby="t5"><div class="c">
+  <p class="n" aria-hidden="true">5</p>
+  <div class="cuerpo">
+    <h2 id="t5">Ficha a Visita</h2>
+    <p class="desc">Curso grabado de IA para agencias inmobiliarias independientes.</p>
+    <p class="precio">97&nbsp;€ de lanzamiento, luego 147&nbsp;€ + IVA</p>
+    <ul class="enl">
+      <li><a class="p" href="5-formacion-profesionales/landing/index.html">Ver el curso <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+      <li><a href="5-formacion-profesionales/blog/index.html">Blog: 3 artículos</a></li>
+    </ul>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <svg viewBox="0 0 300 150">
+      <path class="s-ac" d="M10 70l40-34 40 34v50H10z"/>
+      <path class="s-ac" d="M38 120V92h24v28"/>
+      <path class="s-ac dib" style="--l:150" d="M100 96h110"/>
+      <path class="s-ac" d="M200 88l12 8-12 8"/>
+      <rect x="230" y="50" width="60" height="70" rx="3" class="s-lin"/>
+      <path class="s-ac" d="M242 86l8 8 16-18"/>
+      <text x="6" y="144" class="t-sv">Ficha</text><text x="236" y="144" class="t-sv">Visita</text>
+    </svg>
+    <p class="et">De la ficha a la visita</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer class="pie"><div class="c">
+  <p>Titular: Victor Berniz Mansilla, <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>.</p>
+  <p><a href="comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>. Sin cookies propias ni analítica.</p>
+</div></footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll(".rev");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("ve")});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("ve");io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

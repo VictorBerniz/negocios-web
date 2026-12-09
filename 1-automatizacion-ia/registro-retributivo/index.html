@@ -6,6 +6,7 @@
 <title>Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €</title>
 <meta name="description" content="Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.">
 <meta name="theme-color" content="#f3f5f7">
+<meta name="color-scheme" content="light">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
 <link rel="stylesheet" href="../../comun/fonts/fonts.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -21,7 +22,8 @@
   --le-linea:var(--linea);--le-radio:10px;--le-fondo:var(--blanco);--le-borde:#6a7785;--le-foco:var(--acento);--le-acento:var(--acento);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:light;scroll-padding-top:76px}
+a,button,summary,input,select,textarea,label{touch-action:manipulation}
 body{margin:0;font:400 16.5px/1.6 var(--sans);color:var(--tinta);background:var(--papel);overflow-x:hidden;-webkit-tap-highlight-color:rgba(14,106,102,.15)}
 h1,h2,h3{font-family:var(--sans);text-wrap:balance}
 p{text-wrap:pretty}
@@ -316,17 +318,17 @@ footer p{margin:0 0 8px;max-width:62em}
     <div class="doc-barra" aria-hidden="true"><i></i><i></i><i></i><span>registro-retributivo · informe de ejemplo</span></div>
     <div class="doc-cab">
       <div><b>Retribución total, media anual</b><small>60 personas (datos inventados). Diferencia sobre el sexo que cobra menos.</small></div>
-      <div class="seg" role="group" aria-label="Umbral aplicado a los mismos datos"><button type="button" aria-pressed="true" data-u="25">25 %</button><button type="button" aria-pressed="false" data-u="5">5 %</button></div>
+      <div class="seg" role="group" aria-label="Umbral aplicado a los mismos datos"><button type="button" aria-pressed="true" data-u="25">25&nbsp;%</button><button type="button" aria-pressed="false" data-u="5">5&nbsp;%</button></div>
     </div>
     <div class="doc-cuerpo">
       <div class="scan" aria-hidden="true"></div>
       <table class="reg">
         <thead><tr><th scope="col">Grupo</th><th scope="col">M</th><th scope="col">H</th><th scope="col">Diferencia</th></tr></thead>
         <tbody>
-          <tr data-d="96.6" style="--i:0"><td>Dirección</td><td>26.837 €</td><td>52.751 €</td><td><div class="dif"><div class="dif-v"><span>96,6 %</span><span class="chip"></span></div><div class="pista" style="--w:.97" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
-          <tr data-d="33.9" style="--i:1"><td>Comercial</td><td>19.559 €</td><td>26.194 €</td><td><div class="dif"><div class="dif-v"><span>33,9 %</span><span class="chip"></span></div><div class="pista" style="--w:.34" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
-          <tr data-d="15.2" style="--i:2"><td>Técnico</td><td>28.054 €</td><td>32.330 €</td><td><div class="dif"><div class="dif-v"><span>15,2 %</span><span class="chip"></span></div><div class="pista" style="--w:.15" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
-          <tr data-d="12.6" style="--i:3"><td>Administración</td><td>19.595 €</td><td>22.054 €</td><td><div class="dif"><div class="dif-v"><span>12,6 %</span><span class="chip"></span></div><div class="pista" style="--w:.13" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
+          <tr data-d="96.6" style="--i:0"><td>Dirección</td><td>26.837&nbsp;€</td><td>52.751&nbsp;€</td><td><div class="dif"><div class="dif-v"><span>96,6&nbsp;%</span><span class="chip"></span></div><div class="pista" style="--w:.97" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
+          <tr data-d="33.9" style="--i:1"><td>Comercial</td><td>19.559&nbsp;€</td><td>26.194&nbsp;€</td><td><div class="dif"><div class="dif-v"><span>33,9&nbsp;%</span><span class="chip"></span></div><div class="pista" style="--w:.34" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
+          <tr data-d="15.2" style="--i:2"><td>Técnico</td><td>28.054&nbsp;€</td><td>32.330&nbsp;€</td><td><div class="dif"><div class="dif-v"><span>15,2&nbsp;%</span><span class="chip"></span></div><div class="pista" style="--w:.15" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
+          <tr data-d="12.6" style="--i:3"><td>Administración</td><td>19.595&nbsp;€</td><td>22.054&nbsp;€</td><td><div class="dif"><div class="dif-v"><span>12,6&nbsp;%</span><span class="chip"></span></div><div class="pista" style="--w:.13" aria-hidden="true"><b></b><u class="u25"></u><u class="u5"></u></div></div></td></tr>
         </tbody>
       </table>
     </div>
@@ -342,7 +344,7 @@ footer p{margin:0 0 8px;max-width:62em}
   </div>
   <ul class="leyes">
     <li class="rv" style="--i:0"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="3"/><path d="M10 11h12M10 16h12M10 21h7"/></svg><div><h3>Registro de toda la plantilla</h3><p>Media y mediana, anual y por hora, por sexo y por grupo, categoría o puesto, con salario base y cada complemento por separado. Se conserva cuatro años y se consulta a la representación de la plantilla con diez días de antelación (art. 5 RD 902/2020).</p></div></li>
-    <li class="rv" style="--i:1"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22M8 9h16M8 9l-4 9a4 4 0 0 0 8 0zM24 9l-4 9a4 4 0 0 0 8 0z"/></svg><div><h3>Justificar diferencias</h3><p>Con 50 o más personas, si el promedio de un sexo supera al del otro en un <span class="mono">25 %</span> o más, hay que justificarlo en el registro. Con 100 o más, el umbral baja al <span class="mono">5 %</span> (art. 28.3 Estatuto de los Trabajadores).</p></div></li>
+    <li class="rv" style="--i:1"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22M8 9h16M8 9l-4 9a4 4 0 0 0 8 0zM24 9l-4 9a4 4 0 0 0 8 0z"/></svg><div><h3>Justificar diferencias</h3><p>Con 50 o más personas, si el promedio de un sexo supera al del otro en un <span class="mono">25&nbsp;%</span> o más, hay que justificarlo en el registro. Con 100 o más, el umbral baja al <span class="mono">5&nbsp;%</span> (art. 28.3 Estatuto de los Trabajadores).</p></div></li>
     <li class="rv" style="--i:2"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="m5 10 11 8 11-8"/></svg><div><h3>Responder a cada persona</h3><p>Quien lo pida por escrito recibe su retribución y las medias de su grupo por sexo, en un máximo de dos meses (art. 10 RD 902/2020).</p></div></li>
     <li class="rv" style="--i:3"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 28V5M7 6h15l-3 5 3 5H7"/></svg><div><h3>Sanciones</h3><p>No tener el registro o no informar pasa a ser infracción grave y puede ser causa de resolución de contratos públicos (disposiciones finales primera y segunda del RDL).</p></div></li>
   </ul>
@@ -386,14 +388,14 @@ footer p{margin:0 0 8px;max-width:62em}
 
 <section id="precios" class="precios"><div class="w">
   <div class="rv"><span class="kicker">Tarifas</span><h2>Precios</h2>
-  <p class="sub">Un pago al año, por año natural de registro, más IVA. Sin cuotas mensuales. Renovación anual al 60 %, con aviso por correo antes del cobro y cancelación en un clic.</p></div>
+  <p class="sub">Un pago al año, por año natural de registro, más IVA. Sin cuotas mensuales. Renovación anual al 60&nbsp;%, con aviso por correo antes del cobro y cancelación en un clic.</p></div>
   <div class="tarifas">
-    <div class="tarifa rv"><h3>Hasta 49 personas</h3><div class="precio">99 €<small> + IVA</small></div><p>Registro completo, brechas y textos. Desde el segundo año, 59 € + IVA.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
-    <div class="tarifa rv"><h3>50 a 99 personas</h3><div class="precio">199 €<small> + IVA</small></div><p>Con umbral del 25 % y datos del artículo 11. Desde el segundo año, 119 € + IVA.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
-    <div class="tarifa rv"><h3>100 a 249 personas</h3><div class="precio">349 €<small> + IVA</small></div><p>Con umbral del 5 % y justificación por grupo. Desde el segundo año, 209 € + IVA.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
-    <div class="tarifa suelta rv"><h3>Respuesta suelta</h3><div class="precio">29 €<small> + IVA</small></div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="tarifa rv"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€<small> + IVA</small></div><p>Registro completo, brechas y textos. Desde el segundo año, 59&nbsp;€ + IVA.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="tarifa rv"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€<small> + IVA</small></div><p>Con umbral del 25&nbsp;% y datos del artículo 11. Desde el segundo año, 119&nbsp;€ + IVA.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="tarifa rv"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€<small> + IVA</small></div><p>Con umbral del 5&nbsp;% y justificación por grupo. Desde el segundo año, 209&nbsp;€ + IVA.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="tarifa suelta rv"><h3>Respuesta suelta</h3><div class="precio">29&nbsp;€<small> + IVA</small></div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
   </div>
-  <p class="nota nota-precios rv">El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos. El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790 € más IVA por un trabajo equivalente (fuente: me4equality.com). Existen plantillas gratuitas, incluida la del Ministerio de Trabajo, pero no calculan por ti ni redactan las justificaciones.</p>
+  <p class="nota nota-precios rv">El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos. El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ más IVA por un trabajo equivalente (fuente: me4equality.com). Existen plantillas gratuitas, incluida la del Ministerio de Trabajo, pero no calculan por ti ni redactan las justificaciones.</p>
 </div></section>
 
 <section id="lista"><div class="w dos">
@@ -423,7 +425,7 @@ footer p{margin:0 0 8px;max-width:62em}
   <details><summary>¿Cuándo hay que informar de la brecha a la Comisión?</summary><p>Según la disposición transitoria segunda, antes del 8 de junio de 2027 las empresas de 150 o más personas, y antes del 8 de junio de 2031 las de 50 a 149. La calculadora genera los indicadores del artículo 11 (brechas, complementos, cuartiles) para que los tengas a mano.</p></details>
   <details><summary>¿Puedo guardar el informe en PDF?</summary><p>Sí. Desde el informe, pulsa «Imprimir o guardar en PDF» y elige «Guardar como PDF» en el diálogo de tu navegador. El formato de impresión está preparado para A4.</p></details>
   </div>
-  <p class="nota rv" style="margin-top:28px">Más detalle en las guías: <a href="guias/registro-retributivo-obligatorio.html">registro retributivo obligatorio</a>, <a href="guias/umbral-25-5-diferencia-retributiva.html">umbral del 25 % y del 5 %</a> y <a href="guias/plazos-informe-brecha-y-respuestas.html">plazos y respuestas</a>.</p>
+  <p class="nota rv" style="margin-top:28px">Más detalle en las guías: <a href="guias/registro-retributivo-obligatorio.html">registro retributivo obligatorio</a>, <a href="guias/umbral-25-5-diferencia-retributiva.html">umbral del 25&nbsp;% y del 5&nbsp;%</a> y <a href="guias/plazos-informe-brecha-y-respuestas.html">plazos y respuestas</a>.</p>
 </div></section>
 </main>
 
