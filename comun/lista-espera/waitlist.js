@@ -17,8 +17,8 @@
     ".le input[type=email],.le select{display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--le-borde,currentColor);border-radius:0;background:var(--le-campo,#fff);color:var(--le-tinta,#111);font-size:16px;box-shadow:none;-webkit-appearance:none;appearance:none}" +
     ".le select{background-image:none;padding-right:12px}" +
     ".le input[type=email]:focus-visible,.le select:focus-visible,.le button:focus-visible,.le input[type=checkbox]:focus-visible{outline:3px solid var(--le-foco,#2563eb);outline-offset:2px}" +
-    ".le .le-chk{display:flex;gap:12px;align-items:flex-start;margin:16px 0;font-size:.85em;line-height:1.45}" +
-    ".le .le-chk input{flex:none;width:22px;height:22px;margin:1px 0 0;border-radius:0}" +
+    ".le .le-chk{display:flex;gap:0;align-items:flex-start;margin:10px 0;font-size:.85em;line-height:1.45}" +
+    ".le .le-chk input{flex:none;width:44px;height:44px;margin:0;border-radius:0;accent-color:var(--le-acento,#16160f)}.le .le-chk label{display:block;min-height:44px;padding:8px 0 8px 4px;box-sizing:border-box;cursor:pointer}" +
     ".le button{display:block;width:100%;min-height:52px;padding:12px 18px;border:1px solid var(--le-acento,#16160f);border-radius:0;box-shadow:none;background:var(--le-acento,#16160f);color:var(--le-sobre,#fff);font-weight:700;font-size:1em;text-align:left;cursor:pointer;touch-action:manipulation}" +
     ".le button:not([disabled]):hover{background:var(--le-fondo,#fff);color:var(--le-acento,#16160f)}" +
     ".le button[disabled]{opacity:.55;cursor:not-allowed}" +
