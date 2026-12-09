@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigía CAE | Boletín de normativa y plazos de los Certificados de Ahorro Energético</title>
+<meta name="description" content="Boletín de pago sobre Certificados de Ahorro Energético (CAE) en España. Alertas el mismo día de publicación, plazos con fuente oficial y datos comprobados contra el texto original.">
+<style>
+  :root{
+    --tinta:#14231f; --verde:#1f5c4a; --verde-osc:#16423a; --crema:#f6f3ec; --papel:#ffffff;
+    --gris:#5b6663; --linea:#d9d5c9; --aviso:#8a5a00; --aviso-bg:#fbf1d9;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.6 Georgia,"Times New Roman",serif;color:var(--tinta);background:var(--crema)}
+  h1,h2,h3,.sans,button,input,nav,.btn,.etiqueta{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--verde)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.top{background:var(--papel);border-bottom:1px solid var(--linea)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font:700 20px/1 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--verde-osc);text-decoration:none;letter-spacing:.2px}
+  .logo span{color:var(--tinta);font-weight:500}
+  nav a{margin-left:20px;font-size:15px;text-decoration:none;color:var(--gris)}
+  nav a:hover{color:var(--verde)}
+  .hero{padding:64px 0 48px}
+  .hero h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 18px;max-width:760px;color:var(--verde-osc)}
+  .hero p.lead{font-size:20px;max-width:700px;color:#2d3b37;margin:0 0 28px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:6px;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:0;cursor:pointer}
+  .btn:hover{background:var(--verde-osc)}
+  .btn.sec{background:transparent;color:var(--verde);border:1.5px solid var(--verde)}
+  .btn.sec:hover{background:#e6efe9}
+  .btn[disabled],.btn.pend{background:#e9e5d8;color:#4a4a44;border:1.5px dashed #9b9684;cursor:not-allowed}
+  .hero .acciones{display:flex;gap:12px;flex-wrap:wrap}
+  section{padding:48px 0;border-top:1px solid var(--linea)}
+  section h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 8px;color:var(--verde-osc)}
+  section p.intro{color:var(--gris);margin:0 0 28px;max-width:720px}
+  .rejilla{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .tarjeta{background:var(--papel);border:1px solid var(--linea);border-radius:8px;padding:22px}
+  .tarjeta h3{margin:0 0 8px;font-size:18px}
+  .tarjeta p{margin:0;font-size:16px}
+  .tarjeta ul{margin:8px 0 0;padding-left:20px;font-size:16px}
+  table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linea);font-size:16px}
+  th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--linea);vertical-align:top}
+  th{font-family:-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;background:#efece2}
+  .scroll{overflow-x:auto}
+  .muestra{background:var(--papel);border:1px solid var(--linea);border-left:5px solid var(--verde);border-radius:6px;padding:26px 28px;max-width:820px}
+  .muestra .etiqueta{display:inline-block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--gris);margin-bottom:10px}
+  .muestra h3{margin:0 0 12px;font-size:22px}
+  .muestra h4{font-family:-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;margin:18px 0 6px;color:var(--verde-osc)}
+  .muestra p{margin:0 0 10px;font-size:16px}
+  .muestra ul{margin:0 0 10px;padding-left:20px;font-size:16px}
+  .muestra .nota{font-size:14px;color:var(--gris);border-top:1px solid var(--linea);padding-top:12px;margin-top:16px}
+  .planes{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:stretch}
+  .plan{background:var(--papel);border:1px solid var(--linea);border-radius:8px;padding:26px;display:flex;flex-direction:column}
+  .plan.dest{border:2px solid var(--verde);position:relative}
+  .plan .cinta{position:absolute;top:-13px;left:20px;background:var(--verde);color:#fff;font:600 12px/1 -apple-system,sans-serif;padding:6px 10px;border-radius:4px;letter-spacing:.5px}
+  .plan h3{margin:0 0 4px;font-size:19px}
+  .plan .precio{font:700 34px/1.1 -apple-system,"Segoe UI",Roboto,sans-serif;margin:8px 0 2px;color:var(--verde-osc)}
+  .plan .precio small{font-size:15px;font-weight:500;color:var(--gris)}
+  .plan .iva{font:14px/1.4 -apple-system,sans-serif;color:var(--gris);margin-bottom:14px}
+  .plan ul{padding-left:20px;margin:0 0 22px;font-size:16px;flex:1}
+  .plan .btn{text-align:center}
+  details{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:14px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font:600 16px/1.4 -apple-system,sans-serif}
+  details p{margin:10px 0 0;font-size:16px}
+  form.gratis{display:flex;gap:10px;flex-wrap:wrap;max-width:560px}
+  form.gratis input[type=email]{flex:1 1 240px;padding:13px 14px;font-size:16px;border:1.5px solid #9b9684;border-radius:6px;background:#fff}
+  .pend-marca{display:inline-block;margin-top:10px;font:600 13px/1 -apple-system,sans-serif;color:var(--aviso);background:var(--aviso-bg);padding:6px 9px;border-radius:4px}
+  .legal{background:var(--aviso-bg);border:1px solid #e3cf9b;border-radius:6px;padding:18px 20px;font-size:15px;color:#4a3a10}
+  footer{background:var(--verde-osc);color:#d7e5df;padding:36px 0;font-size:14px}
+  footer a{color:#fff}
+  footer p{margin:0 0 8px;max-width:820px}
+  :focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+  @media (max-width:640px){
+    body{font-size:16px}
+    nav{display:none}
+    .hero{padding:40px 0 32px}
+    .muestra{padding:20px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Vigía <span>CAE</span></a>
+    <nav aria-label="Principal">
+      <a href="#recibes">Qué recibes</a>
+      <a href="#muestra">Muestra</a>
+      <a href="#planes">Planes</a>
+      <a href="articulos/">Artículos</a>
+      <a href="#gratis">Lista de espera</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>Lo que cambia en los Certificados de Ahorro Energético, con su fuente oficial y el mismo día</h1>
+    <p class="lead">Vigía CAE es un boletín de pago para quien tramita, verifica o vende CAE en España. Te contamos qué ha cambiado, desde cuándo, a quién afecta y dónde está en el BOE. Cada cifra y cada fecha se comprueba contra el texto original antes de enviarse.</p>
+    <div class="acciones">
+      <a class="btn" href="#planes">Ver planes</a>
+      <a class="btn sec" href="#muestra">Leer un extracto</a>
+    </div>
+  </div>
+
+  <section id="recibes">
+    <h2>Qué recibes</h2>
+    <p class="intro">Tres cosas, siempre con enlace a la fuente oficial y con lo que es dato separado de lo que es opinión.</p>
+    <div class="rejilla">
+      <div class="tarjeta">
+        <h3>Alertas cuando hay un cambio</h3>
+        <p>Cuando se publica una disposición con efectos para el sector, te llega una alerta con: qué es, qué cambia, desde cuándo, a quién afecta y qué conviene revisar. El objetivo es enviarla el mismo día laborable de la publicación.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Análisis semanal</h3>
+        <p>Cada lunes, un resumen ordenado: novedades de la semana, lo que está en tramitación, un calendario de plazos y las cifras oficiales actualizadas.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Fichas, plazos y cifras</h3>
+        <p>Seguimiento de las fichas del catálogo y de sus cambios, de los periodos transitorios y de los datos que publican el MITECO y otros organismos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="para-quien">
+    <h2>Para quién es</h2>
+    <p class="intro">Para quien trabaja con expedientes y plazos de CAE y no quiere leer cada día el BOE ni las páginas del Ministerio.</p>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>Sujetos delegados e intermediarios</h3><p>Cada cambio de ficha o de procedimiento toca expedientes abiertos.</p></div>
+      <div class="tarjeta"><h3>Empresas de servicios energéticos e ingenierías</h3><p>Necesitan saber qué versión de una ficha se aplica a cada actuación.</p></div>
+      <div class="tarjeta"><h3>Verificadores</h3><p>Trabajan contra la versión exacta de cada ficha y su régimen transitorio.</p></div>
+      <div class="tarjeta"><h3>Comercializadoras y sujetos obligados</h3><p>Siguen la orden de obligaciones, las aportaciones al Fondo Nacional de Eficiencia Energética y la plataforma electrónica.</p></div>
+      <div class="tarjeta"><h3>Instaladoras</h3><p>Las que facturan actuaciones con CAE y necesitan saber desde cuándo vale cada cambio.</p></div>
+    </div>
+  </section>
+
+  <section id="diferencia">
+    <h2>En qué se diferencia de los blogs gratis</h2>
+    <p class="intro">Hay buen contenido gratuito sobre CAE. Lo que suele contar es que algo ha cambiado. Esto es lo que añadimos.</p>
+    <div class="scroll">
+    <table>
+      <thead><tr><th></th><th>Blogs y noticias gratis</th><th>Vigía CAE</th></tr></thead>
+      <tbody>
+        <tr><td>Cuándo llega</td><td>Cuando el autor escribe</td><td>Alerta el mismo día laborable de publicación, como objetivo</td></tr>
+        <tr><td>Qué cuentan</td><td>Que hay una novedad</td><td>Desde cuándo, hasta cuándo, a quién afecta y qué revisar</td></tr>
+        <tr><td>Fuente</td><td>A veces</td><td>Siempre, con enlace al texto oficial</td></tr>
+        <tr><td>Datos</td><td>Sin comprobación indicada</td><td>Cada cifra y fecha se comprueba contra la fuente antes del envío. Si falla una, el número no sale</td></tr>
+        <tr><td>Opinión</td><td>Mezclada con los datos</td><td>Separada en un bloque marcado "Nuestra lectura"</td></tr>
+        <tr><td>Plazos</td><td>Dispersos</td><td>Calendario único, con cálculos propios etiquetados como tales</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section id="muestra">
+    <h2>Un extracto del número de muestra</h2>
+    <p class="intro">Fragmento del análisis semanal n.º 0 del 9 de diciembre de 2026, tal como se redacta. No es un número enviado a suscriptores.</p>
+    <article class="muestra">
+      <span class="etiqueta">Extracto, número de muestra</span>
+      <h3>Cambios en las fichas con multiplicador de la bomba de calor</h3>
+      <p><strong>Qué es:</strong> Resolución de 27 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, que modifica la de 3 de noviembre sobre los coeficientes de corrección con factor multiplicador. BOE núm. 300, de 3 de diciembre de 2026. Surte efectos desde su publicación.</p>
+      <p><strong>Fuente oficial:</strong> <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25446" rel="noopener">BOE-A-2026-25446</a></p>
+      <h4>Qué cambia, según el texto</h4>
+      <ul>
+        <li>La bomba de calor sigue siendo hidrónica (aire-agua, agua-agua o tierra-agua), pero ya no tiene que cubrir "completamente" la calefacción y el agua caliente sanitaria. Basta con que cubra la demanda de calefacción y/o de ACS (ficha RES060_FM).</li>
+        <li>Se eliminan las exclusiones para la zona climática α.</li>
+        <li>Periodo transitorio de tres meses, a contar desde el día siguiente al de la publicación.</li>
+      </ul>
+      <h4>Fecha límite del transitorio (cálculo propio)</h4>
+      <p>Publicado el 3 de diciembre, el plazo empieza el 4 de diciembre y terminaría hacia el 3 de marzo de 2027. La resolución no da la fecha exacta, así que conviene confirmarla antes de usarla en un expediente.</p>
+      <h4>En tramitación</h4>
+      <p>La reforma del Real Decreto 36/2023 que introduciría subastas de ahorro es solo un proyecto de real decreto: no está publicada en el BOE y no hay convocatoria de ninguna subasta.</p>
+      <p class="nota">Cada dato del número se comprobó contra el texto de la fuente enlazada el 9 de diciembre de 2026. Los cálculos propios y la opinión van marcados como tales.</p>
+    </article>
+  </section>
+
+  <section id="planes">
+    <h2>Planes</h2>
+    <p class="intro">Se paga desde el primer día. No hay prueba gratis ni número de regalo del boletín de pago. Todos los precios se muestran sin IVA, que se añade en el pago. Factura con los datos fiscales que indiques.</p>
+    <div class="planes">
+      <div class="plan">
+        <h3>Individual mensual</h3>
+        <div class="precio">49 € <small>/ mes</small></div>
+        <div class="iva">+ IVA. Una persona.</div>
+        <ul>
+          <li>Alertas de cambios</li>
+          <li>Análisis semanal</li>
+          <li>Calendario de plazos y fichas</li>
+          <li>Baja desde el enlace de cualquier correo</li>
+        </ul>
+        <a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a>
+      </div>
+      <div class="plan dest">
+        <span class="cinta">PLAN ANUAL</span>
+        <h3>Individual anual</h3>
+        <div class="precio">490 € <small>/ año</small></div>
+        <div class="iva">+ IVA. Una persona. 98 € menos que doce meses a 49 €.</div>
+        <ul>
+          <li>Todo lo del plan mensual</li>
+          <li>Un solo pago al año</li>
+        </ul>
+        <a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a>
+      </div>
+      <div class="plan">
+        <h3>Empresa</h3>
+        <div class="precio">990 € <small>/ año</small></div>
+        <div class="iva">+ IVA. Hasta 5 personas de la misma empresa.</div>
+        <ul>
+          <li>Todo lo del plan individual</li>
+          <li>Acceso para 5 correos</li>
+          <li>Pago anual</li>
+        </ul>
+        <a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="gratis">
+    <h2>Lista de espera</h2>
+    <p class="intro">Resumen CAE quincenal: titulares y una línea por cada novedad de las dos últimas semanas, con enlace a la fuente oficial. No incluye el análisis de impacto, el calendario de plazos ni el seguimiento de fichas, que son del boletín de pago. Te llega un correo de confirmación y puedes darte de baja en cada envío.</p>
+    <div data-lista-espera data-negocio="vigia-cae" data-producto="Vigía CAE" data-titulo="Lista de espera de Vigía CAE" data-detalle="Aún no se vende. Apúntate y te avisamos cuando abramos las suscripciones, con los precios de arriba. No se cobra nada ahora."></div>
+  </section>
+
+  <section id="preguntas">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Hay prueba gratuita del boletín de pago?</summary><p>No. El boletín de pago se cobra desde el primer día. Para conocer el estilo puedes leer el extracto de esta página y suscribirte al boletín gratis quincenal.</p></details>
+    <details><summary>¿Cómo se comprueban los datos?</summary><p>Antes de cada envío, un proceso automático comprueba que cada cifra y cada fecha del texto aparece literalmente en la fuente enlazada. Si una comprobación falla, el número no se envía y se corrige.</p></details>
+    <details><summary>¿Hablan de las subastas de ahorro del MITECO?</summary><p>Sí, como lo que son hoy: un proyecto de real decreto en tramitación. Las seguiremos y te avisaremos si se publican en el BOE.</p></details>
+    <details><summary>¿Cómo me doy de baja?</summary><p>Desde el enlace de baja de cualquier correo. Surte efecto al terminar el periodo ya pagado.</p></details>
+    <details><summary>¿Se emite factura?</summary><p>Sí, con los datos fiscales que indiques al pagar. Los precios mostrados no incluyen IVA.</p></details>
+  </section>
+
+  <section id="aviso">
+    <div class="legal">
+      <strong>Aviso.</strong> Este boletín es informativo. No constituye asesoramiento jurídico, fiscal, técnico ni financiero, ni sustituye el criterio de un profesional que conozca tu caso. Solo el texto publicado en el Boletín Oficial del Estado tiene carácter oficial. Este boletín no tiene relación con el MITECO, el IDAE, la ENAC ni ningún otro organismo.
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Vigía CAE</strong>. Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+    <p>Versión de lista de espera: aún no se vende nada y no se cobra nada.</p>
+    <p>Los precios son sin IVA. Los pagos se procesan con Stripe.</p>
+  </div>
+</footer>
+
+<script src="../../comun/lista-espera/waitlist-config.js"></script>
+<script src="../../comun/lista-espera/waitlist.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informe semanal de licitaciones públicas por sector: las 10 que te encajan y a qué precio se adjudican</title>
+<meta name="description" content="Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.">
+<!-- BORRADOR / LISTA DE ESPERA. No se cobra ni se entrega nada. Antes de publicar: [PENDIENTE] endpoint del formulario (data-endpoint), titular y política de privacidad. 0 EUR: alojamiento gratis sin dominio propio. -->
+<style>
+:root{--tinta:#14213d;--texto:#2b3445;--suave:#5b6578;--linea:#dfe3ea;--fondo:#f5f7fa;--azul:#1d4ed8;--azul-osc:#1e3a8a;--verde:#0b7a4b;--radio:10px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);line-height:1.6;font-size:17px;background:#fff}
+a{color:var(--azul)}
+.c{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--tinta);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(1.9rem,5.2vw,3rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.4rem,3.4vw,1.9rem)}
+section{padding:48px 0}
+.alt{background:var(--fondo)}
+.hero{padding:56px 0 40px}
+.lead{font-size:1.15rem;color:var(--suave);max-width:640px}
+.boton{display:inline-block;background:var(--azul);color:#fff;border:0;border-radius:var(--radio);padding:14px 22px;font-size:1rem;font-weight:600;cursor:pointer}
+.boton:hover{background:var(--azul-osc)}
+form.espera{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+form.espera input[type=email]{flex:1 1 240px;padding:13px 14px;border:1px solid var(--linea);border-radius:var(--radio);font-size:1rem}
+form.espera select{padding:13px 14px;border:1px solid var(--linea);border-radius:var(--radio);font-size:1rem;background:#fff}
+.nota{font-size:.88rem;color:var(--suave)}
+.rejilla{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:760px){.rejilla.t3{grid-template-columns:repeat(3,1fr)}.rejilla.t2{grid-template-columns:repeat(2,1fr)}}
+.tarjeta{border:1px solid var(--linea);border-radius:var(--radio);padding:20px;background:#fff}
+.muestra{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86rem;background:#0f172a;color:#e2e8f0;border-radius:var(--radio);padding:18px;overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td,th{border-bottom:1px solid var(--linea);padding:9px 8px;text-align:left;vertical-align:top}
+.si{color:var(--verde);font-weight:600}
+footer{padding:30px 0;font-size:.85rem;color:var(--suave);border-top:1px solid var(--linea)}
+#msg{margin:8px 0 0;font-weight:600}
+</style>
+</head>
+<body>
+<header class="hero"><div class="c">
+  <p class="nota"><b>Lista de espera</b> · todavía no se vende</p>
+  <h1>Las 10 licitaciones públicas de tu sector que merecen tu tiempo, cada lunes.</h1>
+  <p class="lead">No es una lista de avisos. Es un informe ya leído: puntuado por encaje, con el plazo oficial, lo que se exige de solvencia y a qué precio se adjudicaron las anteriores del mismo órgano.</p>
+  <div id="lista-espera-wrap" data-lista-espera data-negocio="licitaciones" data-producto="el informe semanal de licitaciones" data-sector="si" data-titulo="Apúntate a la lista de espera" data-detalle="Todavía no se vende. Dinos tu sector y te avisamos del lanzamiento. No se cobra nada ahora."></div>
+
+</div></header>
+
+<section class="alt"><div class="c">
+  <h2>Qué recibirás</h2>
+  <div class="rejilla t3">
+    <div class="tarjeta"><h3>Solo lo que encaja</h3><p>Eliges sector, provincias, rango de importe y palabras clave. Cada licitación abierta lleva una nota de 1 a 5 y el motivo.</p></div>
+    <div class="tarjeta"><h3>Precios de antes</h3><p>Baja media a la que se adjudicaron contratos parecidos del mismo órgano. Saber a cuánto ofertar es lo que más tiempo lleva hacer a mano.</p></div>
+    <div class="tarjeta"><h3>Datos oficiales</h3><p>Plazos e importes se copian del fichero abierto de la Plataforma de Contratación del Sector Público, con enlace al expediente. Nunca los inventa una IA.</p></div>
+  </div>
+</div></section>
+
+<section><div class="c">
+  <h2>Así se ve (ejemplo con datos reales del 30/11/2026)</h2>
+  <div class="muestra">1. [4/5] Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO
+   Órgano: Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz
+   Presupuesto sin IVA: 6.500 € | Plazo de ofertas: 10/12/2026 15:00
+   Por qué encaja: CPV 50112000 dentro del sector; en Cádiz
+   Expediente oficial: https://contrataciondelestado.es/…</div>
+  <p class="nota">Ejemplo ilustrativo generado por el propio programa con una licitación publicada. En tu informe la comparación de precios aparece cuando hay adjudicaciones anteriores suficientes.</p>
+</div></section>
+
+<section class="alt"><div class="c">
+  <h2>Por qué no basta con un buscador gratis</h2>
+  <p>Hay buscadores y avisos gratuitos, y están bien para vigilar. Esto es para quien quiere ahorrar horas de lectura.</p>
+  <table>
+    <tr><th></th><th>Aviso o buscador gratis</th><th>Informe semanal</th></tr>
+    <tr><td>Resultado</td><td>Lista larga de licitaciones</td><td class="si">Las 10 que encajan, ordenadas</td></tr>
+    <tr><td>Por qué</td><td>Coincidencia de palabras</td><td class="si">Nota 1 a 5 con el motivo</td></tr>
+    <tr><td>Precio de adjudicaciones anteriores</td><td>Hay que buscarlo uno mismo</td><td class="si">Incluido, por órgano y tipo de contrato</td></tr>
+  </table>
+</div></section>
+
+<section><div class="c">
+  <h2>Precio previsto al lanzar</h2>
+  <div class="rejilla t3">
+    <div class="tarjeta"><h3>29 €/mes + IVA</h3><p>Un sector y zona. Sin permanencia.</p></div>
+    <div class="tarjeta"><h3>290 €/año + IVA</h3><p>Dos meses gratis frente al mensual.</p></div>
+    <div class="tarjeta"><h3>+15 €/mes + IVA</h3><p>Por cada sector o zona extra.</p></div>
+  </div>
+  <p class="nota">Precios previstos, pueden cambiar antes del lanzamiento. Ahora no se puede contratar.</p>
+  <h3 style="margin-top:28px">Preguntas</h3>
+  <p><b>¿Presentáis ofertas por mí?</b> No. Solo lectura y análisis de datos públicos. No redactamos pliegos.</p>
+  <p><b>¿Y si hay un error en un dato?</b> Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir.</p>
+  <p><b>¿Salen personas físicas?</b> No mostramos nombres de autónomos en los informes.</p>
+</div></section>
+
+<footer><div class="c">
+  Informe elaborado con datos abiertos de la Plataforma de Contratación del Sector Público. Servicio independiente, sin relación con ella.
+  Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.
+</div></footer>
+
+<script src="../../comun/lista-espera/waitlist-config.js"></script>
+<script src="../../comun/lista-espera/waitlist.js" defer></script>
+</body>
+</html>

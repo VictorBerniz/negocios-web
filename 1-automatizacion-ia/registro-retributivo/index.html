@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €</title>
+<meta name="description" content="Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.">
+<style>
+:root{--tinta:#14213d;--suave:#5b6478;--linea:#dde1ea;--fondo:#f7f6f2;--acento:#0b6e4f;--acento2:#e8f3ee;--aviso:#b42318;--aviso2:#fdecea;--r:10px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 Georgia,"Times New Roman",serif;color:var(--tinta);background:#fff;-webkit-text-size-adjust:100%}
+h1,h2,h3,.sans,button,input,label,table,nav,.btn{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acento)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--linea)}
+header.top .w{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:12px}
+.logo{font:700 18px system-ui,sans-serif;color:var(--tinta);text-decoration:none}
+nav a{margin-left:18px;font-size:15px;text-decoration:none;color:var(--suave)}
+.hero{padding:48px 0 40px;background:var(--fondo)}
+.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.12;margin:0 0 16px;letter-spacing:-.01em;max-width:18em}
+.hero p.lead{font-size:clamp(17px,2.4vw,20px);max-width:36em;margin:0 0 24px;color:#2b3550}
+.btn{display:inline-block;background:var(--acento);color:#fff;border:0;border-radius:8px;padding:13px 22px;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer;min-height:44px}
+.btn.sec{background:#fff;color:var(--acento);border:1.5px solid var(--acento)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.pie-hero{margin-top:14px;font:14px system-ui,sans-serif;color:var(--suave)}
+section{padding:44px 0}
+section h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 8px;line-height:1.2}
+section .sub{color:var(--suave);margin:0 0 24px;max-width:40em}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{border:1px solid var(--linea);border-radius:var(--r);padding:20px;background:#fff}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;font-size:15.5px;color:#2b3550}
+.paso{display:flex;gap:14px;align-items:flex-start}
+.paso b{flex:0 0 34px;height:34px;border-radius:50%;background:var(--acento2);color:var(--acento);display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif}
+.precios .card{display:flex;flex-direction:column;gap:6px}
+.precio{font:700 34px system-ui,sans-serif;margin:4px 0 0}
+.precio small{font-size:14px;font-weight:400;color:var(--suave)}
+.nota{font:14px/1.5 system-ui,sans-serif;color:var(--suave)}
+.limites{background:var(--fondo)}
+.limites ul{margin:0;padding-left:20px}
+.limites li{margin:6px 0}
+/* calculadora */
+#calculadora{background:var(--fondo)}
+.caja{background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:20px}
+.drop{border:2px dashed #aab2c3;border-radius:var(--r);padding:22px;text-align:center;background:#fbfbfd}
+.drop input{max-width:100%}
+.fila{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}
+label.c{font-size:14px;color:var(--suave)}
+input[type=number]{width:96px;padding:8px;border:1px solid #aab2c3;border-radius:6px;font-size:16px}
+.msg{font:15px system-ui,sans-serif;border-radius:8px;padding:12px 14px;margin:12px 0}
+.msg.ok{background:var(--acento2);color:#064d37}
+.msg.mal{background:var(--aviso2);color:var(--aviso)}
+.msg.info{background:#eef2fb;color:#1d3a8a}
+.tabla{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--linea);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{background:#f0f2f7;font-weight:600}
+tr.marca td{background:var(--aviso2)}
+.chip{display:inline-block;padding:2px 8px;border-radius:99px;font:600 12px system-ui,sans-serif}
+.chip.si{background:var(--aviso);color:#fff}.chip.no{background:var(--acento2);color:var(--acento)}
+.kpis{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:12px 0}
+.kpi{border:1px solid var(--linea);border-radius:8px;padding:12px;font-family:system-ui,sans-serif}
+.kpi b{display:block;font-size:24px}.kpi span{font-size:13px;color:var(--suave)}
+textarea{width:100%;min-height:150px;font:14px/1.5 system-ui,sans-serif;padding:10px;border:1px solid #aab2c3;border-radius:8px}
+details{border:1px solid var(--linea);border-radius:8px;padding:12px 14px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font:600 16px system-ui,sans-serif}
+code{background:#f0f2f7;padding:1px 5px;border-radius:4px;font-size:14px}
+footer{border-top:1px solid var(--linea);padding:28px 0 40px;font:14px/1.6 system-ui,sans-serif;color:var(--suave)}
+:focus-visible{outline:3px solid #f5a524;outline-offset:2px}
+@media (max-width:640px){nav a:not(.btn){display:none}.hero{padding:32px 0}section{padding:32px 0}.btn{width:100%;text-align:center}}
+@media print{header.top,.hero,#calculadora .caja:first-of-type,footer,.btn,nav{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="logo" href="#">Registro Retributivo Fácil</a>
+  <nav><a href="#que-cambia">Qué exige la ley</a><a href="#precios">Precios</a><a href="guias/registro-retributivo-obligatorio.html">Guías</a><a class="btn sec" href="#calculadora" style="margin-left:18px;padding:8px 16px;min-height:0">Ver informe de ejemplo</a></nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="w">
+  <h1>Tu registro retributivo hecho en dos minutos, sin que los salarios salgan de tu ordenador</h1>
+  <p class="lead">Sube el Excel de tu plantilla y obtén medias y medianas por sexo y grupo, las diferencias que hay que justificar y los textos para hacerlo. Pago único desde 99 € más IVA, frente a los 790 € o más que cobran las consultoras.</p>
+  <a class="btn" href="#calculadora">Probar con un informe de ejemplo</a>
+  <p class="pie-hero">El cálculo se hace en tu navegador. No guardamos tu archivo. Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
+</div></div>
+
+<section id="que-cambia"><div class="w">
+  <h2>Qué exige ahora la ley</h2>
+  <p class="sub">El Real Decreto-ley 39/2026, de 17 de noviembre (<a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121">BOE-A-2026-24121</a>), en vigor desde el 19 de noviembre de 2026 y convalidado por el Congreso el 26 de noviembre de 2026.</p>
+  <div class="grid">
+    <div class="card"><h3>Registro de toda la plantilla</h3><p>Media y mediana, anual y por hora, por sexo y por grupo, categoría o puesto, con salario base y cada complemento por separado. Se conserva cuatro años y se consulta a la representación de la plantilla con diez días de antelación (art. 5 RD 902/2020).</p></div>
+    <div class="card"><h3>Justificar diferencias</h3><p>Con 50 o más personas, si el promedio de un sexo supera al del otro en un 25 % o más, hay que justificarlo en el registro. Con 100 o más, el umbral baja al 5 % (art. 28.3 Estatuto de los Trabajadores).</p></div>
+    <div class="card"><h3>Responder a cada persona</h3><p>Quien lo pida por escrito recibe su retribución y las medias de su grupo por sexo, en un máximo de dos meses (art. 10 RD 902/2020).</p></div>
+    <div class="card"><h3>Sanciones</h3><p>No tener el registro o no informar pasa a ser infracción grave, y puede ser causa de resolución de contratos públicos (disposición final primera y segunda del RDL).</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Cómo funciona</h2>
+  <p class="sub">Todo en una sesión. Sin llamadas, sin reuniones, sin esperar a nadie.</p>
+  <div class="grid">
+    <div class="paso"><b>1</b><div><strong class="sans">Sube tu archivo</strong><p class="nota" style="margin:2px 0 0">CSV o Excel guardado como CSV, una fila por persona. Descarga la plantilla desde la calculadora.</p></div></div>
+    <div class="paso"><b>2</b><div><strong class="sans">Comprobamos el archivo antes de cobrar</strong><p class="nota" style="margin:2px 0 0">Te decimos cuántas personas y grupos hemos leído y qué filas fallan.</p></div></div>
+    <div class="paso"><b>3</b><div><strong class="sans">Pagas y descargas</strong><p class="nota" style="margin:2px 0 0">Registro, brechas, grupos que superan el umbral y borradores de justificación y de carta de respuesta.</p></div></div>
+  </div>
+</div></section>
+
+<section id="calculadora"><div class="w">
+  <h2>Calculadora</h2>
+  <p class="sub">Prueba el informe con datos inventados. Para tu plantilla, sube el archivo y comprobamos que se lee bien antes de pagar.</p>
+  <div class="caja">
+    <div class="drop">
+      <p class="sans" style="margin:0 0 10px"><strong>Tu archivo CSV</strong></p>
+      <input id="archivo" type="file" accept=".csv,.txt,text/csv" aria-label="Archivo CSV con la plantilla">
+      <div class="fila" style="justify-content:center">
+        <button class="btn sec" id="btnEjemplo" type="button">Cargar datos de ejemplo (60 personas inventadas)</button>
+        <button class="btn sec" id="btnPlantilla" type="button">Descargar plantilla CSV</button>
+      </div>
+      <label class="c">Horas anuales de jornada completa (si el archivo no trae horas): <input id="horas" type="number" value="1800" min="800" max="2400"></label>
+    </div>
+    <div id="estado" role="status" aria-live="polite"></div>
+  </div>
+  <div id="resultado" hidden></div>
+
+  <details><summary>Qué columnas debe tener el archivo</summary>
+    <p class="nota">Obligatorias: <code>sexo</code> (H o M), <code>grupo</code> (grupo profesional, categoría o puesto) y <code>salario_base</code> (euros brutos realmente percibidos en el año). Opcionales: <code>jornada</code> (porcentaje, 100 si falta), <code>horas_anuales</code> (si las conoce, manda sobre la jornada), y todas las columnas <code>comp_algo</code> (complementos salariales) y <code>extra_algo</code> (percepciones extrasalariales) que quiera. Cada complemento sale por separado, como pide la ley. Separador ; , o tabulador. Importes con coma o punto decimal.</p></details>
+</div></section>
+
+<section id="precios" class="precios"><div class="w">
+  <h2>Precios</h2>
+  <p class="sub">Un pago al año, por año natural de registro, más IVA. Sin cuotas mensuales. Renovación anual al 60 %, con aviso por correo antes del cobro y cancelación en un clic.</p>
+  <div class="grid">
+    <div class="card"><h3>Hasta 49 personas</h3><div class="precio">99 €<small> + IVA</small></div><p>Registro completo, brechas y textos. Desde el segundo año, 59 € + IVA.</p><a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="card"><h3>50 a 99 personas</h3><div class="precio">199 €<small> + IVA</small></div><p>Con umbral del 25 % y datos del artículo 11. Desde el segundo año, 119 € + IVA.</p><a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="card"><h3>100 a 249 personas</h3><div class="precio">349 €<small> + IVA</small></div><p>Con umbral del 5 % y justificación por grupo. Desde el segundo año, 209 € + IVA.</p><a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="card"><h3>Respuesta suelta</h3><div class="precio">29 €<small> + IVA</small></div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+  </div>
+  <p class="nota" style="margin-top:14px">El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes, sin las respuestas individuales ni los umbrales de la nueva ley en su descripción pública; compara qué incluye cada uno. Una consultora cobra desde 790 € más IVA por un trabajo equivalente (fuente: me4equality.com). Las plantillas gratuitas existen, incluida la del Ministerio de Trabajo, pero no calculan por ti ni redactan las justificaciones.</p>
+</div></section>
+
+<section id="lista"><div class="w">
+  <h2>Lista de espera</h2>
+  <p class="sub">El cobro aún no está abierto. Apúntate y te avisamos cuando se pueda comprar al precio de arriba. Mientras tanto, la calculadora con datos de ejemplo es gratuita.</p>
+  <div data-lista-espera data-negocio="registro-retributivo" data-producto="Registro Retributivo Fácil" data-plantilla="si" data-detalle="No se cobra nada ahora. Te escribiremos solo para avisarte de la apertura."></div>
+</div></section>
+
+<section class="limites"><div class="w">
+  <h2>Lo que esta herramienta no hace</h2>
+  <ul class="sans" style="font-size:16px">
+    <li>No decide qué puestos son de igual valor. Esa agrupación la hace la empresa y suele pactarse con la representación de la plantilla. Si hoy trabaja con grupos profesionales del convenio, sirven como punto de partida.</li>
+    <li>No sustituye a un abogado ni garantiza el cumplimiento. Los textos son borradores que usted revisa y firma.</li>
+    <li>No es una auditoría retributiva con valoración de puestos.</li>
+    <li>El umbral se aplica por grupo y al total de la empresa, comparando medias y medianas de la retribución total anual. Si su convenio o su asesor lo interpretan de otra forma, ajuste el criterio.</li>
+  </ul>
+</div></section>
+
+<section><div class="w">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Se guardan los salarios de mi plantilla?</summary><p>No. El cálculo ocurre en su navegador y el archivo no se envía a ningún servidor.</p></details>
+  <details><summary>¿Qué pasa si tengo menos de 50 personas?</summary><p>Debe tener el registro igualmente (art. 5 RD 902/2020, todas las empresas), pero la obligación de justificar diferencias por umbral empieza en 50 personas.</p></details>
+  <details><summary>¿Cuándo hay que informar de la brecha a la Comisión?</summary><p>Según la disposición transitoria segunda, antes del 8 de junio de 2027 las empresas de 150 o más personas, y antes del 8 de junio de 2031 las de 50 a 149. La calculadora genera los indicadores del artículo 11 (brechas, complementos, cuartiles) para que los tenga a mano.</p></details>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <p>Registro Retributivo Fácil es una herramienta de cálculo y plantillas. No constituye asesoramiento jurídico. Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+  <p>Fuentes: texto del RDL 39/2026 en el BOE; convalidación el 26-nov-2026 según evenpay.io y littler.com.</p>
+</div></footer>
+
+<script src="../../comun/lista-espera/waitlist-config.js"></script>
+<script src="../../comun/lista-espera/waitlist.js" defer></script>
+<script src="calc.js"></script>
+<script>
+(function(){
+  var PAGO_ACTIVO = false; // Hasta que haya pasarela de cobro: el informe completo solo se ve con los datos de ejemplo.
+  var $ = function(id){return document.getElementById(id)};
+  var fmt = function(x,d){return x===null||x===undefined||!isFinite(x)?'n/d':x.toLocaleString('es-ES',{minimumFractionDigits:d===undefined?2:d,maximumFractionDigits:d===undefined?2:d})};
+  var pct = function(x){return x===null||x===undefined||!isFinite(x)?'n/d':fmt(x,1)+' %'};
+  var esc = function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+
+  function ejemplo(){
+    var l=['sexo;grupo;jornada;salario_base;comp_antiguedad;comp_plus_turno;extra_transporte'];
+    var gr=[['Dirección',6,[52000,38000],1],['Técnico',24,[31000,30200],0.7],['Comercial',18,[24000,21000],0.5],['Administración',12,[21000,20800],0.2]];
+    var s=7; function rnd(){s=(s*9301+49297)%233280;return s/233280}
+    gr.forEach(function(g){
+      for(var i=0;i<g[1];i++){
+        var h=i%2===0, base=g[2][h?0:1]*(0.93+rnd()*0.14), jor=(!h&&rnd()<0.25)?50:100;
+        l.push([h?'H':'M',g[0],jor,Math.round(base*jor/100),Math.round(rnd()*1200*(h?1.2:0.8)),g[0]==='Comercial'&&h?Math.round(rnd()*1500):0,600].join(';'));
+      }
+    });
+    return l.join('\n');
+  }
+  var PLANTILLA='sexo;grupo;jornada;salario_base;comp_antiguedad;extra_transporte\nH;Técnico;100;31000;600;600\nM;Técnico;100;30000;300;600\nM;Administración;50;10500;0;300\n';
+
+  function descarga(nombre,texto,tipo){var b=new Blob(['﻿'+texto],{type:tipo||'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nombre;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+  function nombreConcepto(r,c){var k=r.conceptos.filter(function(x){return x.clave===c})[0];return c==='total'?'Retribución total':k.nombre.charAt(0).toUpperCase()+k.nombre.slice(1)}
+
+  function justificacion(g,umbral,r){
+    var t=g.porConcepto[g.porConcepto.length-1], a=t.hombres.mediaAnual,b=t.mujeres.mediaAnual;
+    var mas=a>b?'los hombres':'las mujeres';
+    return 'En el grupo "'+g.grupo+'" ('+g.nHombres+' hombres y '+g.nMujeres+' mujeres), la retribución media anual es de '+fmt(a)+' € en hombres y '+fmt(b)+' € en mujeres, y la mediana de '+fmt(t.hombres.medianaAnual)+' € y '+fmt(t.mujeres.medianaAnual)+' €. La diferencia a favor de '+mas+' es del '+pct(g.diferenciaMedia)+' (umbral aplicable: '+umbral+' %).\n\nMotivos no relacionados con el sexo que explican la diferencia (a completar por la empresa, con criterios objetivos y neutros): [antigüedad / experiencia / jornada y horas / responsabilidad dentro del grupo / complementos de puesto / otros].\n\nDocumentación que lo acredita: [convenio, contratos, nóminas, criterios de progresión].';
+  }
+  function carta(r){
+    var e=r.empresa;
+    return 'Asunto: Respuesta a su solicitud de información retributiva\n\nEstimada/o [NOMBRE]:\n\nEn respuesta a su solicitud recibida el [FECHA] (plazo máximo de respuesta: dos meses desde esa fecha, art. 10 del RD 902/2020), le facilitamos:\n\n1. Su retribución individual anual y por hora, con el salario base y cada complemento por separado: [DATOS DE SU NÓMINA].\n2. Las retribuciones medias anuales y por hora, desglosadas por sexo, de su grupo, categoría o nivel ([GRUPO]), que realizan el mismo trabajo o uno de igual valor al suyo: [INSERTAR MEDIAS DEL INFORME PARA ESE GRUPO].\n\nEsta información debe utilizarse solo para ejercer su derecho a la igualdad retributiva. Si considera que está incompleta o inexacta, puede pedir aclaraciones y recibirá respuesta motivada en quince días.\n\nAtentamente,\n[EMPRESA]';
+  }
+
+  function tablaRegistro(r){
+    var h='';
+    r.registro.forEach(function(g){
+      h+='<h3 class="sans" style="margin:22px 0 4px">'+esc(g.grupo)+' <span class="chip '+(g.requiereJustificacion?'si':'no')+'">'+(g.requiereJustificacion?'Justificar':(g.comparable?'Sin justificación obligatoria':'Sin comparación'))+'</span></h3>';
+      h+='<p class="nota" style="margin:0">'+g.nMujeres+' mujeres, '+g.nHombres+' hombres</p><div class="tabla"><table><thead><tr><th>Concepto</th><th>Media anual M</th><th>Media anual H</th><th>Mediana anual M</th><th>Mediana anual H</th><th>Media hora M</th><th>Media hora H</th><th>Mediana hora M</th><th>Mediana hora H</th><th>Brecha media anual</th></tr></thead><tbody>';
+      g.porConcepto.forEach(function(c){
+        h+='<tr'+(c.concepto==='total'&&g.requiereJustificacion?' class="marca"':'')+'><td>'+esc(nombreConcepto(r,c.concepto))+'</td><td>'+fmt(c.mujeres.mediaAnual)+'</td><td>'+fmt(c.hombres.mediaAnual)+'</td><td>'+fmt(c.mujeres.medianaAnual)+'</td><td>'+fmt(c.hombres.medianaAnual)+'</td><td>'+fmt(c.mujeres.mediaHora)+'</td><td>'+fmt(c.hombres.mediaHora)+'</td><td>'+fmt(c.mujeres.medianaHora)+'</td><td>'+fmt(c.hombres.medianaHora)+'</td><td>'+pct(c.brechaMediaAnual)+'</td></tr>';
+      });
+      h+='</tbody></table></div>';
+    });
+    return h;
+  }
+
+  function csvRegistro(r){
+    var l=['grupo;concepto;n_mujeres;n_hombres;media_anual_M;media_anual_H;mediana_anual_M;mediana_anual_H;media_hora_M;media_hora_H;mediana_hora_M;mediana_hora_H;brecha_media_anual_pct;brecha_mediana_anual_pct;brecha_media_hora_pct;brecha_mediana_hora_pct'];
+    var n=function(x){return x===null||x===undefined||!isFinite(x)?'':String(Math.round(x*100)/100).replace('.',',')};
+    r.registro.forEach(function(g){g.porConcepto.forEach(function(c){
+      l.push([g.grupo,nombreConcepto(r,c.concepto),g.nMujeres,g.nHombres,n(c.mujeres.mediaAnual),n(c.hombres.mediaAnual),n(c.mujeres.medianaAnual),n(c.hombres.medianaAnual),n(c.mujeres.mediaHora),n(c.hombres.mediaHora),n(c.mujeres.medianaHora),n(c.hombres.medianaHora),n(c.brechaMediaAnual),n(c.brechaMedianaAnual),n(c.brechaMediaHora),n(c.brechaMedianaHora)].join(';'));
+    })});
+    return l.join('\n');
+  }
+
+  function pintaCompleto(r,esEjemplo){
+    var e=r.empresa, marcados=r.registro.filter(function(g){return g.requiereJustificacion});
+    var h='<div class="caja" style="margin-top:16px"><h3 class="sans" style="margin-top:0">Informe'+(esEjemplo?' de ejemplo (datos inventados)':'')+'</h3>';
+    h+='<div class="kpis"><div class="kpi"><b>'+e.personas+'</b><span>personas ('+e.mujeres+' M, '+e.hombres+' H)</span></div><div class="kpi"><b>'+pct(e.brechaMedia)+'</b><span>brecha media anual</span></div><div class="kpi"><b>'+pct(e.brechaMediana)+'</b><span>brecha mediana anual</span></div><div class="kpi"><b>'+pct(e.brechaMediaHora)+'</b><span>brecha media por hora</span></div><div class="kpi"><b>'+(e.umbral===null?'Sin umbral':e.umbral+' %')+'</b><span>umbral de justificación</span></div></div>';
+    if(r.avisos.length) h+='<div class="msg info"><strong>Avisos:</strong><ul style="margin:6px 0 0;padding-left:18px">'+r.avisos.map(function(a){return '<li>'+esc(a)+'</li>'}).join('')+'</ul></div>';
+    h+=e.requiereJustificacion?'<div class="msg mal">El total de la empresa supera el umbral: hay que incluir justificación en el registro.</div>':'';
+    h+='<p class="sans"><strong>'+marcados.length+'</strong> grupo(s) superan el umbral'+(marcados.length?': '+marcados.map(function(g){return esc(g.grupo)+' ('+pct(g.diferenciaMedia)+')'}).join(', '):'')+'.</p>';
+    h+='<h3 class="sans">Indicadores del artículo 11 (empresas de 50 o más)</h3><div class="tabla"><table><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody>'
+      +'<tr><td>Brecha media</td><td>'+pct(e.brechaMedia)+'</td></tr><tr><td>Brecha mediana</td><td>'+pct(e.brechaMediana)+'</td></tr>'
+      +'<tr><td>Brecha media en complementos (por hora)</td><td>'+pct(e.brechaComplementosMedia)+'</td></tr><tr><td>Brecha mediana en complementos (por hora)</td><td>'+pct(e.brechaComplementosMediana)+'</td></tr>'
+      +'<tr><td>Mujeres / hombres que cobran complementos</td><td>'+pct(e.pctMujeresConComplementos)+' / '+pct(e.pctHombresConComplementos)+'</td></tr>'
+      +e.cuartiles.map(function(q,i){return '<tr><td>Cuartil '+(i+1)+' (retribución por hora): mujeres / hombres</td><td>'+pct(q.pctMujeres)+' / '+pct(q.pctHombres)+'</td></tr>'}).join('')
+      +'</tbody></table></div>';
+    h+='<h3 class="sans">Registro por grupo</h3>'+tablaRegistro(r);
+    if(marcados.length){h+='<h3 class="sans">Borradores de justificación</h3>';marcados.forEach(function(g){h+='<p class="sans" style="margin-bottom:4px"><strong>'+esc(g.grupo)+'</strong></p><textarea aria-label="Justificación de '+esc(g.grupo)+'">'+esc(justificacion(g,e.umbral,r))+'</textarea>'})}
+    h+='<h3 class="sans">Plantilla de respuesta a una solicitud individual</h3><textarea aria-label="Carta de respuesta">'+esc(carta(r))+'</textarea>';
+    h+='<div class="fila"><button class="btn" id="btnCsv" type="button">Descargar registro en CSV</button><button class="btn sec" id="btnImp" type="button">Imprimir o guardar en PDF</button></div>';
+    h+='<p class="nota">Cálculo hecho en su navegador. Los textos son borradores y deben ser revisados por la empresa. Puestos de igual valor y motivos de la diferencia los decide la empresa.</p></div>';
+    $('resultado').innerHTML=h;$('resultado').hidden=false;
+    $('btnCsv').onclick=function(){descarga('registro-retributivo.csv',csvRegistro(r))};
+    $('btnImp').onclick=function(){window.print()};
+  }
+
+  function procesa(texto,esEjemplo){
+    var est=$('estado'); $('resultado').hidden=true;
+    var filas;
+    try{filas=RegistroRetributivo.parseCSV(texto)}catch(e){est.innerHTML='<div class="msg mal">No se ha podido leer el archivo.</div>';return}
+    var r=RegistroRetributivo.calcula(filas,{horasJornadaCompleta:parseFloat($('horas').value)||1800});
+    if(!r.ok){est.innerHTML='<div class="msg mal"><strong>No podemos leer el archivo.</strong><br>'+r.errores.map(esc).join('<br>')+'</div>';return}
+    var msg='<div class="msg ok"><strong>Archivo leído:</strong> '+r.empresa.personas+' personas ('+r.empresa.mujeres+' mujeres y '+r.empresa.hombres+' hombres), '+r.registro.length+' grupos, '+(r.conceptos.length-1)+' complementos o percepciones.'+(r.filasOmitidas?' <strong>'+r.filasOmitidas+' fila(s) con problemas, no incluidas.</strong>':'')+'</div>';
+    if(r.filasOmitidas)msg+='<div class="msg mal"><ul style="margin:0;padding-left:18px">'+r.avisos.filter(function(a){return /^Fila omitida/.test(a)}).slice(0,8).map(function(a){return '<li>'+esc(a.replace('Fila omitida. ',''))+'</li>'}).join('')+'</ul></div>';
+    if(esEjemplo||PAGO_ACTIVO){est.innerHTML=msg;pintaCompleto(r,esEjemplo)}
+    else est.innerHTML=msg+'<div class="msg info">El informe completo se desbloquea al comprar. El cobro está en preparación: deje su archivo preparado y vuelva en unos días.</div>';
+  }
+
+  $('archivo').addEventListener('change',function(ev){var f=ev.target.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){procesa(rd.result,false)};rd.readAsText(f,'utf-8')});
+  $('btnEjemplo').onclick=function(){procesa(ejemplo(),true)};
+  $('btnPlantilla').onclick=function(){descarga('plantilla-registro-retributivo.csv',PLANTILLA)};
+})();
+</script>
+</body>
+</html>
