@@ -9,21 +9,23 @@
   if (!CFG.privacidad && SRC) CFG.privacidad = new URL("privacidad.html", SRC).href;
   var VERSION_TEXTO = "2026-12-09-v1";
 
-  var CSS = ".le{font:inherit;color:inherit;max-width:520px;margin:0 auto;padding:20px;border:1px solid var(--le-linea,#d5d9d7);border-radius:var(--le-radio,12px);background:var(--le-fondo,#fff);text-align:left;box-sizing:border-box}" +
+  var CSS = ".le{font:inherit;color:inherit;max-width:520px;margin:0 auto;padding:24px;border:1px solid var(--le-linea,currentColor);border-radius:0;box-shadow:none;background:var(--le-fondo,transparent);text-align:left;box-sizing:border-box}" +
     ".le *{box-sizing:border-box;font:inherit}" +
-    ".le h3{margin:0 0 6px;font-size:1.15em;font-weight:700;color:inherit}" +
-    ".le p{margin:0 0 12px;font-size:.95em;line-height:1.45}" +
-    ".le label.le-etq{display:block;font-weight:600;font-size:.9em;margin:0 0 4px}" +
-    ".le input[type=email]{display:block;width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--le-borde,#8a948f);border-radius:8px;background:#fff;color:#111;font-size:16px}" +
-    ".le input[type=email]:focus-visible,.le button:focus-visible,.le input[type=checkbox]:focus-visible{outline:3px solid var(--le-foco,#2563eb);outline-offset:2px}" +
-    ".le .le-chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-size:.82em;line-height:1.4}" +
-    ".le .le-chk input{flex:none;width:22px;height:22px;margin:1px 0 0}" +
-    ".le button{display:block;width:100%;min-height:46px;padding:10px 16px;border:0;border-radius:8px;background:var(--le-acento,#0f6b57);color:#fff;font-weight:700;font-size:1em;cursor:pointer}" +
+    ".le h3{margin:0 0 8px;font-size:1.2em;font-weight:700;line-height:1.2;color:inherit}" +
+    ".le p{margin:0 0 14px;font-size:.95em;line-height:1.5}" +
+    ".le label.le-etq{display:block;font-weight:700;font-size:.9em;margin:0 0 6px}" +
+    ".le input[type=email],.le select{display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--le-borde,currentColor);border-radius:0;background:var(--le-campo,#fff);color:var(--le-tinta,#111);font-size:16px;box-shadow:none;-webkit-appearance:none;appearance:none}" +
+    ".le select{background-image:none;padding-right:12px}" +
+    ".le input[type=email]:focus-visible,.le select:focus-visible,.le button:focus-visible,.le input[type=checkbox]:focus-visible{outline:3px solid var(--le-foco,#2563eb);outline-offset:2px}" +
+    ".le .le-chk{display:flex;gap:12px;align-items:flex-start;margin:16px 0;font-size:.85em;line-height:1.45}" +
+    ".le .le-chk input{flex:none;width:22px;height:22px;margin:1px 0 0;border-radius:0}" +
+    ".le button{display:block;width:100%;min-height:52px;padding:12px 18px;border:1px solid var(--le-acento,#16160f);border-radius:0;box-shadow:none;background:var(--le-acento,#16160f);color:var(--le-sobre,#fff);font-weight:700;font-size:1em;text-align:left;cursor:pointer;touch-action:manipulation}" +
+    ".le button:not([disabled]):hover{background:var(--le-fondo,#fff);color:var(--le-acento,#16160f)}" +
     ".le button[disabled]{opacity:.55;cursor:not-allowed}" +
-    ".le .le-basico{margin:12px 0 0;font-size:.76em;line-height:1.4;opacity:.85}" +
-    ".le .le-aviso{padding:10px 12px;border-radius:8px;background:#fff4d6;border:1px solid #e2c470;color:#4a3a05;font-size:.85em;margin:0 0 12px}" +
-    ".le .le-ok{padding:12px;border-radius:8px;background:#e6f4ea;border:1px solid #9bc9a8;color:#12351f;font-size:.95em}" +
-    ".le .le-err{color:#a11;font-size:.85em;margin:6px 0 0;min-height:1em}" +
+    ".le .le-basico{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--le-linea,currentColor);font-size:.78em;line-height:1.45;opacity:.9}" +
+    ".le .le-aviso{padding:10px 12px;border:1px solid var(--le-linea,currentColor);border-left-width:4px;background:transparent;font-size:.85em;margin:0 0 14px}" +
+    ".le .le-ok{padding:12px 14px;border:1px solid var(--le-linea,currentColor);border-left-width:4px;background:transparent;font-size:.95em}" +
+    ".le .le-err{color:var(--le-error,#a11);font-size:.85em;margin:6px 0 0;min-height:1em}" +
     ".le .le-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}";
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -61,8 +63,8 @@
       html += '<form method="POST" action="' + esc(CFG.endpoint || "#") + '" novalidate' + (activo ? "" : ' onsubmit="return false"') + ">" +
         '<label class="le-etq" for="' + id + 'e">Correo electrónico</label>' +
         '<input id="' + id + 'e" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="tu@correo.com"' + (activo ? "" : " disabled") + ">" +
-        (el.getAttribute("data-plantilla") === "si" && activo ? '<label class="le-etq" for="' + id + 'p" style="margin-top:12px">Tamaño de plantilla (opcional)</label><select id="' + id + 'p" name="plantilla" style="width:100%;min-height:44px;padding:8px;border:1px solid #8a948f;border-radius:8px;font-size:16px;background:#fff"><option value="">Prefiero no decirlo</option><option>Menos de 50 personas</option><option>50 a 99</option><option>100 a 249</option><option>250 o más</option></select>' : "") +
-        (el.getAttribute("data-sector") === "si" && activo ? '<label class="le-etq" for="' + id + 's" style="margin-top:12px">Tu sector</label><select id="' + id + 's" name="sector" style="width:100%;min-height:44px;padding:8px;border:1px solid #8a948f;border-radius:8px;font-size:16px;background:#fff"><option>Limpieza y mantenimiento</option><option>Obras</option><option>Informática</option><option>Consultoría y servicios</option><option>Otro</option></select>' : "") +
+        (el.getAttribute("data-plantilla") === "si" && activo ? '<label class="le-etq" for="' + id + 'p" style="margin-top:14px">Tamaño de plantilla (opcional)</label><select id="' + id + 'p" name="plantilla"><option value="">Prefiero no decirlo</option><option>Menos de 50 personas</option><option>50 a 99</option><option>100 a 249</option><option>250 o más</option></select>' : "") +
+        (el.getAttribute("data-sector") === "si" && activo ? '<label class="le-etq" for="' + id + 's" style="margin-top:14px">Tu sector</label><select id="' + id + 's" name="sector"><option>Limpieza y mantenimiento</option><option>Obras</option><option>Informática</option><option>Consultoría y servicios</option><option>Otro</option></select>' : "") +
         '<div class="le-chk"><input id="' + id + 'c" type="checkbox" name="consentimiento" value="si" required' + (activo ? "" : " disabled") + ">" +
         '<label for="' + id + 'c">Acepto que usen mi correo para avisarme del lanzamiento de ' + esc(producto) + ". Puedo darme de baja cuando quiera.</label></div>" +
         '<input type="hidden" name="negocio" value="' + esc(negocio) + '">' +

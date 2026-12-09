@@ -4,274 +4,288 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagaplazo para asesorías: reclama las facturas de todos tus clientes desde un panel</title>
-<script>document.documentElement.classList.add("js")</script>
 <meta name="description" content="Panel multiempresa para asesorías y gestorías: avisos de pago escalonados por email a nombre de cada cliente tuyo. Holded, Quipu o CSV. Desde 39 € al mes + IVA por 10 empresas.">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="theme-color" content="#f4f2ec">
 <!-- BORRADOR. No publicar con cobro hasta resolver los [PENDIENTE]: botones de pago, textos legales, datos del titular y revisión legal de plazo de baja/devolución (propuestas). Conectores Holded y Quipu sin probar con cuenta real. Interés de demora 2.º sem. 2026 verificado en BOE. Versión para despachos 9-dic-2026. -->
 <link rel="stylesheet" href="../../comun/fonts/fonts.css">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/plus-jakarta-sans-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-mono-latin-wght-normal.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
 <style>
 :root{
-  --tinta:#1c231f; --texto:#38413c; --suave:#5f6962; --linea:#e0dcd1; --linea-f:#cfcabd;
-  --base:#f6f4ef; --papel:#fcfbf8; --hundido:#eeebe3;
-  --verde:#1f6a56; --verde-osc:#164f40; --verde-tinte:#e1ebe5; --verde-borde:#b9d0c6;
-  --radio:14px; --sombra:0 1px 0 rgba(255,255,255,.7) inset,0 1px 2px rgba(28,54,44,.05),0 18px 40px -22px rgba(28,54,44,.28);
-  --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --tinta:#0f1412; --texto:#262d29; --suave:#515a54; --linea:#c4c0b2; --papel:#f4f2ec; --campo:#fbfaf6; --banda:#eae7dd;
+  --acento:#0a6a49; --acento-osc:#07513a; --acento-claro:#5ed3a4; --error:#8a2f1f;
   --cuerpo:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-  --ease:cubic-bezier(.16,1,.3,1);
-  --le-linea:var(--linea-f); --le-radio:14px; --le-fondo:var(--papel); --le-borde:#6b756e; --le-foco:var(--verde-osc); --le-acento:var(--verde);
+  --le-linea:var(--tinta);--le-error:var(--error); --le-radio:0; --le-fondo:var(--campo); --le-borde:var(--tinta); --le-foco:var(--acento-osc); --le-acento:var(--acento);
 }
 *{box-sizing:border-box}
 main:focus{outline:none}
 a,button,summary,input{touch-action:manipulation}
-html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:var(--cuerpo);color:var(--texto);background:var(--base);line-height:1.6;font-size:17px;-webkit-tap-highlight-color:transparent}
+html{color-scheme:light;scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;font-family:var(--cuerpo);color:var(--texto);background:var(--papel);line-height:1.55;font-size:17px;-webkit-tap-highlight-color:transparent}
 img,svg{max-width:100%}
-a{color:var(--verde-osc);text-underline-offset:3px}
-.contenedor{width:100%;max-width:1160px;margin:0 auto;padding:0 24px}
-h1,h2,h3,h4{font-family:var(--sans);color:var(--tinta);margin:0 0 .5em;text-wrap:balance}
-h1{font-size:clamp(1.9rem,4.2vw,2.75rem);line-height:1.12;letter-spacing:-.025em;font-weight:700}
-h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.18;letter-spacing:-.02em;font-weight:700}
-h3{font-size:1.08rem;line-height:1.3;letter-spacing:-.01em;font-weight:700}
+a{color:var(--acento-osc);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--tinta)}
+.contenedor{width:100%;max-width:1280px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--cuerpo);color:var(--tinta);margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,5.6vw,5rem);line-height:.98;letter-spacing:-.045em;font-weight:600}
+h2{font-size:clamp(2rem,3.8vw,3.25rem);line-height:1.02;letter-spacing:-.04em;font-weight:600}
+h3{font-size:1.2rem;line-height:1.25;letter-spacing:-.015em;font-weight:600}
 p{margin:0 0 1em;text-wrap:pretty}
-section{padding:88px 0}
-.etiqueta{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--verde);margin-bottom:1.1em}
-.etiqueta::before{content:"";width:18px;height:1.5px;background:var(--verde)}
-.sub{color:var(--suave);max-width:60ch}
-.letra-pequena{font-size:.84rem;color:var(--suave)}
+section{padding:96px 0}
+.micro{font-family:var(--mono);font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.sub{color:var(--texto);max-width:56ch;font-size:1.1rem}
+.letra-pequena{font-size:.84rem;color:var(--suave);max-width:75ch}
 .num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
-.pendiente{color:var(--verde-osc);font-weight:600;background:var(--verde-tinte);padding:1px 6px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.salto{position:absolute;left:12px;top:-60px;background:var(--tinta);color:#fff;padding:10px 16px;border-radius:8px;z-index:30;text-decoration:none}
+.pendiente{font-weight:600;color:var(--tinta);background:#e4dfc9;padding:0 3px}
+.salto{position:absolute;left:12px;top:-60px;background:var(--tinta);color:#fff;padding:10px 16px;z-index:30;text-decoration:none}
 .salto:focus{top:12px}
-
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid var(--verde-osc);outline-offset:3px;border-radius:6px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
 
 /* cabecera */
-header.cabecera{position:sticky;top:0;z-index:20;background:rgba(246,244,239,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--linea)}
-.barra{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.marca{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:800;font-size:1.2rem;color:var(--tinta);text-decoration:none;letter-spacing:-.03em;min-height:44px}
-.marca svg{flex:none}
-.marca span{color:var(--verde)}
-nav.menu{display:flex;gap:6px;align-items:center}
-nav.menu a.enlace{color:var(--texto);text-decoration:none;font-size:.94rem;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center;transition:background-color .2s,color .2s}
-nav.menu a.enlace:hover{background:var(--hundido);color:var(--tinta)}
-.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;background:var(--verde);color:#fff;text-decoration:none;font-family:var(--cuerpo);font-weight:600;padding:12px 22px;border-radius:10px;border:0;font-size:1rem;cursor:pointer;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 18px -10px rgba(22,79,64,.7);transition:transform .25s var(--ease),background-color .2s,box-shadow .25s;touch-action:manipulation}
-.boton:hover{background:var(--verde-osc);color:#fff;transform:translateY(-1px)}
-.boton:active{transform:translateY(0) scale(.98)}
-.boton svg{transition:transform .25s var(--ease)}
-.boton:hover svg{transform:translateX(2px)}
-.boton.sec{background:transparent;color:var(--tinta);box-shadow:none;border:1px solid var(--linea-f)}
-.boton.sec:hover{background:var(--papel);border-color:var(--tinta);color:var(--tinta)}
+header.cabecera{position:sticky;top:0;z-index:20;background:var(--papel);border-bottom:1px solid var(--tinta)}
+.barra{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.marca{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;color:var(--tinta);text-decoration:none;letter-spacing:-.03em;min-height:44px}
+.marca i{width:14px;height:14px;background:var(--acento);display:block}
+nav.menu{display:flex;gap:4px;align-items:center}
+nav.menu a.enlace{color:var(--tinta);text-decoration:none;font-size:.94rem;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+nav.menu a.enlace:hover{text-decoration:underline;text-underline-offset:5px}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;background:var(--acento);color:#fff;text-decoration:none;font-family:var(--cuerpo);font-weight:700;padding:12px 22px;border:1px solid var(--acento);border-radius:0;font-size:1rem;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s;touch-action:manipulation}
+.boton:hover{background:var(--papel);color:var(--tinta);border-color:var(--tinta)}
+.boton.sec{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.boton.sec:hover{background:var(--tinta);color:var(--papel)}
 .boton.peq{min-height:44px;padding:9px 16px;font-size:.93rem}
+.boton.inv{background:var(--papel);color:var(--tinta);border-color:var(--papel)}
+.boton.inv:hover{background:var(--acento-claro);border-color:var(--acento-claro);color:var(--tinta)}
+
+/* rejilla de seccion */
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.sn{grid-column:1/3;padding-top:.3rem;display:flex;flex-direction:column;gap:4px}
+.sn b{font-family:var(--mono);font-size:1rem;font-weight:500;color:var(--acento)}
+.sh{grid-column:3/11;margin-bottom:56px}
+.sh h2{margin-bottom:.4em;max-width:18ch}
+.sb{grid-column:1/-1}
+.sec-top{border-top:1px solid var(--tinta)}
 
 /* hero */
-.hero{padding:56px 0 80px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center;min-height:calc(100dvh - 68px - 56px)}
-.hero .sub{font-size:1.08rem}
-.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.garantias{display:grid;gap:10px;margin:32px 0 0;padding:28px 0 0;list-style:none;font-size:.93rem;color:var(--texto);border-top:1px solid var(--linea)}
-.garantias li{display:flex;gap:10px;align-items:center}
-.garantias svg{flex:none;color:var(--verde)}
+.hero{padding:0}
+.hero-grid{min-height:calc(100dvh - 64px);align-content:center;padding-top:72px;padding-bottom:0;row-gap:64px}
+.hero-txt{grid-column:1/8}
+.hero-pieza{grid-column:8/13;align-self:start}
+.hero .micro{display:block;margin-bottom:28px;color:var(--acento-osc)}
+.hero .sub{margin-top:28px;max-width:52ch}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.garantias{grid-column:1/-1;margin:0;padding:0;list-style:none;font-size:.95rem;color:var(--tinta);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;border-top:1px solid var(--tinta)}
+.garantias li{grid-column:span 4;padding:16px 0 20px}
+.garantias li+li{border-left:1px solid var(--linea);padding-left:24px;margin-left:-12px}
 
-/* maqueta */
-.maqueta{position:relative;margin-top:15px;background:var(--papel);border:1px solid var(--linea-f);border-radius:18px;box-shadow:var(--sombra);overflow:hidden}
-.maqueta-top{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--linea);background:var(--base);font-family:var(--mono);font-size:.74rem;color:var(--suave)}
-.maqueta-top i{width:9px;height:9px;border-radius:50%;background:var(--linea-f)}
-.maqueta-top span{margin-left:8px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.maqueta-cuerpo{padding:6px 18px 18px}
-.maqueta-nota{margin:0;padding:12px 18px 14px;border-top:1px solid var(--linea);font-size:.8rem;color:var(--suave);background:var(--base)}
-.scroll{overflow-x:auto}
-.panel{width:100%;border-collapse:collapse;font-size:.86rem}
-.panel th{text-align:left;color:var(--suave);font-weight:500;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;padding:14px 8px 9px 0;border-bottom:1px solid var(--linea)}
-.panel td{padding:12px 8px 12px 0;border-bottom:1px solid var(--linea);vertical-align:middle;color:var(--tinta);font-weight:500}
-.panel td.num,.panel th.num{text-align:right;white-space:nowrap;padding-right:0;padding-left:8px;font-family:var(--mono);font-variant-numeric:tabular-nums}
-.panel th.num{font-family:var(--cuerpo)}
-.panel .venc{color:var(--verde-osc);font-weight:600}
-.panel .cero{color:var(--suave);font-weight:400}
-.panel tbody tr:last-child td{border-bottom:0;font-weight:700;background:linear-gradient(var(--hundido),var(--hundido));}
-.panel tr.total td:first-child{padding-left:10px;border-radius:8px 0 0 8px}
-.panel tr.total td:last-child{padding-right:10px;border-radius:0 8px 8px 0}
-.panel tr.total td{padding-top:12px}
-.chip{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;padding:0 8px;border-radius:99px;background:var(--verde-tinte);color:var(--verde-osc);font-family:var(--mono);font-size:.78rem;font-weight:600}
-.sello{position:absolute;right:16px;top:-15px;display:flex;align-items:center;gap:8px;background:var(--tinta);color:#f1efe8;font-size:.78rem;font-weight:500;padding:8px 12px;border-radius:10px;box-shadow:0 14px 26px -14px rgba(20,30,25,.6);animation:flota 5s ease-in-out 3}
-.sello b{font-weight:600}
-.pulso{position:relative;width:8px;height:8px;border-radius:50%;background:#7ec2a7;flex:none}
-.pulso::after{content:"";position:absolute;inset:0;border-radius:50%;background:#7ec2a7;animation:pulso 2.2s ease-out 4}
-.pulso.v{background:var(--verde)}.pulso.v::after{background:var(--verde)}
-@keyframes pulso{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
-@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+/* pieza del hero: tabla real */
+.pieza{border:1px solid var(--tinta);background:var(--campo)}
+.pieza table{width:100%;border-collapse:collapse;font-size:.88rem}
+.pieza caption{text-align:left;padding:12px 14px;border-bottom:1px solid var(--tinta);font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--suave)}
+.pieza th{text-align:left;font-family:var(--mono);color:var(--suave);font-weight:500;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;padding:10px 0 8px 14px;border-bottom:1px solid var(--linea)}
+.pieza td{padding:12px 0 12px 14px;border-bottom:1px solid var(--linea);color:var(--tinta);font-weight:500;line-height:1.3}
+.pieza td.num,.pieza th.num{text-align:right;white-space:nowrap;padding-right:14px}
+.pieza td.num{font-size:.84rem}
+.pieza .venc{color:var(--acento-osc);font-weight:700}
+.pieza .cero{color:var(--suave);font-weight:400}
+.pieza tbody tr:last-child td{border-bottom:0;font-weight:700;border-top:1px solid var(--tinta)}
+.cron{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--tinta)}
+.cron li{padding:12px 0 12px 14px;border-left:1px solid var(--linea);font-family:var(--mono);font-size:.7rem;color:var(--suave);line-height:1.3}
+.cron li:first-child{border-left:0}
+.cron b{display:block;font-size:1.45rem;font-weight:500;letter-spacing:-.04em;color:var(--tinta);line-height:1.1;margin-bottom:2px}
+.cron li.on{border-top:0;box-shadow:none;background:var(--tinta);color:#cfd6d1}
+.cron li.on b{color:var(--acento-claro)}
+.pieza-nota{margin:0;padding:12px 14px;border-top:1px solid var(--tinta);font-size:.8125rem;color:var(--suave)}
 
-.tira{position:relative;display:grid;grid-template-columns:repeat(5,1fr);padding:20px 18px 18px;border-top:1px solid var(--linea)}
-.tira-l{position:absolute;left:18px;right:18px;top:27.75px;height:1.5px;background:var(--linea-f)}
-.tp{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--mono);font-size:.74rem;color:var(--suave)}
-.tp i{width:16px;height:16px;border-radius:50%;background:var(--papel);border:1.5px solid var(--verde);position:relative}
-.tp.on{color:var(--verde-osc);font-weight:600}
-.tp.on i{background:var(--verde)}
-.tp.on i::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--verde);animation:pulso 2.4s ease-out 4}
-/* linea de tiempo */
-.tiempo{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
-.tiempo li{position:relative;display:grid;grid-template-columns:28px 1fr;column-gap:14px;padding-bottom:20px}
-.tiempo li:last-child{padding-bottom:0}
-.tiempo li::before{content:"";position:absolute;left:13.25px;top:26px;bottom:-2px;width:1.5px;background:var(--linea-f)}
-.tiempo li:last-child::before{display:none}
-.tiempo .nodo{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--verde);background:var(--papel);display:grid;place-items:center;font-family:var(--mono);font-size:.7rem;font-weight:600;color:var(--verde-osc);position:relative}
-.tiempo .nodo.activo{background:var(--verde);color:#fff}
-.tiempo .nodo.activo::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--verde);animation:pulso 2.4s ease-out 4}
-.tiempo b{display:block;font-family:var(--sans);color:var(--tinta);font-size:.95rem;line-height:1.35;padding-top:3px}
-.tiempo small{display:block;color:var(--suave);font-size:.84rem;line-height:1.4}
-
-/* bento */
-.cab-sec{max-width:62ch;margin-bottom:44px}
-.bento{display:grid;grid-template-columns:2fr 1fr;gap:18px}
-.bento .fila2{grid-column:1/-1;display:grid;grid-template-columns:1fr 2fr;gap:18px}
-.celda{background:var(--papel);border:1px solid var(--linea);border-radius:20px;padding:30px;box-shadow:var(--sombra);position:relative;overflow:hidden;transition:transform .35s var(--ease),border-color .25s}
-.celda:hover{transform:translateY(-2px);border-color:var(--verde-borde)}
-.celda{display:flex;flex-direction:column}.celda>.h-tiempo{flex:1}.aisla{margin-top:auto!important;padding-top:0}.celda h3{margin-bottom:.4em}
-.celda p{color:var(--suave);margin:0 0 1em;font-size:.96rem}
-.celda.oscura{background:var(--tinta);border-color:var(--tinta);color:#d6dbd5}
-.celda.oscura h3{color:#fff}.celda.oscura p{color:#b9c1ba}
-.celda.tinte{background:var(--verde-tinte);border-color:var(--verde-borde)}
-.icono{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--verde-tinte);color:var(--verde);margin-bottom:18px}
-.celda.oscura .icono{background:rgba(255,255,255,.08);color:#9fd6bf}
-.celda.tinte .icono{background:var(--papel)}
-.h-tiempo{display:grid;grid-template-columns:5fr 4fr;gap:28px;align-items:start}
-.lista-int{list-style:none;margin:18px 0 0;padding:0}
-.lista-int li{padding:14px 0;border-top:1px solid var(--verde-borde);font-weight:700;color:var(--tinta);font-family:var(--sans)}
-.lista-int small{display:block;font-weight:400;font-family:var(--cuerpo);color:var(--suave);font-size:.88rem;margin-top:2px}
-.aisla{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.celda p+.aisla{margin-top:20px!important}
-.aisla div{border:1px solid var(--linea);border-radius:12px;padding:14px;background:var(--base);font-size:.84rem;color:var(--suave);line-height:1.4}
-.aisla b{display:block;color:var(--tinta);font-family:var(--sans);font-size:.9rem;margin-bottom:6px}
-.aisla code{font-family:var(--mono);font-size:.78rem;color:var(--verde-osc);display:block;margin-top:6px}
-.nota-int{margin-top:26px;max-width:92ch}
+/* panel */
+.dos-col{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.cinco{grid-column:1/6;padding:0}
+.cinco p{max-width:46ch}
+.avisos{grid-column:7/13;align-self:start;list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
+.avisos li{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--linea)}
+.avisos .k{font-family:var(--mono);font-size:2rem;font-weight:500;letter-spacing:-.04em;color:var(--tinta);line-height:1}
+.avisos .k.on{color:var(--acento)}
+.avisos b{display:block;color:var(--tinta);font-weight:600}
+.avisos small{display:block;color:var(--suave);font-size:.88rem}
+.nunca{margin-top:48px;padding-top:24px;border-top:1px solid var(--tinta)}
+.nunca h3{font-size:1.5rem;letter-spacing:-.025em}
+.dos-col{margin-bottom:72px}
+.fila2{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin-top:0;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta)}
+.fila2>div{padding:48px 0}
+.fila2 .int{grid-column:1/6}
+.fila2 .sep{grid-column:7/13;border-left:1px solid var(--linea);padding-left:24px;margin-left:-12px}
+.lista-int{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--tinta)}
+.lista-int li{padding:14px 0;border-bottom:1px solid var(--linea);font-weight:700;color:var(--tinta)}
+.lista-int small{display:block;font-weight:400;color:var(--suave);font-size:.9rem;margin-top:2px}
+.aisla{width:100%;border-collapse:collapse;margin-top:20px;font-size:.88rem;border-top:1px solid var(--tinta)}
+.aisla td{padding:10px 0;border-bottom:1px solid var(--linea);color:var(--suave)}
+.aisla td:first-child{color:var(--tinta);font-weight:600}
+.aisla td:last-child{text-align:right;font-family:var(--mono);color:var(--acento-osc)}
+.nota-int{margin-top:32px;max-width:92ch}
 
 /* pasos */
-.pasos{list-style:none;margin:0;padding:0;border-top:1px solid var(--linea-f)}
-.paso{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,1.3fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--linea-f);align-items:baseline}
-.paso .n{font-family:var(--mono);font-size:1rem;color:var(--verde);font-weight:500}
-.paso h3{margin:0;font-size:1.2rem}
-.paso p{margin:0;color:var(--suave)}
+.pasos{list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
+.paso{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:32px 0;border-bottom:1px solid var(--linea);align-items:baseline}
+.paso .n{grid-column:1/3;font-family:var(--mono);font-size:clamp(2.4rem,5vw,4.5rem);line-height:.9;font-weight:500;letter-spacing:-.05em;color:var(--tinta)}
+.paso h3{grid-column:3/7;margin:0;font-size:1.5rem;letter-spacing:-.025em}
+.paso p{grid-column:8/13;margin:0}
 
 /* calculadora */
-.fondo{background:var(--hundido);border-block:1px solid var(--linea)}
-.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
-.calc{background:var(--papel);border:1px solid var(--linea-f);border-radius:20px;padding:28px;box-shadow:var(--sombra)}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.campo{display:flex;flex-direction:column;gap:8px}
+.fondo{background:var(--banda);border-block:1px solid var(--tinta)}
+.calc-txt{grid-column:3/8;grid-row:1}
+.campos{grid-column:8/13;grid-row:1}
+.resultado{grid-column:3/8;grid-row:2}
+.calc-notas{grid-column:8/13;grid-row:2}
+.calc-notas .letra-pequena{margin:0 0 16px}
+.calc-notas{margin-top:32px}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;align-self:start}
+.campo{display:flex;flex-direction:column;gap:8px;padding:14px 0 18px;border-top:1px solid var(--tinta);justify-content:space-between}
 .campo label{font-weight:600;font-size:.9rem;color:var(--tinta);line-height:1.3}
-.campo input{width:100%;min-height:46px;font-size:1.05rem;padding:10px 12px;border:1px solid #8b948d;border-radius:10px;font-family:var(--mono);color:var(--tinta);background:#fff;transition:border-color .2s,box-shadow .2s}
-.campo input:hover{border-color:var(--tinta)}
-.campo input:focus-visible{outline:3px solid var(--verde-osc);outline-offset:1px}
-.campo input[aria-invalid=true]{border-color:#8a2f1f;background:#fff8f6}
-.err{margin:0;font-size:.8rem;color:#8a2f1f;min-height:0}
-.resultado{background:var(--verde-tinte);border:1px solid var(--verde-borde);border-radius:14px;padding:20px;margin-top:20px}
-.resultado .grande{font-family:var(--mono);font-size:2.1rem;font-weight:600;color:var(--verde-osc);line-height:1.1;letter-spacing:-.03em}
-.resultado p{margin:.5em 0 0;font-size:.95rem;color:var(--texto)}
+.campo input{width:100%;min-height:48px;font-size:1.15rem;padding:10px 12px;border:1px solid var(--tinta);border-radius:0;font-family:var(--mono);color:var(--tinta);background:var(--campo)}
+.campo input:hover{background:#fff}
+.campo input[aria-invalid=true]{border-color:var(--error);border-width:2px}
+.err{margin:0;font-size:.8rem;color:var(--error);min-height:0}
+.resultado{border-top:3px solid var(--tinta);padding-top:20px;margin-top:32px;align-self:start}
+.resultado .grande{font-family:var(--cuerpo);font-size:clamp(2.4rem,5vw,3.75rem);font-weight:600;color:var(--acento);line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.resultado .u{font-size:.42em;font-weight:500;letter-spacing:-.01em;color:var(--tinta)}
+.resultado p{margin:.7em 0 0;font-size:.98rem;color:var(--tinta)}
 
 /* planes */
-.planes{border-top:1px solid var(--linea-f)}
-.plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1.3fr) auto;gap:32px;padding:32px 0;border-bottom:1px solid var(--linea-f);align-items:center;position:relative}
-.plan.destacado{background:var(--papel);margin:0 -24px;padding:36px 24px;border:1px solid var(--verde);border-radius:20px;box-shadow:var(--sombra)}
-.plan .cinta{display:inline-block;font-family:var(--mono);font-size:.7rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;background:var(--verde);color:#fff;padding:3px 10px;border-radius:99px;margin-bottom:10px}
-.plan h3{font-size:1.5rem;margin:0 0 6px;letter-spacing:-.02em}
-.precio{word-spacing:-.32em;font-family:var(--mono);font-size:2.4rem;font-weight:600;color:var(--tinta);line-height:1;letter-spacing:-.04em}
+.planes{border-top:1px solid var(--tinta)}
+.plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1.3fr) auto;gap:32px;padding:36px 0;border-bottom:1px solid var(--linea);align-items:start}
+.plan.destacado{position:relative;isolation:isolate;color:#c9d1cc;border-bottom:0;padding-top:40px;padding-bottom:40px}
+.plan.destacado::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:var(--tinta)}
+.plan.destacado h3,.plan.destacado .precio{color:#fff}
+.plan.destacado .letra-pequena,.plan.destacado .precio span{color:#b3bcb6}
+.plan.destacado .porempresa{color:var(--acento-claro)}
+.plan .cinta{display:block;font-family:var(--mono);font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--acento-claro);margin-bottom:10px}
+.plan h3{font-size:2rem;margin:0 0 8px;letter-spacing:-.035em}
+.precio{word-spacing:-.32em;font-family:var(--mono);font-size:3rem;font-weight:500;color:var(--tinta);line-height:1;letter-spacing:-.05em}
 .precio span{word-spacing:0;white-space:nowrap;font-family:var(--cuerpo);font-size:.88rem;font-weight:400;color:var(--suave);letter-spacing:0;margin-left:4px}
-.porempresa{font-size:.88rem;color:var(--verde-osc);font-weight:600;margin:10px 0 0}
-.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
-.plan li{padding:3px 0 3px 26px;position:relative;font-size:.94rem}
-.plan li::before{content:"";position:absolute;left:3px;top:.85em;width:10px;height:5.5px;border-left:1.5px solid var(--verde);border-bottom:1.5px solid var(--verde);transform:rotate(-45deg)}
+.porempresa{font-size:.9rem;color:var(--acento-osc);font-weight:600;margin:12px 0 0;text-wrap:balance}
+.plan ul{list-style:none;padding:0;margin:0;border-top:1px solid currentColor}
+.plan li{padding:6px 0;font-size:.94rem;border-bottom:1px solid rgba(128,128,120,.35)}
 .plan .boton{white-space:nowrap}
-.leyenda{margin:22px 0 0;max-width:100ch}
+.leyenda{margin:24px 0 0;max-width:100ch}
 
 /* lista de espera */
-.espera{padding-top:24px}
-.espera-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.le{margin:0;max-width:none;box-shadow:var(--sombra);padding:28px}
-.le h3,.le h2{font-family:var(--sans);color:var(--tinta);letter-spacing:-.02em}
-.le button{font-family:var(--cuerpo);border-radius:10px;min-height:48px;transition:transform .25s var(--ease),background-color .2s;touch-action:manipulation}
-.le button:not(:disabled):hover{background:var(--verde-osc);transform:translateY(-1px)}
-.le button:not(:disabled):active{transform:scale(.98)}
-.le input[type=email]{border-radius:10px}
+.espera{padding-top:72px}
+.comp{padding:56px 0}
+.espera .sh{margin-bottom:0}
+.espera-form{grid-column:7/13;grid-row:1}
+.espera-txt{grid-column:1/7}
+.espera-txt h2{max-width:14ch}
+main .le{margin:0;max-width:none;padding:24px;border:1px solid var(--tinta);border-radius:0;box-shadow:none;background:var(--campo);color:var(--texto)}
+main .le h3,main .le h2{font-family:var(--cuerpo);color:var(--tinta);letter-spacing:-.025em;font-size:1.3rem}
+main .le label.le-etq{font-weight:600}
+main .le input[type=email]{border-radius:0;border:1px solid var(--tinta);background:#fff}
+main .le button{font-family:var(--cuerpo);font-weight:700;border-radius:0;min-height:48px;border:1px solid var(--acento);transition:background-color .15s,color .15s;touch-action:manipulation}
+main .le button:not(:disabled):hover{background:var(--papel);color:var(--tinta);border-color:var(--tinta)}
+main .le .le-aviso,main .le .le-ok{border-radius:0;background:var(--banda);color:var(--tinta);border-color:var(--linea);border-left-color:var(--tinta)}
 
 /* comparativa */
-.comparar{width:100%;border-collapse:collapse;margin-top:10px;font-size:.93rem}
+.comparar{width:100%;border-collapse:collapse;font-size:.95rem}
 .comparar caption{text-align:left;padding:0 0 14px}
-.comparar th,.comparar td{padding:14px 16px 14px 0;border-bottom:1px solid var(--linea-f);text-align:left;vertical-align:top}
-.comparar thead th{color:var(--suave);font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;border-top:1px solid var(--linea-f)}
-.comparar td:first-child{font-weight:700;color:var(--tinta);font-family:var(--sans)}
-.comparar tr.nosotros td{background:var(--verde-tinte)}
-.comparar tr.nosotros td:first-child{padding-left:14px;border-radius:10px 0 0 10px}
-.comparar tr.nosotros td:last-child{border-radius:0 10px 10px 0;padding-right:14px}
+.comparar th,.comparar td{padding:16px 20px 16px 0;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top}
+.comparar thead th{color:var(--suave);font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;border-top:1px solid var(--tinta);border-bottom-color:var(--tinta)}
+.comparar td:first-child{font-weight:700;color:var(--tinta)}
+.comparar tr.nosotros td{color:var(--tinta);border-bottom:1px solid var(--tinta);border-top:1px solid var(--tinta);font-weight:600}
+.comparar tr.nosotros td:first-child{color:var(--acento-osc)}
 
 /* faq */
-details{border-bottom:1px solid var(--linea-f)}
-details:first-child{border-top:1px solid var(--linea-f)}
-summary{cursor:pointer;font-family:var(--sans);font-weight:600;color:var(--tinta);padding:18px 40px 18px 0;list-style:none;position:relative;min-height:44px;transition:color .2s}
-summary:hover{color:var(--verde)}
+.faq{grid-column:3/13;border-top:1px solid var(--tinta)}
+details{border-bottom:1px solid var(--linea)}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem;color:var(--tinta);padding:18px 48px 18px 0;list-style:none;position:relative;min-height:44px}
+summary:hover{text-decoration:underline;text-underline-offset:4px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:6px;top:50%;width:9px;height:9px;margin-top:-7px;border-right:1.5px solid var(--verde);border-bottom:1.5px solid var(--verde);transform:rotate(45deg);transition:transform .3s var(--ease)}
-details[open] summary::after{transform:rotate(-135deg);margin-top:-3px}
-details p{color:var(--suave);padding-right:40px;margin:0 0 18px;max-width:70ch}
-.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:64px;align-items:start}
-.faq-grid .cab-sec{margin:0;position:sticky;top:96px}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-family:var(--mono);font-size:1.5rem;font-weight:400;line-height:1.2;color:var(--acento)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--texto);padding-right:48px;margin:0 0 20px;max-width:64ch}
+.faq-cab{grid-column:1/5}
+.faq-cab h2{max-width:10ch}
 
 /* cierre y pie */
-.cierre{padding:96px 0}
-.cierre-grid{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:end;border-top:1px solid var(--linea-f);padding-top:56px}
-.cierre h2{font-size:clamp(1.6rem,3.4vw,2.4rem);max-width:20ch;margin:0}
-.cierre .acciones{margin:0;justify-content:flex-end}
-footer{background:var(--tinta);color:#c3cbc4;padding:52px 0 32px;font-size:.92rem}
+.cierre{background:var(--tinta);padding:104px 0 96px;color:#c9d1cc}
+.cierre .g{align-items:end;row-gap:40px}
+.cierre h2{grid-column:1/9;color:#fff;font-size:clamp(2.2rem,5.4vw,4.75rem);line-height:.98;letter-spacing:-.045em;margin:0;max-width:16ch}
+.cierre .acciones{grid-column:9/13;margin:0;justify-content:flex-end}
+footer{background:var(--tinta);color:#b3bcb6;padding:0 0 32px;font-size:.92rem}
+footer .contenedor{border-top:1px solid #3a4540;padding-top:40px}
 footer a{color:#e6ece7}
 footer a:hover{color:#fff}
 footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px}
-footer h3{color:#fff;margin:0 0 12px;font-size:.92rem;font-family:var(--sans)}
+footer h3{color:#fff;margin:0 0 12px;font-size:.8125rem;font-family:var(--mono);font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 footer ul{list-style:none;margin:0;padding:0}
 footer li{margin-bottom:8px}
-.pie{border-top:1px solid #34413a;margin-top:32px;padding-top:20px;font-size:.84rem;color:#a7b1aa}
+.pie{border-top:1px solid #3a4540;margin-top:32px;padding-top:20px;font-size:.84rem;color:#a7b1aa}
+.cierre a:focus-visible,footer a:focus-visible,.banda a:focus-visible,.plan.destacado a:focus-visible{outline-color:var(--acento-claro)}
 
-/* revelado */
-.rv{opacity:1;transform:none}
-.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
-.js .rv.visto{opacity:1;transform:none}
-.entra{animation:entra .8s var(--ease) both;animation-delay:calc(var(--i,0)*110ms + 60ms)}
-@keyframes entra{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-
-@media (max-width:980px){
+@media (max-width:1023px){
+  .hero-txt,.hero-pieza{grid-column:1/-1}
+  .hero-pieza{margin-top:0}
+  .hero-grid{min-height:0;row-gap:48px}
+  .sn{grid-column:1/-1;flex-direction:row;gap:12px;align-items:baseline;margin-bottom:16px;padding-top:0}
+  .sh{grid-column:1/-1;margin-bottom:40px}
+  .cinco,.avisos,.fila2 .int,.fila2 .sep,.calc-txt,.campos,.resultado,.calc-notas,.espera-form,.espera-txt,.faq,.faq-cab,.cierre h2{grid-column:1/-1;grid-row:auto}
+  .fila2 .sep{border-left:0;padding-left:0;margin-left:0;border-top:1px solid var(--linea)}
+  .campos{margin-top:24px}
+  .calc-notas{margin-top:24px}
+  .espera-form{margin-top:32px}
+  .faq{margin-top:16px}
   .plan{grid-template-columns:1fr 1fr;gap:20px 28px}
-  .plan .boton{justify-self:start}
-  .h-tiempo{grid-template-columns:1fr}
-  .paso{grid-template-columns:56px 1fr;gap:6px 16px}
-  .paso p{grid-column:2}
+  .paso .n{grid-column:1/4}.paso h3{grid-column:4/-1}.paso p{grid-column:4/-1;margin-top:8px}
 }
 @media (max-width:767px){
-  section{padding:56px 0}
+  section{padding:64px 0}
   .contenedor{padding:0 20px}
-  .hero{padding:32px 0 48px}
-  .hero-grid{min-height:0;gap:36px}
-  .hero-grid,.dos,.espera-grid,.faq-grid,.cierre-grid,footer .cols,.bento,.bento .fila2,.campos,.plan{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{padding-top:36px;padding-bottom:48px}
   nav.menu a.enlace{display:none}
-  .plan.destacado{margin:0 -12px;padding:28px 12px}
-  .celda{padding:24px}
-  .faq-grid{gap:24px}.faq-grid .cab-sec{position:static}
-  .cierre .acciones{justify-content:flex-start}
-  .cierre-grid{padding-top:36px}
-  .espera-grid{gap:32px}
-  .sello{display:none}.maqueta-cuerpo{padding:2px 12px 12px}.panel{font-size:.74rem}.panel td.num,.panel th.num{padding-left:6px}.panel th{font-size:.62rem;letter-spacing:.02em}.chip{min-width:22px;padding:0 6px}.tira{padding:18px 12px 16px}.tira-l{left:12px;right:12px}
-  .calc{padding:20px}
+  .plan,footer .cols,.campos{grid-template-columns:minmax(0,1fr)}
+  .plan.destacado{padding-top:32px;padding-bottom:32px}
   .boton{width:100%}
   nav.menu .boton{width:auto}
   .acciones .boton{flex:1 1 100%}
+  .pieza table{font-size:13px}
+  .pieza td,.pieza th{padding-left:10px}
+  .pieza td.num,.pieza th.num{padding-right:10px}
+  .pieza td.num{font-size:13px}
+  .pieza th{font-size:13px;letter-spacing:0;text-transform:none}
+  .pieza .av{display:none}
+  .pieza caption{font-size:13px}
+  .cron li{padding-left:8px;font-size:13px}.cron b{font-size:1.3rem}
+  .garantias{grid-template-columns:1fr}
+  .garantias li,.garantias li+li{grid-column:1;border-left:0;margin-left:0;padding:12px 0;border-bottom:1px solid var(--linea)}
+  .sh{margin-bottom:28px}
+  .dos-col{margin-bottom:48px}
+  .nunca{margin-top:32px}
+  .fila2>div{padding:32px 0}
+  .fila2 .int{padding-bottom:32px}
+  .comp{padding:40px 0}
+  .comparar,.comparar tbody,.comparar tr,.comparar td{display:block}
+  .comparar caption{display:block;width:100%}
+  .sh h2,.faq-cab h2{max-width:none}
+  .pieza caption{text-transform:none;letter-spacing:0}
+  .comparar thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .comparar tr{padding:14px 0;border-bottom:1px solid var(--linea)}
+  .comparar th,.comparar td{padding:3px 0;border:0}
+  .comparar tr.nosotros{border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta)}
+  .comparar tr.nosotros td{border:0}
+  .comparar td[data-t]::before{content:attr(data-t) ": ";color:var(--suave);font-weight:400}
+  .comparar td:first-child{font-size:1.05rem}
+  footer li{margin-bottom:0}
+  footer li a{display:inline-block;padding:12px 0}
+  .cierre .g{row-gap:32px}
+  .cierre .acciones{grid-column:1/-1;justify-content:stretch}
+  .avisos li{grid-template-columns:72px 1fr}.avisos .k{font-size:1.5rem}
+  .paso .n{grid-column:1/-1;margin-bottom:8px}.paso h3,.paso p{grid-column:1/-1}
+  .cierre{padding:64px 0}
   .comparar{font-size:.88rem}
-  .scroll{-webkit-overflow-scrolling:touch}
-  .cab-sec{margin-bottom:28px}
+  summary{padding-right:36px}details p{padding-right:0}
+  main .le{padding:18px}
 }
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .rv{opacity:1;transform:none}
-}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 <link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/">
 <meta property="og:type" content="website">
@@ -287,10 +301,7 @@ footer li{margin-bottom:8px}
 
 <header class="cabecera">
   <div class="contenedor barra">
-    <a class="marca" href="#inicio" aria-label="Pagaplazo, inicio">
-      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="23" rx="7" stroke="#1f6a56" stroke-width="1.5"/><path d="M7 17.5V8.5M7 12h6.2a3.3 3.3 0 0 0 0-6.6H7" transform="translate(0 2.4)" stroke="#1f6a56" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.6" cy="18.4" r="1.6" fill="#1f6a56"/></svg>
-      <span translate="no" style="color:var(--tinta)">Paga<span>plazo</span></span>
-    </a>
+    <a class="marca" href="#inicio" aria-label="Pagaplazo, inicio"><i aria-hidden="true"></i><span translate="no">Pagaplazo</span></a>
     <nav class="menu" aria-label="Principal">
       <a class="enlace" href="#panel">Panel</a>
       <a class="enlace" href="#como">Cómo funciona</a>
@@ -305,148 +316,144 @@ footer li{margin-bottom:8px}
 <main id="inicio" tabindex="-1">
 
 <section class="hero">
-  <div class="contenedor hero-grid">
-    <div>
-      <span class="etiqueta entra" style="--i:0">Para asesorías y gestorías</span>
-      <h1 class="entra" style="--i:1">Las facturas vencidas de todos tus clientes, en un solo panel</h1>
-      <p class="sub entra" style="--i:2">Pagaplazo manda avisos de pago educados por email a los deudores de cada cliente tuyo, a nombre de su empresa y con su enlace de pago. Tú lo ves todo en un panel y dejas de recordar facturas una a una. Nunca tocamos el dinero.</p>
-      <div class="acciones entra" style="--i:3">
-        <a class="boton" href="#lista-espera-0">Apuntarme a la lista de espera <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="boton sec" href="#planes">Ver planes desde 39&nbsp;€/mes</a>
+  <div class="contenedor g hero-grid">
+    <div class="hero-txt">
+      <span class="micro">Para asesorías y gestorías</span>
+      <h1>Las facturas vencidas de todos tus clientes, en un solo panel</h1>
+      <p class="sub">Pagaplazo manda avisos de pago educados por email a los deudores de cada cliente tuyo, a nombre de su empresa y con su enlace de pago. Tú lo ves todo en un panel y dejas de recordar facturas una a una. Nunca tocamos el dinero.</p>
+      <div class="acciones">
+        <a class="boton" href="#lista-espera-0">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a>
+        <a class="boton sec" href="#planes">Ver planes desde 39&nbsp;€/mes <span aria-hidden="true">→</span></a>
       </div>
-      <ul class="garantias entra" style="--i:4">
-        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Holded, Quipu o CSV por cada empresa</li>
-        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Sin WhatsApp ni llamadas</li>
-        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.2 3L14 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Precios + IVA, 10 empresas por 39&nbsp;€</li>
-      </ul>
     </div>
-    <aside class="maqueta entra" style="--i:3" aria-label="Ejemplo del panel multiempresa">
-      <div class="maqueta-top"><i></i><i></i><i></i><span>Panel del despacho (datos inventados)</span></div>
-      <div class="maqueta-cuerpo">
-        <div class="scroll" tabindex="0" role="region" aria-label="Tabla de ejemplo con tres empresas">
-        <table class="panel">
-          <thead><tr><th scope="col">Empresa</th><th scope="col" class="num">Pendiente</th><th scope="col" class="num">Vencido</th><th scope="col" class="num">Avisos</th></tr></thead>
+    <aside class="hero-pieza" aria-label="Ejemplo del panel multiempresa">
+      <div class="pieza">
+        <div class="scroll" tabindex="0" role="region" aria-label="Tabla de ejemplo con tres empresas" style="overflow-x:auto">
+        <table>
+          <caption>Panel del despacho (datos inventados)</caption>
+          <thead><tr><th scope="col">Empresa</th><th scope="col" class="num">Pendiente</th><th scope="col" class="num">Vencido</th><th scope="col" class="num av">Avisos</th></tr></thead>
           <tbody>
-            <tr><td>Panadería Uno SL</td><td class="num">4.250,00&nbsp;€</td><td class="num venc">1.800,00&nbsp;€</td><td class="num"><span class="chip">3</span></td></tr>
-            <tr><td>Taller Dos SL</td><td class="num">12.900,50&nbsp;€</td><td class="num venc">5.120,00&nbsp;€</td><td class="num"><span class="chip">5</span></td></tr>
-            <tr><td>Estudio Tres</td><td class="num">980,00&nbsp;€</td><td class="num cero">0,00&nbsp;€</td><td class="num"><span class="chip">1</span></td></tr>
-            <tr class="total"><td>Total del despacho</td><td class="num">18.130,50&nbsp;€</td><td class="num">6.920,00&nbsp;€</td><td class="num">9</td></tr>
+            <tr><td>Panadería Uno SL</td><td class="num">4.250,00&nbsp;€</td><td class="num venc">1.800,00&nbsp;€</td><td class="num av">3</td></tr>
+            <tr><td>Taller Dos SL</td><td class="num">12.900,50&nbsp;€</td><td class="num venc">5.120,00&nbsp;€</td><td class="num av">5</td></tr>
+            <tr><td>Estudio Tres</td><td class="num">980,00&nbsp;€</td><td class="num cero">0,00&nbsp;€</td><td class="num av">1</td></tr>
+            <tr><td>Total del despacho</td><td class="num">18.130,50&nbsp;€</td><td class="num">6.920,00&nbsp;€</td><td class="num av">9</td></tr>
           </tbody>
         </table>
         </div>
+        <ol class="cron" aria-label="Calendario de avisos: 3 días antes, el día, y a los 7, 15 y 30 días">
+          <li><b>-3</b>días</li><li><b>0</b>vence</li><li class="on"><b>+7</b>días</li><li><b>+15</b>días</li><li><b>+30</b>días</li>
+        </ol>
+        <p class="pieza-nota">Aviso a +7 días a nombre de Taller Dos SL. Ejemplo ilustrativo: cada aviso sale con el nombre y la dirección de respuesta de la empresa a la que pertenece la factura.</p>
       </div>
-      <div class="tira" role="img" aria-label="Calendario de avisos: 3 días antes, el día, y a los 7, 15 y 30 días">
-        <span class="tira-l"></span>
-        <span class="tp"><i></i>-3 d</span><span class="tp"><i></i>0</span><span class="tp on"><i></i>+7 d</span><span class="tp"><i></i>+15 d</span><span class="tp"><i></i>+30 d</span>
-      </div>
-      <div class="sello" aria-hidden="true"><span class="pulso"></span><span><b>Aviso a +7 días</b> a nombre de Taller Dos SL</span></div>
-      <p class="maqueta-nota">Ejemplo ilustrativo. Cada aviso sale con el nombre y la dirección de respuesta de la empresa a la que pertenece la factura.</p>
     </aside>
+    <ul class="garantias">
+      <li>Holded, Quipu o CSV por cada empresa</li>
+      <li>Sin WhatsApp ni llamadas</li>
+      <li>Precios + IVA, 10 empresas por 39&nbsp;€</li>
+    </ul>
   </div>
 </section>
 
-<section id="panel" style="padding-top:24px">
-  <div class="contenedor">
-    <div class="cab-sec rv">
-      <span class="etiqueta">El panel</span>
+<section id="panel" class="sec-top">
+  <div class="contenedor g">
+    <div class="sn"><b>01</b><span class="micro">El panel</span></div>
+    <div class="sh">
       <h2>Todas las empresas de tu cartera, con sus avisos al día</h2>
       <p class="sub">Una conexión por empresa. Pega la clave de la cuenta de cada cliente o sube su CSV. Sin instalar nada.</p>
     </div>
-    <div class="bento">
-      <article class="celda rv" style="--i:0">
-        <div class="h-tiempo">
-          <div>
-            <div class="icono"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M3 6.5l7 5 7-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <h3>Hasta cinco avisos por factura</h3>
-            <p>3 días antes del vencimiento, el día, y a los 7, 15 y 30 días. Llevan el nombre de la empresa, la factura, el importe y su enlace de pago, con un tono educado y sin amenazas. Si la factura se marca como pagada, los avisos paran.</p>
-          </div>
-          <ol class="tiempo" aria-label="Calendario de avisos">
-            <li><span class="nodo">1</span><div><b>3 días antes</b><small>Recordatorio previo al vencimiento</small></div></li>
-            <li><span class="nodo activo">2</span><div><b>El día del vencimiento</b><small>Con el enlace de pago de la empresa</small></div></li>
-            <li><span class="nodo">3</span><div><b>A los 7 días</b><small>Respuesta directa a la empresa</small></div></li>
-            <li><span class="nodo">4</span><div><b>A los 15 días</b><small>Mismo tono, sin amenazas</small></div></li>
-            <li><span class="nodo">5</span><div><b>A los 30 días</b><small>Último aviso de la serie</small></div></li>
-          </ol>
+  </div>
+  <div class="contenedor">
+    <div class="dos-col">
+      <div class="cinco">
+        <h3>Hasta cinco avisos por factura</h3>
+        <p>3 días antes del vencimiento, el día, y a los 7, 15 y 30 días. Llevan el nombre de la empresa, la factura, el importe y su enlace de pago, con un tono educado y sin amenazas. Si la factura se marca como pagada, los avisos paran.</p>
+        <div class="nunca">
+          <h3>Nunca tocamos el dinero</h3>
+          <p>Los deudores pagan con el enlace de pago o el IBAN de la propia empresa. Nosotros solo enviamos los avisos. Sin WhatsApp: todo va por email.</p>
         </div>
-      </article>
-      <article class="celda oscura rv" style="--i:1">
-        <div class="icono"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2.5l6 2.3v4.6c0 3.7-2.5 6.4-6 8.1-3.5-1.7-6-4.4-6-8.1V4.8l6-2.3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.4 10l2 2 3.4-3.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>Nunca tocamos el dinero</h3>
-        <p>Los deudores pagan con el enlace de pago o el IBAN de la propia empresa. Nosotros solo enviamos los avisos. Sin WhatsApp: todo va por email.</p>
-      </article>
-      <div class="fila2">
-        <article class="celda tinte rv" style="--i:0">
-          <div class="icono"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6.5h4.2l1.3 1.8H17v7.2a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 15.5v-9z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
-          <h3>Trabaja con lo que ya usan tus clientes</h3>
-          <ul class="lista-int">
-            <li>Holded<small>Con la clave de API de la cuenta de cada empresa</small></li>
-            <li>Quipu<small>Con las credenciales de API de cada empresa</small></li>
-            <li>CSV o Excel<small>Para cualquier otro programa</small></li>
-          </ul>
-        </article>
-        <article class="celda rv" style="--i:1">
-          <div class="icono"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="3" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="3" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="11" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M11 14.2h6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
-          <h3>Cada empresa, por separado</h3>
-          <p>Cada empresa tiene sus facturas, sus avisos, su remitente y su enlace de pago. Dos empresas pueden tener una factura con el mismo número sin que se mezclen. Pausas facturas, deudores o empresas, y exportas el estado de cobros a CSV.</p>
-          <div class="aisla" aria-hidden="true">
-            <div><b>Panadería Uno SL</b>Factura repetida<code>Nº 0001</code></div>
-            <div><b>Taller Dos SL</b>Factura repetida<code>Nº 0001</code></div>
-          </div>
-        </article>
+      </div>
+      <ol class="avisos" aria-label="Calendario de avisos">
+        <li><span class="k">-3</span><div><b>3 días antes</b><small>Recordatorio previo al vencimiento</small></div></li>
+        <li><span class="k on">0</span><div><b>El día del vencimiento</b><small>Con el enlace de pago de la empresa</small></div></li>
+        <li><span class="k">+7</span><div><b>A los 7 días</b><small>Respuesta directa a la empresa</small></div></li>
+        <li><span class="k">+15</span><div><b>A los 15 días</b><small>Mismo tono, sin amenazas</small></div></li>
+        <li><span class="k">+30</span><div><b>A los 30 días</b><small>Último aviso de la serie</small></div></li>
+      </ol>
+    </div>
+  </div>
+  <div class="contenedor">
+    <div class="fila2">
+      <div class="int">
+        <h3>Trabaja con lo que ya usan tus clientes</h3>
+        <ul class="lista-int">
+          <li>Holded<small>Con la clave de API de la cuenta de cada empresa</small></li>
+          <li>Quipu<small>Con las credenciales de API de cada empresa</small></li>
+          <li>CSV o Excel<small>Para cualquier otro programa</small></li>
+        </ul>
+      </div>
+      <div class="sep">
+        <h3>Cada empresa, por separado</h3>
+        <p>Cada empresa tiene sus facturas, sus avisos, su remitente y su enlace de pago. Dos empresas pueden tener una factura con el mismo número sin que se mezclen. Pausas facturas, deudores o empresas, y exportas el estado de cobros a CSV.</p>
+        <table class="aisla" aria-hidden="true"><tbody>
+          <tr><td>Panadería Uno SL</td><td>Factura repetida</td><td>Nº 0001</td></tr>
+          <tr><td>Taller Dos SL</td><td>Factura repetida</td><td>Nº 0001</td></tr>
+        </tbody></table>
       </div>
     </div>
-    <p class="letra-pequena nota-int rv">Holded y Quipu dan acceso a su API según su plan y condiciones. Según la <a href="https://www.holded.com/en-us/developers/authentication">documentación pública de Holded</a>, la clave de API se genera en Ajustes &gt; API de cada cuenta de Holded; la documentación no dice qué planes incluyen la API ni si una clave sirve para varias empresas, así que asumimos una clave por empresa (<span class="pendiente">suposición sin confirmar</span>). De Quipu publica su <a href="https://quipuapp.github.io/api-v1-docs">API v1</a>, pero no hemos podido leer sus condiciones de acceso (<span class="pendiente">suposición sin confirmar</span>). Ninguno de los dos está probado con cuenta real.</p>
+    <p class="letra-pequena nota-int">Holded y Quipu dan acceso a su API según su plan y condiciones. Según la <a href="https://www.holded.com/en-us/developers/authentication">documentación pública de Holded</a>, la clave de API se genera en Ajustes &gt; API de cada cuenta de Holded; la documentación no dice qué planes incluyen la API ni si una clave sirve para varias empresas, así que asumimos una clave por empresa (<span class="pendiente">suposición sin confirmar</span>). De Quipu publica su <a href="https://quipuapp.github.io/api-v1-docs">API v1</a>, pero no hemos podido leer sus condiciones de acceso (<span class="pendiente">suposición sin confirmar</span>). Ninguno de los dos está probado con cuenta real.</p>
+  
   </div>
 </section>
 
-<section id="como" style="padding-top:24px">
-  <div class="contenedor">
-    <div class="cab-sec rv">
-      <span class="etiqueta">Cómo funciona</span>
-      <h2>Das de alta a tus clientes y los avisos salen solos</h2>
-    </div>
+<section id="como" class="sec-top" style="padding-bottom:96px">
+  <div class="contenedor g">
+    <div class="sn"><b>02</b><span class="micro">Cómo funciona</span></div>
+    <div class="sh"><h2>Das de alta a tus clientes y los avisos salen solos</h2></div>
+    <div class="sb">
     <ol class="pasos">
-      <li class="paso rv"><span class="n">01</span><h3>Contrata y añade empresas</h3><p>Elige plan, paga online y añade cada empresa cliente con su nombre comercial, su email de respuesta y su enlace de pago o IBAN.</p></li>
-      <li class="paso rv"><span class="n">02</span><h3>Conecta sus facturas</h3><p>Holded, Quipu o CSV, empresa por empresa. Ves las facturas pendientes y vencidas de todas en un solo panel y pausas lo que no quieras reclamar.</p></li>
-      <li class="paso rv"><span class="n">03</span><h3>Pagaplazo avisa por ellos</h3><p>3 días antes, el día, y a los 7, 15 y 30 días. Los emails salen a nombre de cada empresa, con su respuesta directa. Si la factura se marca como pagada, los avisos paran.</p></li>
+      <li class="paso"><span class="n">01</span><h3>Contrata y añade empresas</h3><p>Elige plan, paga online y añade cada empresa cliente con su nombre comercial, su email de respuesta y su enlace de pago o IBAN.</p></li>
+      <li class="paso"><span class="n">02</span><h3>Conecta sus facturas</h3><p>Holded, Quipu o CSV, empresa por empresa. Ves las facturas pendientes y vencidas de todas en un solo panel y pausas lo que no quieras reclamar.</p></li>
+      <li class="paso"><span class="n">03</span><h3>Pagaplazo avisa por ellos</h3><p>3 días antes, el día, y a los 7, 15 y 30 días. Los emails salen a nombre de cada empresa, con su respuesta directa. Si la factura se marca como pagada, los avisos paran.</p></li>
     </ol>
+    </div>
   </div>
 </section>
 
 <section class="fondo" id="calculadora">
-  <div class="contenedor dos">
-    <div class="rv">
-      <span class="etiqueta">Calculadora</span>
+  <div class="contenedor g">
+    <div class="sn"><b>03</b><span class="micro">Calculadora</span></div>
+    <div class="calc-txt">
       <h2>Cuánto cuesta hoy reclamar a mano</h2>
       <p class="sub">Pon tus propios números: el cálculo es tuyo y orientativo. Te decimos qué plan encaja y cuánto te saldría por empresa.</p>
-      <p class="letra-pequena">Según el Observatorio de Morosidad de CEPYME, las pymes españolas tardaron de media 80,5 días en pagar en 2025, por encima del máximo legal de 60 días. Es una media y puede no reflejar a tus clientes. El interés de demora legal en operaciones comerciales es del 10,40 % anual en el segundo semestre de 2026 (<a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">Resolución de 30 de junio de 2026, BOE de 1 de julio</a>); además, la Ley 3/2004 prevé una indemnización mínima de 40&nbsp;€ por factura en cobro.</p>
     </div>
-    <div class="calc rv" style="--i:1">
-      <div class="campos">
+    <div class="campos">
         <div class="campo"><label for="emp">Empresas clientes a las que reclamas facturas</label><input id="emp" name="empresas" type="number" min="0" step="1" value="15" inputmode="numeric" autocomplete="off" aria-describedby="e-emp"><p class="err" id="e-emp" role="alert"></p></div>
         <div class="campo"><label for="fac">Facturas vencidas que reclamas al mes, por empresa</label><input id="fac" name="facturas" type="number" min="0" step="1" value="4" inputmode="numeric" autocomplete="off" aria-describedby="e-fac"><p class="err" id="e-fac" role="alert"></p></div>
         <div class="campo"><label for="min">Minutos que tardas en cada recordatorio</label><input id="min" name="minutos" type="number" min="0" step="1" value="8" inputmode="numeric" autocomplete="off" aria-describedby="e-min"><p class="err" id="e-min" role="alert"></p></div>
-        <div class="campo"><label for="hora">Lo que vale una hora de tu equipo (€)</label><input id="hora" name="hora" type="number" min="0" step="1" value="30" inputmode="decimal" autocomplete="off" aria-describedby="e-hora"><p class="err" id="e-hora" role="alert"></p></div>
-      </div>
-      <div class="resultado" aria-live="polite">
-        <div class="grande" id="horas">0&nbsp;h al mes</div>
-        <p id="coste"></p>
-        <p id="plan"></p>
-      </div>
-      <p class="letra-pequena" style="margin:14px 0 0">Cálculo orientativo con los datos que escribes tú, un solo recordatorio por factura y mes. No incluye el seguimiento posterior. Los avisos de Pagaplazo no sustituyen la decisión de reclamar por otras vías.</p>
+        <div class="campo"><label for="hora">Lo que vale una hora de tu equipo&nbsp;(€)</label><input id="hora" name="hora" type="number" min="0" step="1" value="30" inputmode="decimal" autocomplete="off" aria-describedby="e-hora"><p class="err" id="e-hora" role="alert"></p></div>
+    </div>
+    <div class="resultado" aria-live="polite">
+      <div class="grande" id="horas"><span class="v">0</span><span class="u">&nbsp;h al mes</span></div>
+      <p id="coste"></p>
+      <p id="plan"></p>
+    </div>
+    <div class="calc-notas">
+      <p class="letra-pequena nota-calc">Cálculo orientativo con los datos que escribes tú, un solo recordatorio por factura y mes. No incluye el seguimiento posterior. Los avisos de Pagaplazo no sustituyen la decisión de reclamar por otras vías.</p>
+      <p class="letra-pequena">Según el Observatorio de Morosidad de CEPYME, las pymes españolas tardaron de media 80,5 días en pagar en 2025, por encima del máximo legal de 60 días. Es una media y puede no reflejar a tus clientes. El interés de demora legal en operaciones comerciales es del 10,40 % anual en el segundo semestre de 2026 (<a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">Resolución de 30 de junio de 2026, BOE de 1 de julio</a>); además, la Ley 3/2004 prevé una indemnización mínima de 40&nbsp;€ por factura en cobro.</p>
     </div>
   </div>
 </section>
 
 <section id="planes">
-  <div class="contenedor">
-    <div class="cab-sec rv">
-      <span class="etiqueta">Planes</span>
+  <div class="contenedor g">
+    <div class="sn"><b>04</b><span class="micro">Planes</span></div>
+    <div class="sh">
       <h2>Precio por despacho, sin permanencia</h2>
       <p class="sub">Pago mensual desde el primer día, sin periodo de prueba. Precios sin IVA. Cancelas cuando quieras desde tu panel.</p>
     </div>
+    <div class="sb">
     <div class="planes">
-      <article class="plan rv">
+      <article class="plan">
         <div>
           <h3>Despacho</h3>
           <p class="letra-pequena" style="margin:0">Para empezar con tus clientes con más impagos.</p>
@@ -464,9 +471,9 @@ footer li{margin-bottom:8px}
           <li>Pausar facturas, deudores o empresas</li>
           <li>Exportar el estado de cobros a CSV</li>
         </ul>
-        <a class="boton sec" href="#lista-espera-0">Avisarme del lanzamiento</a>
+        <a class="boton sec" href="#lista-espera-0">Avisarme del lanzamiento <span aria-hidden="true">→</span></a>
       </article>
-      <article class="plan destacado rv">
+      <article class="plan destacado">
         <div>
           <span class="cinta">Recomendado</span>
           <h3>Plus</h3>
@@ -481,9 +488,9 @@ footer li{margin-bottom:8px}
           <li>Hasta 1.500 facturas abiertas en total</li>
           <li>Todo lo del plan Despacho</li>
         </ul>
-        <a class="boton" href="#lista-espera-0">Avisarme del lanzamiento</a>
+        <a class="boton inv" href="#lista-espera-0">Avisarme del lanzamiento <span aria-hidden="true">→</span></a>
       </article>
-      <article class="plan rv">
+      <article class="plan">
         <div>
           <h3>Max</h3>
           <p class="letra-pequena" style="margin:0">Para despachos con muchos clientes.</p>
@@ -497,47 +504,45 @@ footer li{margin-bottom:8px}
           <li>Hasta 4.000 facturas abiertas en total</li>
           <li>Todo lo del plan Despacho</li>
         </ul>
-        <a class="boton sec" href="#lista-espera-0">Avisarme del lanzamiento</a>
+        <a class="boton sec" href="#lista-espera-0">Avisarme del lanzamiento <span aria-hidden="true">→</span></a>
       </article>
     </div>
-    <p class="letra-pequena leyenda rv">Facturas abiertas: las pendientes de cobro que tienes cargadas a la vez en todas tus empresas. Si superas el límite, no se carga la sincronización y te avisamos para que cambies de plan. Devolución: <span class="pendiente">propuesta pendiente de revisión legal</span>, si en los 14 días siguientes a un pago no has enviado ningún aviso con la cuenta, te devolvemos ese pago íntegro; pasado ese plazo o con avisos enviados, no hay devolución del mes en curso, y puedes cancelar para que no se renueve.</p>
-  </div>
-</section>
-
-<section class="espera" id="lista-espera">
-  <div class="contenedor espera-grid">
-    <div class="rv">
-      <span class="etiqueta">Lista de espera</span>
-      <h2>Aún no se vende. Apúntate y te avisamos al abrir</h2>
-      <p class="sub">Verás los precios de arriba y no se cobra nada ahora. Dejas un correo y listo.</p>
+    <p class="letra-pequena leyenda">Facturas abiertas: las pendientes de cobro que tienes cargadas a la vez en todas tus empresas. Si superas el límite, no se carga la sincronización y te avisamos para que cambies de plan. Devolución: <span class="pendiente">propuesta pendiente de revisión legal</span>, si en los 14 días siguientes a un pago no has enviado ningún aviso con la cuenta, te devolvemos ese pago íntegro; pasado ese plazo o con avisos enviados, no hay devolución del mes en curso, y puedes cancelar para que no se renueve.</p>
+  
     </div>
-    <div class="rv" style="--i:1"><div data-lista-espera data-negocio="pagaplazo" data-producto="Pagaplazo" data-detalle="Aún no se vende. Apúntate y te avisamos cuando abramos, con los precios de arriba. No se cobra nada ahora."></div></div>
   </div>
 </section>
 
-<section style="padding-top:24px">
+<section class="sec-top comp">
   <div class="contenedor">
-    <div class="scroll rv" tabindex="0" role="region" aria-label="Comparativa de otras opciones de cobro">
+    <div class="scroll" tabindex="0" role="region" aria-label="Comparativa de otras opciones de cobro" style="overflow-x:auto">
     <table class="comparar">
       <caption class="letra-pequena">Otras opciones del mercado, según sus páginas públicas (revisar antes de publicar)</caption>
       <thead><tr><th scope="col">Opción</th><th scope="col">Pensada para</th><th scope="col">Lo que cambia</th></tr></thead>
       <tbody>
-        <tr><td>AvisaFactura</td><td>Autónomos y micropymes</td><td>Una cuenta por negocio. <span class="pendiente">Precio y panel para despachos sin verificar (suposición).</span></td></tr>
-        <tr><td>Paymefy</td><td>Empresas medianas y grandes</td><td>Desde unos 79&nbsp;€/mes por empresa según terceros, sin verificar.</td></tr>
-        <tr class="nosotros"><td>Pagaplazo</td><td>Asesorías y gestorías</td><td>Un panel y un precio para todas las empresas de tu cartera.</td></tr>
+        <tr><td>AvisaFactura</td><td data-t="Pensada para">Autónomos y micropymes</td><td data-t="Lo que cambia">Una cuenta por negocio. <span class="pendiente">Precio y panel para despachos sin verificar (suposición).</span></td></tr>
+        <tr><td>Paymefy</td><td data-t="Pensada para">Empresas medianas y grandes</td><td data-t="Lo que cambia">Desde unos 79&nbsp;€/mes por empresa según terceros, sin verificar.</td></tr>
+        <tr class="nosotros"><td>Pagaplazo</td><td data-t="Pensada para">Asesorías y gestorías</td><td data-t="Lo que cambia">Un panel y un precio para todas las empresas de tu cartera.</td></tr>
       </tbody>
     </table>
     </div>
   </div>
 </section>
 
-<section class="fondo" id="preguntas">
-  <div class="contenedor faq-grid">
-    <div class="cab-sec rv">
-      <span class="etiqueta">Preguntas frecuentes</span>
-      <h2>Lo que suelen preguntar los despachos</h2>
+<section class="espera sec-top" id="lista-espera">
+  <div class="contenedor g">
+    <div class="espera-txt">
+      <h2>Aún no se vende. Apúntate y te avisamos al abrir</h2>
     </div>
-<div class="faq rv">
+    <div class="espera-form"><div data-lista-espera data-negocio="pagaplazo" data-producto="Pagaplazo" data-detalle="Aún no se vende. Apúntate y te avisamos cuando abramos, con los precios de arriba. No se cobra nada ahora."></div></div>
+  </div>
+</section>
+
+<section class="fondo" id="preguntas">
+  <div class="contenedor g">
+    <div class="sn"><b>05</b><span class="micro">Preguntas</span></div>
+    <div class="sh"><h2>Lo que suelen preguntar los despachos</h2></div>
+    <div class="faq">
       <details><summary>¿Pagaplazo toca el dinero de mis clientes?</summary><p>No. Los deudores pagan con el enlace de pago o el IBAN de la propia empresa. Nosotros solo enviamos los avisos.</p></details>
       <details><summary>¿Es una agencia de recobro?</summary><p>No. No reclamamos deudas ni tratamos con los deudores más allá de enviar recordatorios de pago por email. Las reclamaciones por otras vías las decide cada empresa con quien elija.</p></details>
       <details><summary>¿Mezcla los datos de mis clientes entre sí?</summary><p>No. Cada empresa tiene sus facturas, sus avisos, su remitente y su enlace de pago por separado. Dos empresas pueden tener una factura con el mismo número sin que se mezclen, y los avisos salen con el nombre y la dirección de respuesta de su empresa.</p></details>
@@ -554,9 +559,9 @@ footer li{margin-bottom:8px}
 </section>
 
 <section class="cierre">
-  <div class="contenedor cierre-grid">
-    <h2 class="rv">Que tus clientes cobren antes, sin que lo hagas tú</h2>
-    <div class="acciones rv" style="--i:1"><a class="boton" href="#lista-espera-0">Apuntarme a la lista de espera</a></div>
+  <div class="contenedor g">
+    <h2>Que tus clientes cobren antes, sin que lo hagas tú</h2>
+    <div class="acciones"><a class="boton inv" href="#lista-espera-0">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
@@ -566,9 +571,9 @@ footer li{margin-bottom:8px}
   <div class="contenedor">
     <div class="cols">
       <div>
-        <strong translate="no" style="color:#fff;font-size:1.1rem;font-family:var(--sans)">Pagaplazo</strong>
+        <strong translate="no" style="color:#fff;font-size:1.1rem">Pagaplazo</strong>
         <p style="margin-top:8px">Avisos de pago por email para asesorías y gestorías.</p>
-        <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></p>
+        <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>.</p>
       </div>
       <div>
         <h3>Legal</h3>
@@ -591,16 +596,6 @@ footer li{margin-bottom:8px}
 </footer>
 
 <script>
-document.documentElement.classList.add('js');
-(function(){
-  var els=document.querySelectorAll('.rv');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visto');});return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visto');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.05});
-  els.forEach(function(e){io.observe(e);});
-  setTimeout(function(){els.forEach(function(e){e.classList.add('visto');});},4000);
-})();
-</script>
-<script>
 (function(){
   var ids=['emp','fac','min','hora'], el={};
   ids.forEach(function(i){el[i]=document.getElementById(i);});
@@ -616,7 +611,7 @@ document.documentElement.classList.add('js');
     return isFinite(v)&&v>0?v:0;}
   function calcular(){
     var e=num(el.emp), f=num(el.fac), h=e*f*num(el.min)/60, abiertas=e*f;
-    horas.textContent=dec.format(h)+'\u00a0h al mes';
+    horas.firstChild.textContent=dec.format(h);horas.lastChild.textContent='\u00a0h al mes';
     coste.textContent=h>0?'Son unos '+euro.format(h*num(el.hora))+' al mes en tiempo de tu equipo.':'';
     var elegido=null;
     for(var i=0;i<PLANES.length;i++){if(e<=PLANES[i].e&&abiertas<=PLANES[i].f){elegido=PLANES[i];break;}}
