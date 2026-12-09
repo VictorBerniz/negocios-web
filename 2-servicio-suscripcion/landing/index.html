@@ -3,37 +3,237 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f1218">
 <title>Informe semanal de licitaciones públicas por sector: las 10 que te encajan y a qué precio se adjudican</title>
 <meta name="description" content="Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.">
-<!-- BORRADOR / LISTA DE ESPERA. No se cobra ni se entrega nada. Antes de publicar: [PENDIENTE] endpoint del formulario (data-endpoint), titular y política de privacidad. 0 EUR: alojamiento gratis sin dominio propio. -->
+<!-- Página en fase de lista de espera: el servicio todavía no se vende ni se cobra. El formulario se activa al configurar el endpoint en comun/lista-espera/waitlist-config.js. -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/outfit-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/jetbrains-mono-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<script>document.documentElement.classList.add("js")</script>
 <style>
-:root{--tinta:#14213d;--texto:#2b3445;--suave:#5b6578;--linea:#dfe3ea;--fondo:#f5f7fa;--azul:#1d4ed8;--azul-osc:#1e3a8a;--verde:#0b7a4b;--radio:10px}
+:root{
+  --bg:#0f1218;--bg2:#131720;--panel:#171c26;--panel2:#1c2230;
+  --linea:#262d3b;--linea2:#333c4e;
+  --texto:#e4e7ed;--suave:#9aa3b4;--tenue:#7d8798;
+  --acento:#6b97ea;--acento-osc:#4f7fd9;--acento-tinte:rgba(107,151,234,.12);
+  --ok:#7fc79d;
+  --sans:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --le-linea:var(--linea2);--le-radio:14px;--le-fondo:var(--panel);--le-borde:#4a5468;--le-foco:#9dbcf5;--le-acento:var(--acento);
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);line-height:1.6;font-size:17px;background:#fff}
-a{color:var(--azul)}
-.c{max-width:960px;margin:0 auto;padding:0 20px}
-h1,h2,h3{color:var(--tinta);line-height:1.2;margin:0 0 .5em}
-h1{font-size:clamp(1.9rem,5.2vw,3rem);letter-spacing:-.02em}
-h2{font-size:clamp(1.4rem,3.4vw,1.9rem)}
-section{padding:48px 0}
-.alt{background:var(--fondo)}
-.hero{padding:56px 0 40px}
-.lead{font-size:1.15rem;color:var(--suave);max-width:640px}
-.boton{display:inline-block;background:var(--azul);color:#fff;border:0;border-radius:var(--radio);padding:14px 22px;font-size:1rem;font-weight:600;cursor:pointer}
-.boton:hover{background:var(--azul-osc)}
-form.espera{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
-form.espera input[type=email]{flex:1 1 240px;padding:13px 14px;border:1px solid var(--linea);border-radius:var(--radio);font-size:1rem}
-form.espera select{padding:13px 14px;border:1px solid var(--linea);border-radius:var(--radio);font-size:1rem;background:#fff}
-.nota{font-size:.88rem;color:var(--suave)}
-.rejilla{display:grid;gap:18px;grid-template-columns:1fr}
-@media(min-width:760px){.rejilla.t3{grid-template-columns:repeat(3,1fr)}.rejilla.t2{grid-template-columns:repeat(2,1fr)}}
-.tarjeta{border:1px solid var(--linea);border-radius:var(--radio);padding:20px;background:#fff}
-.muestra{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86rem;background:#0f172a;color:#e2e8f0;border-radius:var(--radio);padding:18px;overflow-x:auto;white-space:pre-wrap;word-break:break-word}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-td,th{border-bottom:1px solid var(--linea);padding:9px 8px;text-align:left;vertical-align:top}
-.si{color:var(--verde);font-weight:600}
-footer{padding:30px 0;font-size:.85rem;color:var(--suave);border-top:1px solid var(--linea)}
-#msg{margin:8px 0 0;font-weight:600}
+html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--texto);background:var(--bg);line-height:1.6;font-size:17px;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:
+  linear-gradient(var(--linea) 1px,transparent 1px) 0 0/100% 96px,
+  linear-gradient(90deg,var(--linea) 1px,transparent 1px) 0 0/96px 100%;opacity:.16;
+  -webkit-mask-image:linear-gradient(180deg,#000 0,transparent 70%);mask-image:linear-gradient(180deg,#000 0,transparent 70%)}
+a{color:var(--acento);text-underline-offset:3px}
+a:hover{color:#9dbcf5}
+:focus-visible{outline:2px solid #9dbcf5;outline-offset:3px;border-radius:4px}
+.salto{position:absolute;left:12px;top:-60px;background:var(--acento);color:#0b0e14;padding:12px 16px;border-radius:8px;font-weight:600;z-index:20;text-decoration:none}
+.salto:focus{top:12px}
+.c{max-width:1160px;margin:0 auto;padding:0 24px;position:relative}
+h1,h2,h3{font-family:var(--sans);color:#f1f3f7;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.9rem,3.9vw,2.85rem);line-height:1.1;font-weight:600;letter-spacing:-.025em}
+h2{font-size:clamp(1.5rem,2.8vw,2.05rem);line-height:1.15;font-weight:600;letter-spacing:-.02em}
+h3{font-size:1.125rem;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+p{margin:0}
+.mono,.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.etq{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);display:inline-flex;align-items:center;gap:10px}
+.punto{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none;animation:latido 2.4s ease-in-out infinite}
+@keyframes latido{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* cabecera */
+.cab{position:sticky;top:0;z-index:10;background:rgba(15,18,24,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.cab .c{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.marca{display:flex;align-items:center;gap:10px;color:#f1f3f7;text-decoration:none;font-weight:600;font-size:.98rem;letter-spacing:-.005em;min-height:44px}
+.marca svg{flex:none}
+.marca:hover{color:#fff}
+.cab-n{display:flex;align-items:center;gap:6px}
+.cab-n a.en{color:var(--suave);text-decoration:none;font-size:.92rem;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px;transition:color .2s}
+.cab-n a.en:hover{color:#fff}
+
+/* botones */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:12px 20px;border-radius:10px;border:1px solid transparent;background:var(--acento);color:#0b0e14;font:600 1rem/1 var(--sans);text-decoration:none;cursor:pointer;touch-action:manipulation;transition:transform .25s var(--ease),background-color .2s,border-color .2s;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 8px 22px -10px rgba(79,127,217,.55)}
+.boton:hover{background:#86abf0;color:#0b0e14;transform:translateY(-1px)}
+.boton:active{transform:scale(.98)}
+.boton svg{transition:transform .25s var(--ease)}
+.boton:hover svg{transform:translateX(3px)}
+.boton.sec{background:transparent;color:var(--texto);border-color:var(--linea2);box-shadow:none}
+.boton.sec:hover{background:var(--panel);border-color:#4a5468;color:#fff}
+.boton.peq{white-space:nowrap;min-height:44px;padding:10px 16px;font-size:.92rem}
+
+/* hero */
+.hero{min-height:calc(100dvh - 61px);display:flex;align-items:center;padding:56px 0 64px}
+.hero .c{display:grid;gap:48px;grid-template-columns:1fr;align-items:center;width:100%}
+@media(min-width:900px){.hero .c{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px}}
+.hero h1{margin:20px 0 20px}
+.lead{font-size:1.1rem;color:var(--suave);max-width:54ch}
+.lead strong{color:var(--texto);font-weight:500}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.hero-dato{display:flex;flex-wrap:wrap;gap:8px 22px;margin:34px 0 0;padding-top:20px;border-top:1px solid var(--linea);font-family:var(--mono);font-size:.8rem;color:var(--suave)}
+.hero-dato b{color:var(--texto);font-weight:500}
+
+/* maqueta del informe */
+.maq{position:relative;border:1px solid var(--linea2);border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 30px 60px -30px rgba(3,6,12,.9),0 12px 30px -18px rgba(79,127,217,.25);overflow:hidden;animation:flota 9s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.maq-barra{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--linea);font-family:var(--mono);font-size:.74rem;color:var(--suave);flex-wrap:wrap}
+.maq-barra .pts{display:flex;gap:6px;margin-right:4px}
+.maq-barra .pts i{width:9px;height:9px;border-radius:50%;background:var(--linea2)}
+.maq-barra .der{margin-left:auto;color:var(--tenue)}
+.maq-cab{padding:18px 18px 14px;display:flex;justify-content:space-between;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.maq-cab h2{font-size:1.02rem;font-weight:600;letter-spacing:-.01em}
+.maq-cab span{font-family:var(--mono);font-size:.74rem;color:var(--suave)}
+.fila{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:16px 18px;border-top:1px solid var(--linea)}
+.fila.top{background:var(--acento-tinte);border-top-color:rgba(107,151,234,.28);position:relative}
+.fila.top::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--acento)}
+.pos{font-family:var(--mono);font-size:.8rem;color:var(--suave);padding-top:3px}
+.fila h3{font-size:.98rem;font-weight:500;line-height:1.35;color:#f1f3f7}
+.org{font-size:.84rem;color:var(--suave);margin-top:3px;line-height:1.4}
+.datos{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-family:var(--mono);font-size:.78rem;color:var(--texto)}
+.datos span span{color:var(--tenue)}
+.encaje{display:flex;align-items:center;gap:10px;margin-top:12px;font-family:var(--mono);font-size:.78rem;color:var(--texto)}
+.barras{display:flex;gap:4px}
+.barras i{display:block;width:26px;height:6px;border-radius:2px;background:var(--linea2);transform-origin:left center}
+.barras i.on{background:var(--acento)}
+.por{font-size:.82rem;color:var(--suave);margin-top:8px;line-height:1.45}
+.por b{font-weight:500;color:var(--texto)}
+.esq{display:grid;gap:9px;padding:6px 18px 16px;border-top:1px solid var(--linea);position:relative;overflow:hidden}
+.esq .sk{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding-top:9px}
+.esq .sk em{font-style:normal;font-family:var(--mono);font-size:.78rem;color:var(--tenue)}
+.esq .sk span{height:8px;border-radius:4px;background:var(--linea);animation:sk 2.8s ease-in-out infinite}
+.esq .sk:nth-child(2) span{width:82%;animation-delay:.3s}
+.esq .sk:nth-child(3) span{width:64%;animation-delay:.6s}
+.esq .sk:nth-child(4) span{width:74%;animation-delay:.9s}
+.esq .sk b{display:flex;gap:3px}
+.esq .sk b i{width:14px;height:5px;border-radius:2px;background:var(--linea)}
+@keyframes sk{0%,100%{opacity:.5}50%{opacity:1}}
+.maq-pie{padding:12px 18px;border-top:1px solid var(--linea);font-family:var(--mono);font-size:.72rem;color:var(--tenue);line-height:1.5}
+.maq::after{content:"";position:absolute;left:0;right:0;top:0;height:60px;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(107,151,234,.07),transparent);animation:barrido 7s linear infinite;will-change:transform}
+@keyframes barrido{0%{transform:translateY(-70px)}100%{transform:translateY(560px)}}
+
+/* secciones */
+section{padding:88px 0;position:relative}
+.sec-linea{border-top:1px solid var(--linea)}
+.cabsec{display:grid;gap:14px;margin-bottom:44px;max-width:62ch}
+.cabsec p{color:var(--suave)}
+
+/* que recibiras: columna titular + filas con líneas */
+.dos{display:grid;gap:32px;grid-template-columns:1fr}
+@media(min-width:900px){.dos{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}.dos .pega{position:sticky;top:96px;align-self:start}}
+.dos .pega p{color:var(--suave);margin-top:14px;max-width:44ch}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linea)}
+.lista li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 16px;padding:26px 0;border-bottom:1px solid var(--linea)}
+.lista .n{font-family:var(--mono);font-size:.82rem;color:var(--acento);padding-top:4px}
+.lista h3{margin-bottom:8px}
+.lista p{color:var(--suave);max-width:58ch}
+.lista li{transition:background-color .3s}
+
+/* muestra en texto */
+.term{border:1px solid var(--linea2);border-radius:14px;background:#0b0e14;box-shadow:inset 0 1px 0 rgba(255,255,255,.05);overflow:hidden}
+.term-b{display:flex;gap:7px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--linea);font-family:var(--mono);font-size:.74rem;color:var(--tenue)}
+.term-b i{width:9px;height:9px;border-radius:50%;background:var(--linea2)}
+.term-b span{margin-left:8px}
+.term pre{margin:0;padding:22px 20px;font-family:var(--mono);font-size:.84rem;line-height:1.75;color:#cfd5e0;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.term pre .t{color:#f1f3f7}
+.term pre .k{color:var(--tenue)}
+.term pre .p{color:var(--acento);font-weight:600}
+.nota{font-size:.88rem;color:var(--suave);margin-top:16px;max-width:76ch}
+
+/* comparativa */
+.comp{width:100%;border-collapse:collapse;font-size:.98rem}
+.comp caption{position:absolute;left:-9999px}
+.comp th,.comp td{padding:18px 16px 18px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--linea)}
+.comp thead th{font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);padding-top:0}
+.comp thead th:last-child{color:var(--acento)}
+.comp tbody th{font-weight:500;color:#f1f3f7;width:28%}
+.comp td{color:var(--suave)}
+.comp td.si{color:var(--texto)}
+.comp td.si::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acento);margin-right:10px;vertical-align:middle}
+@media(max-width:700px){
+  .comp thead{position:absolute;left:-9999px}
+  .comp,.comp tbody,.comp tr,.comp th,.comp td{display:block;width:100%}
+  .comp tr{padding:18px 0;border-bottom:1px solid var(--linea)}
+  .comp th,.comp td{border:0;padding:0}
+  .comp tbody th{width:100%;margin-bottom:10px;font-family:var(--mono);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:500}
+  .comp td{padding:3px 0}
+  .comp td::after{content:attr(data-e);display:block;font-family:var(--mono);font-size:.7rem;color:var(--tenue);letter-spacing:.05em;text-transform:uppercase;margin-top:2px}
+  .comp td.si::before{margin-right:8px}
+}
+
+/* precios bento */
+.bento{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:800px){.bento{grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto}.bento .grande{grid-row:span 2}}
+.cel{border:1px solid var(--linea2);border-radius:16px;padding:28px;background:var(--panel);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);display:flex;flex-direction:column;justify-content:space-between;gap:30px;transition:transform .35s var(--ease),border-color .25s}
+.cel:hover{transform:translateY(-2px);border-color:#46506a}
+.cel.grande{background:linear-gradient(160deg,#1a2234,var(--panel));border-color:rgba(107,151,234,.4)}
+.cel .tipo{font-family:var(--mono);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.cel .imp{font-family:var(--mono);font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:500;color:#f1f3f7;letter-spacing:-.03em;line-height:1.05;font-variant-numeric:tabular-nums}
+.cel.grande .imp{font-size:clamp(2.3rem,5vw,3.4rem)}
+.cel .imp small{font-size:.42em;color:var(--suave);font-weight:400;letter-spacing:0;margin-left:4px}
+.cel p.d{color:var(--suave);font-size:.98rem;margin-top:12px}
+
+/* FAQ */
+.faq{border-top:1px solid var(--linea)}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;list-style:none;padding:20px 0;min-height:56px;font-weight:500;color:#f1f3f7;touch-action:manipulation}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:1.5px solid var(--suave);border-bottom:1.5px solid var(--suave);transform:rotate(45deg) translateY(-3px);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq summary:hover{color:#fff}
+.faq details p{padding:0 0 22px;color:var(--suave);max-width:62ch}
+
+/* lista de espera */
+.espera-caja{display:grid;gap:36px;grid-template-columns:1fr;align-items:start}
+@media(min-width:900px){.espera-caja{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px}}
+.espera-caja .tx p{color:var(--suave);margin-top:14px;max-width:46ch}
+.espera-caja .tx ul{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--linea)}
+.espera-caja .tx li{padding:13px 0;border-bottom:1px solid var(--linea);font-size:.95rem;color:var(--texto);display:flex;gap:12px;align-items:baseline}
+.espera-caja .tx li span{font-family:var(--mono);font-size:.78rem;color:var(--acento)}
+.espera-caja [data-lista-espera]{scroll-margin-top:90px}
+.espera-caja .le{max-width:none;margin:0;padding:28px;color:var(--texto);background:var(--panel);border-color:var(--linea2);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 24px 50px -28px rgba(3,6,12,.9);scroll-margin-top:90px}
+.espera-caja .le h3{font-family:var(--sans);font-size:1.3rem;font-weight:600;letter-spacing:-.015em;color:#f1f3f7;margin-bottom:8px}
+.espera-caja .le p{color:var(--suave)}
+.espera-caja .le label.le-etq{color:var(--texto);font-family:var(--mono);font-size:.78rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase}
+.espera-caja .le input[type=email]{background:#0c0f15;color:var(--texto);border-color:var(--le-borde);border-radius:10px;font-family:var(--mono);font-size:16px;transition:border-color .2s}
+.espera-caja .le input[type=email]:hover:not(:disabled){border-color:#6c7890}
+.espera-caja .le input[type=email]:disabled{opacity:.5;cursor:not-allowed}
+.espera-caja .le select{background:#0c0f15!important;color:var(--texto);border-color:var(--le-borde)!important;border-radius:10px!important}
+.espera-caja .le .le-chk{color:var(--suave)}
+.espera-caja .le .le-chk label{color:var(--suave)}
+.espera-caja .le .le-chk input{accent-color:var(--acento)}
+.espera-caja .le button{background:var(--acento);color:#0b0e14;border-radius:10px;font-family:var(--sans);font-weight:600;touch-action:manipulation;transition:transform .25s var(--ease),background-color .2s;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.espera-caja .le button:hover:not(:disabled){background:#86abf0;transform:translateY(-1px)}
+.espera-caja .le button:active:not(:disabled){transform:scale(.98)}
+.espera-caja .le button[disabled]{opacity:1;background:#2a3243;color:#9aa3b4;border:1px solid var(--linea2);box-shadow:none}
+.espera-caja .le .le-aviso{background:rgba(226,196,112,.09);border-color:rgba(226,196,112,.4);color:#ecd48b}
+.espera-caja .le .le-ok{background:rgba(127,199,157,.1);border-color:rgba(127,199,157,.4);color:#bfe8cf}
+.espera-caja .le .le-err{color:#ffa3a3}
+.espera-caja .le a{color:var(--acento)}
+.espera-caja .le .le-basico{color:var(--tenue);opacity:1}
+
+footer{padding:36px 0 48px;border-top:1px solid var(--linea);font-size:.88rem;color:var(--suave)}
+footer .c{display:grid;gap:10px;max-width:1160px}
+footer p{max-width:80ch}
+footer a{color:var(--acento)}
+
+/* movimiento */
+.in{opacity:0;transform:translateY(14px);animation:entra .8s var(--ease) forwards;animation-delay:calc(var(--i,0)*90ms + 60ms)}
+@keyframes entra{to{opacity:1;transform:none}}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+.js .rv.ve{opacity:1;transform:none}
+.barras i{animation:llena .9s var(--ease) both;animation-delay:calc(var(--i,0)*120ms + 700ms)}
+@keyframes llena{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
+@media(max-width:899px){.hero{min-height:0;padding:40px 0 56px}section{padding:64px 0}}
+@media(max-width:480px){.c{padding:0 18px}.cab-n a.en{display:none}.maq-barra .der{margin-left:0;width:100%}.barras i{width:22px}.cel{padding:22px}.espera-caja .le{padding:20px}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .in,.js .rv{opacity:1!important;transform:none!important}
+}
 </style>
 <link rel="canonical" href="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/">
 <meta property="og:type" content="website">
@@ -42,67 +242,180 @@ footer{padding:30px 0;font-size:.85rem;color:var(--suave);border-top:1px solid v
 <meta property="og:description" content="Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.">
 <meta property="og:url" content="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Informe semanal de licitaciones públicas por sector: las 10 que te encajan y a qué precio se adjudican","description":"Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Informe semanal de licitaciones públicas por sector: las 10 que te encajan y a qué precio se adjudican","description":"Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Presentáis ofertas por mí?","acceptedAnswer":{"@type":"Answer","text":"No. Solo lectura y análisis de datos públicos. No redactamos pliegos."}},{"@type":"Question","name":"¿Y si hay un error en un dato?","acceptedAnswer":{"@type":"Answer","text":"Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir."}},{"@type":"Question","name":"¿Salen personas físicas?","acceptedAnswer":{"@type":"Answer","text":"No mostramos nombres de autónomos en los informes."}}]}]}</script>
 </head>
 <body>
-<header class="hero"><div class="c">
-  <p class="nota"><b>Lista de espera</b> · todavía no se vende</p>
-  <h1>Las 10 licitaciones públicas de tu sector que merecen tu tiempo, cada lunes.</h1>
-  <p class="lead">No es una lista de avisos. Es un informe ya leído: puntuado por encaje, con el plazo oficial, lo que se exige de solvencia y a qué precio se adjudicaron las anteriores del mismo órgano.</p>
-  <div id="lista-espera-wrap" data-lista-espera data-negocio="licitaciones" data-producto="el informe semanal de licitaciones" data-sector="si" data-titulo="Apúntate a la lista de espera" data-detalle="Todavía no se vende. Dinos tu sector y te avisamos del lanzamiento. No se cobra nada ahora."></div>
+<a class="salto" href="#contenido">Saltar al contenido</a>
 
+<header class="cab"><div class="c">
+  <a class="marca" href="#contenido" aria-label="Informe semanal de licitaciones, inicio">
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.75" y="2.75" width="20.5" height="20.5" rx="5"/><path d="M8 17v-3M13 17V9M18 17v-5" stroke="#6b97ea"/></svg>
+    Informe semanal de licitaciones
+  </a>
+  <nav class="cab-n" aria-label="Principal">
+    <a class="en" href="#ejemplo">Ejemplo</a>
+    <a class="en" href="#precio">Precio</a>
+    <a class="boton peq" href="#lista-espera-0">Lista de espera</a>
+  </nav>
 </div></header>
 
-<section class="alt"><div class="c">
-  <h2>Qué recibirás</h2>
-  <div class="rejilla t3">
-    <div class="tarjeta"><h3>Solo lo que encaja</h3><p>Eliges sector, provincias, rango de importe y palabras clave. Cada licitación abierta lleva una nota de 1 a 5 y el motivo.</p></div>
-    <div class="tarjeta"><h3>Precios de antes</h3><p>Baja media a la que se adjudicaron contratos parecidos del mismo órgano. Saber a cuánto ofertar es lo que más tiempo lleva hacer a mano.</p></div>
-    <div class="tarjeta"><h3>Datos oficiales</h3><p>Plazos e importes se copian del fichero abierto de la Plataforma de Contratación del Sector Público, con enlace al expediente. Nunca los inventa una IA.</p></div>
+<main id="contenido">
+<section class="hero" style="padding-top:56px">
+  <div class="c">
+    <div>
+      <p class="etq in" style="--i:0"><span class="punto" aria-hidden="true"></span>Lista de espera · todavía no se vende</p>
+      <h1 class="in" style="--i:1">Las 10 licitaciones públicas de tu sector que merecen tu tiempo, cada lunes.</h1>
+      <p class="lead in" style="--i:2">No es una lista de avisos. Es un informe ya leído: puntuado por encaje, con el plazo oficial, lo que se exige de solvencia y a qué precio se adjudicaron las anteriores del mismo órgano.</p>
+      <div class="acciones in" style="--i:3">
+        <a class="boton" href="#lista-espera-0">Apuntarme a la lista
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5"/></svg>
+        </a>
+        <a class="boton sec" href="#ejemplo">Ver un informe de ejemplo</a>
+      </div>
+      <p class="hero-dato in" style="--i:4"><span>Nota <b>1 a 5</b> con el motivo</span><span>Fuente <b>datos abiertos oficiales</b></span></p>
+    </div>
+
+    <div class="in" style="--i:3">
+      <div class="maq" role="img" aria-label="Maqueta del informe del lunes: una licitación real de muestra con nota de encaje 4 de 5, presupuesto de 6.500 euros y plazo el 10/12/2026 a las 15:00, y otras nueve licitaciones pendientes de mostrar">
+        <div class="maq-barra" aria-hidden="true"><span class="pts"><i></i><i></i><i></i></span><span>informe_lunes</span><span class="der">muestra con datos del 30/11/2026</span></div>
+        <div class="maq-cab" aria-hidden="true"><h2>Licitaciones abiertas que te encajan</h2><span>ordenadas por encaje</span></div>
+        <div class="fila top" aria-hidden="true">
+          <span class="pos">01</span>
+          <div>
+            <h3>Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO</h3>
+            <p class="org">Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz</p>
+            <p class="datos"><span><span>Presupuesto sin IVA </span>6.500 €</span><span><span>Plazo </span>10/12/2026 15:00</span></p>
+            <div class="encaje"><span class="barras"><i class="on" style="--i:0"></i><i class="on" style="--i:1"></i><i class="on" style="--i:2"></i><i class="on" style="--i:3"></i><i style="--i:4"></i></span><span>4/5</span></div>
+            <p class="por"><b>Por qué encaja:</b> CPV 50112000 dentro del sector; en Cádiz</p>
+          </div>
+        </div>
+        <div class="esq" aria-hidden="true">
+          <div class="sk"><em>02</em><span></span><b><i></i><i></i><i></i><i></i><i></i></b></div>
+          <div class="sk"><em>03</em><span></span><b><i></i><i></i><i></i><i></i><i></i></b></div>
+          <div class="sk"><em>04</em><span></span><b><i></i><i></i><i></i><i></i><i></i></b></div>
+        </div>
+        <p class="maq-pie" aria-hidden="true">Las otras 9 licitaciones del informe se ocultan en esta maqueta. Ejemplo ilustrativo con una licitación publicada.</p>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section><div class="c">
-  <h2>Así se ve (ejemplo con datos reales del 30/11/2026)</h2>
-  <div class="muestra">1. [4/5] Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO
-   Órgano: Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz
-   Presupuesto sin IVA: 6.500 € | Plazo de ofertas: 10/12/2026 15:00
-   Por qué encaja: CPV 50112000 dentro del sector; en Cádiz
-   Expediente oficial: https://contrataciondelestado.es/…</div>
-  <p class="nota">Ejemplo ilustrativo generado por el propio programa con una licitación publicada. En tu informe la comparación de precios aparece cuando hay adjudicaciones anteriores suficientes.</p>
-</div></section>
-
-<section class="alt"><div class="c">
-  <h2>Por qué no basta con un buscador gratis</h2>
-  <p>Hay buscadores y avisos gratuitos, y están bien para vigilar. Esto es para quien quiere ahorrar horas de lectura.</p>
-  <table>
-    <tr><th></th><th>Aviso o buscador gratis</th><th>Informe semanal</th></tr>
-    <tr><td>Resultado</td><td>Lista larga de licitaciones</td><td class="si">Las 10 que encajan, ordenadas</td></tr>
-    <tr><td>Por qué</td><td>Coincidencia de palabras</td><td class="si">Nota 1 a 5 con el motivo</td></tr>
-    <tr><td>Precio de adjudicaciones anteriores</td><td>Hay que buscarlo uno mismo</td><td class="si">Incluido, por órgano y tipo de contrato</td></tr>
-  </table>
-</div></section>
-
-<section><div class="c">
-  <h2>Precio previsto al lanzar</h2>
-  <div class="rejilla t3">
-    <div class="tarjeta"><h3>29 €/mes + IVA</h3><p>Un sector y zona. Sin permanencia.</p></div>
-    <div class="tarjeta"><h3>290 €/año + IVA</h3><p>Dos meses gratis frente al mensual.</p></div>
-    <div class="tarjeta"><h3>+15 €/mes + IVA</h3><p>Por cada sector o zona extra.</p></div>
+<section class="sec-linea" id="recibiras">
+  <div class="c dos">
+    <div class="pega rv">
+      <p class="etq">Qué recibirás</p>
+      <h2 style="margin-top:14px">Menos lectura, más criterio para decidir a cuál presentarte.</h2>
+      <p>Cada lunes, el trabajo de rastrear la Plataforma ya está hecho. Tú decides.</p>
+    </div>
+    <ol class="lista">
+      <li class="rv" style="--i:0"><span class="n">01</span><div><h3>Solo lo que encaja</h3><p>Eliges sector, provincias, rango de importe y palabras clave. Cada licitación abierta lleva una nota de 1 a 5 y el motivo.</p></div></li>
+      <li class="rv" style="--i:1"><span class="n">02</span><div><h3>Precios de antes</h3><p>Baja media a la que se adjudicaron contratos parecidos del mismo órgano. Saber a cuánto ofertar es lo que más tiempo lleva hacer a mano.</p></div></li>
+      <li class="rv" style="--i:2"><span class="n">03</span><div><h3>Datos oficiales</h3><p>Plazos e importes se copian del fichero abierto de la Plataforma de Contratación del Sector Público, con enlace al expediente. Nunca los inventa una IA.</p></div></li>
+    </ol>
   </div>
-  <p class="nota">Precios previstos, pueden cambiar antes del lanzamiento. Ahora no se puede contratar.</p>
-  <h3 style="margin-top:28px">Preguntas</h3>
-  <p><b>¿Presentáis ofertas por mí?</b> No. Solo lectura y análisis de datos públicos. No redactamos pliegos.</p>
-  <p><b>¿Y si hay un error en un dato?</b> Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir.</p>
-  <p><b>¿Salen personas físicas?</b> No mostramos nombres de autónomos en los informes.</p>
-</div></section>
+</section>
+
+<section class="sec-linea" id="ejemplo">
+  <div class="c">
+    <div class="cabsec rv">
+      <p class="etq">Ejemplo con datos reales del 30/11/2026</p>
+      <h2>Así se ve una licitación en tu informe.</h2>
+    </div>
+    <div class="term rv">
+      <div class="term-b" aria-hidden="true"><i></i><i></i><i></i><span>informe_lunes.txt</span></div>
+<pre><span class="p">1. [4/5]</span> <span class="t">Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO</span>
+   <span class="k">Órgano:</span> Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz
+   <span class="k">Presupuesto sin IVA:</span> 6.500 € | <span class="k">Plazo de ofertas:</span> 10/12/2026 15:00
+   <span class="k">Por qué encaja:</span> CPV 50112000 dentro del sector; en Cádiz
+   <span class="k">Expediente oficial:</span> https://contrataciondelestado.es/…</pre>
+    </div>
+    <p class="nota">Ejemplo ilustrativo generado por el propio programa con una licitación publicada. En tu informe la comparación de precios aparece cuando hay adjudicaciones anteriores suficientes.</p>
+  </div>
+</section>
+
+<section class="sec-linea" id="comparativa">
+  <div class="c dos">
+    <div class="pega rv">
+      <p class="etq">Frente a un buscador gratis</p>
+      <h2 style="margin-top:14px">Por qué no basta con un buscador gratis.</h2>
+      <p>Hay buscadores y avisos gratuitos, y están bien para vigilar. Esto es para quien quiere ahorrar horas de lectura.</p>
+    </div>
+    <div class="rv">
+      <table class="comp">
+        <caption>Comparación entre un aviso o buscador gratis y el informe semanal</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Aviso o buscador gratis</th><th scope="col">Informe semanal</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Resultado</th><td data-e="Aviso o buscador gratis">Lista larga de licitaciones</td><td class="si" data-e="Informe semanal">Las 10 que encajan, ordenadas</td></tr>
+          <tr><th scope="row">Por qué</th><td data-e="Aviso o buscador gratis">Coincidencia de palabras</td><td class="si" data-e="Informe semanal">Nota 1 a 5 con el motivo</td></tr>
+          <tr><th scope="row">Precio de adjudicaciones anteriores</th><td data-e="Aviso o buscador gratis">Hay que buscarlo uno mismo</td><td class="si" data-e="Informe semanal">Incluido, por órgano y tipo de contrato</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec-linea" id="precio">
+  <div class="c">
+    <div class="cabsec rv">
+      <p class="etq">Precio previsto al lanzar</p>
+      <h2>Tarifa simple, sin permanencia.</h2>
+    </div>
+    <div class="bento">
+      <div class="cel grande rv"><div><p class="tipo">Mensual</p></div><div><p class="imp">29 €<small>/mes + IVA</small></p><p class="d">Un sector y zona. Sin permanencia.</p></div></div>
+      <div class="cel rv" style="--i:1"><p class="tipo">Anual</p><div><p class="imp">290 €<small>/año + IVA</small></p><p class="d">Dos meses gratis frente al mensual.</p></div></div>
+      <div class="cel rv" style="--i:2"><p class="tipo">Ampliación</p><div><p class="imp">+15 €<small>/mes + IVA</small></p><p class="d">Por cada sector o zona extra.</p></div></div>
+    </div>
+    <p class="nota rv">Precios previstos, pueden cambiar antes del lanzamiento. Ahora no se puede contratar.</p>
+  </div>
+</section>
+
+<section class="sec-linea" id="preguntas">
+  <div class="c dos">
+    <div class="pega rv">
+      <p class="etq">Preguntas</p>
+      <h2 style="margin-top:14px">Lo que conviene saber antes de apuntarte.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>¿Presentáis ofertas por mí?</summary><p>No. Solo lectura y análisis de datos públicos. No redactamos pliegos.</p></details>
+      <details><summary>¿Y si hay un error en un dato?</summary><p>Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir.</p></details>
+      <details><summary>¿Salen personas físicas?</summary><p>No mostramos nombres de autónomos en los informes.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec-linea" id="lista-espera">
+  <div class="c espera-caja">
+    <div class="tx rv">
+      <p class="etq">Lista de espera</p>
+      <h2 style="margin-top:14px">Entra antes del lanzamiento.</h2>
+      <p>Dinos tu sector y te avisamos cuando el informe esté disponible.</p>
+      <ul>
+        <li><span>01</span>No se cobra nada ahora.</li>
+        <li><span>02</span>Sectores previstos: limpieza, obras, informática y consultoría.</li>
+        <li><span>03</span>Puedes darte de baja cuando quieras.</li>
+      </ul>
+    </div>
+    <div class="rv" style="--i:1">
+      <div id="lista-espera-wrap" data-lista-espera data-negocio="licitaciones" data-producto="el informe semanal de licitaciones" data-sector="si" data-titulo="Apúntate a la lista de espera" data-detalle="Todavía no se vende. Dinos tu sector y te avisamos del lanzamiento. No se cobra nada ahora."></div>
+    </div>
+  </div>
+</section>
+</main>
 
 <footer><div class="c">
-  Informe elaborado con datos abiertos de la Plataforma de Contratación del Sector Público. Servicio independiente, sin relación con ella.
-  Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.
+  <p>Informe elaborado con datos abiertos de la Plataforma de Contratación del Sector Público. Servicio independiente, sin relación con ella.</p>
+  <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
 </div></footer>
 
 <script src="../../comun/lista-espera/waitlist-config.js"></script>
 <script src="../../comun/lista-espera/waitlist.js" defer></script>
+<script>
+(function(){
+  var els=document.querySelectorAll(".rv");
+  if(!("IntersectionObserver" in window)){for(var i=0;i<els.length;i++)els[i].classList.add("ve");return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("ve");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.05});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
 </body>
 </html>
