@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Conectar LinkedIn</title>
+<style>
+body{font:17px/1.5 Georgia,serif;max-width:34rem;margin:3rem auto;padding:0 1.25rem;color:#1a1a1a;background:#fbfaf7}
+h1{font-size:1.5rem;font-weight:600;margin:0 0 1rem}
+input,button{font:inherit;padding:.6rem .8rem;border:1px solid #1a1a1a;border-radius:0;background:#fff}
+button{background:#1a1a1a;color:#fff;cursor:pointer}
+code{display:block;word-break:break-all;padding:.8rem;border:1px solid #1a1a1a;background:#fff;margin:1rem 0}
+</style></head><body>
+<h1>Conectar LinkedIn</h1>
+<div id="a"></div>
+<script>
+var q=new URLSearchParams(location.search),a=document.getElementById("a");
+function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
+if(q.get("code")){
+  a.innerHTML="<p>Copia este código y pégalo en GitHub (paso indicado en la guía). Dura pocos minutos y vale una sola vez.</p><code id=c>"+esc(q.get("code"))+"</code><button id=b>Copiar código</button>";
+  document.getElementById("b").onclick=function(){navigator.clipboard.writeText(q.get("code")).then(function(){document.getElementById("b").textContent="Copiado"})};
+}else if(q.get("error")){
+  a.innerHTML="<p>LinkedIn ha devuelto un error: "+esc(q.get("error_description")||q.get("error"))+". Vuelve a empezar desde la guía.</p>";
+}else{
+  a.innerHTML="<p>Pega el Client ID de tu aplicación de LinkedIn (no es secreto) y pulsa el botón.</p><p><input id=i size=24 placeholder=\"Client ID\"> <button id=b>Conectar con LinkedIn</button></p>";
+  document.getElementById("b").onclick=function(){
+    var id=document.getElementById("i").value.trim(); if(!id)return;
+    location.href="https://www.linkedin.com/oauth/v2/authorization?response_type=code&client_id="+encodeURIComponent(id)+"&redirect_uri="+encodeURIComponent(location.origin+location.pathname)+"&scope="+encodeURIComponent("openid profile w_member_social")+"&state=negocios";
+  };
+}
+</script></body></html>
