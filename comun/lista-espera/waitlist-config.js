@@ -8,7 +8,7 @@ window.LISTA_ESPERA = {
   // Quién es el responsable del tratamiento (nombre y apellidos o razón social, NIF).
   responsable: "Victor Berniz Mansilla",
   // Correo público para darse de baja y ejercer derechos RGPD.
-  contacto: "victor.berniz@gmail.com",
+  contacto: "victor.berniz+negocios@gmail.com",
   // Enlace a la política de privacidad cuando exista (vacío = se muestra el texto básico en el propio formulario).
   privacidad: ""
 };
