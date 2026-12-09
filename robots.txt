@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://victorberniz.github.io/negocios-web/sitemap.xml

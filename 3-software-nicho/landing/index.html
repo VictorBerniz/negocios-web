@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagaplazo para asesorías: reclama las facturas de todos tus clientes desde un panel</title>
+<meta name="description" content="Panel multiempresa para asesorías y gestorías: avisos de pago escalonados por email a nombre de cada cliente tuyo. Holded, Quipu o CSV. Desde 39 € al mes + IVA por 10 empresas.">
+<!-- BORRADOR. No publicar con cobro hasta resolver los [PENDIENTE]: botones de pago, textos legales, datos del titular y revisión legal de plazo de baja/devolución (propuestas). Conectores Holded y Quipu sin probar con cuenta real. Interés de demora 2.º sem. 2026 verificado en BOE. Versión para despachos 9-dic-2026. -->
+<style>
+:root{
+  --tinta:#14231f; --texto:#2b3a36; --suave:#5d6d68; --linea:#dfe6e3; --fondo:#f6f8f7; --blanco:#fff;
+  --verde:#0f6b57; --verde-osc:#0a4f40; --verde-claro:#e3f1ec; --ambar:#c9760b; --ambar-claro:#fbefdc;
+  --radio:10px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--texto);background:var(--blanco);line-height:1.6;font-size:17px}
+img,svg{max-width:100%}
+a{color:var(--verde)}
+.contenedor{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--tinta);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5.5vw,3.2rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.55rem,3.6vw,2.1rem);letter-spacing:-.01em}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+section{padding:64px 0}
+.fondo{background:var(--fondo)}
+.etiqueta{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--verde);margin-bottom:.8em}
+.sub{color:var(--suave);max-width:640px}
+.centro{text-align:center}.centro .sub{margin-left:auto;margin-right:auto}
+
+header.cabecera{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--linea)}
+.barra{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.marca{font-weight:800;font-size:1.25rem;color:var(--tinta);text-decoration:none;letter-spacing:-.02em}
+.marca span{color:var(--verde)}
+nav.menu{display:flex;gap:22px;align-items:center}
+nav.menu a{color:var(--texto);text-decoration:none;font-size:.95rem}
+nav.menu a:hover{color:var(--verde)}
+nav.menu a.boton,nav.menu a.boton:hover{color:#fff}
+.boton{display:inline-block;background:var(--verde);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:var(--radio);border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.boton:hover{background:var(--verde-osc)}
+.boton.sec{background:transparent;color:var(--verde);border:1.5px solid var(--verde)}
+.boton.sec:hover{background:var(--verde-claro)}
+.boton:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
+.boton[disabled]{background:#e7ecea;color:#56655f;border:1px dashed #9aa9a3;cursor:not-allowed}
+
+.hero{padding:56px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero p.sub{font-size:1.15rem}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.garantias{display:flex;flex-wrap:wrap;gap:8px 20px;margin:24px 0 0;padding:0;list-style:none;font-size:.92rem;color:var(--suave)}
+.garantias li::before{content:"";display:inline-block;width:.55em;height:.55em;background:var(--verde);border-radius:50%;margin-right:.55em}
+.tarjeta{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;padding:22px;box-shadow:0 8px 30px rgba(20,35,31,.07)}
+.tarjeta h3{font-size:1rem;color:var(--suave);font-weight:600;margin-bottom:14px}
+.linea{list-style:none;margin:0;padding:0}
+.linea li{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--linea);font-size:.95rem;align-items:start}
+.linea li:first-child{border-top:0}
+.linea b{color:var(--verde);font-variant-numeric:tabular-nums}
+.linea small{display:block;color:var(--suave)}
+.linea li.ultimo b{color:var(--ambar)}
+.nota-mini{font-size:.82rem;color:var(--suave);margin:14px 0 0}
+
+.integraciones{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0;list-style:none}
+.integraciones li{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio);padding:14px 20px;font-weight:700;color:var(--tinta)}
+.integraciones li small{display:block;font-weight:400;color:var(--suave);font-size:.85rem}
+
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:p;margin-top:32px}
+.paso{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;padding:24px;counter-increment:p}
+.paso::before{content:counter(p);display:flex;width:36px;height:36px;border-radius:50%;background:var(--verde);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:14px}
+.paso p{margin:0;color:var(--suave)}
+
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.calc{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;padding:24px}
+.campo{margin-bottom:16px}
+.campo label{display:block;font-weight:600;font-size:.95rem;color:var(--tinta);margin-bottom:6px}
+.campo input{width:100%;font-size:1.05rem;padding:11px 12px;border:1.5px solid #c3cfca;border-radius:8px;font-family:inherit;color:var(--tinta)}
+.resultado{background:var(--ambar-claro);border-radius:var(--radio);padding:18px;margin-top:8px}
+.resultado .grande{font-size:2rem;font-weight:800;color:var(--tinta);line-height:1.1;font-variant-numeric:tabular-nums}
+.resultado p{margin:.4em 0 0;font-size:.95rem}
+.letra-pequena{font-size:.82rem;color:var(--suave)}
+
+.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px;align-items:stretch}
+.plan{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.plan.destacado{border:2px solid var(--verde);position:relative}
+.plan .cinta{position:absolute;top:-13px;left:22px;background:var(--verde);color:#fff;font-size:.78rem;font-weight:700;padding:3px 12px;border-radius:99px}
+.precio{font-size:2.4rem;font-weight:800;color:var(--tinta);line-height:1;margin:6px 0 2px}
+.precio span{font-size:1rem;font-weight:500;color:var(--suave)}
+.plan ul{list-style:none;padding:0;margin:18px 0 22px;flex:1}
+.plan li{padding:6px 0 6px 26px;position:relative;font-size:.97rem}
+.plan li::before{content:"";position:absolute;left:3px;top:.95em;width:9px;height:5px;border-left:2px solid var(--verde);border-bottom:2px solid var(--verde);transform:rotate(-45deg)}
+.plan .boton{width:100%;text-align:center}
+
+details{border-bottom:1px solid var(--linea);padding:4px 0}
+summary{cursor:pointer;font-weight:600;color:var(--tinta);padding:14px 28px 14px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.4rem;color:var(--verde)}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--suave);padding-right:28px}
+.faq{max-width:780px;margin:28px auto 0}
+
+footer{background:var(--tinta);color:#c4d0cc;padding:44px 0 32px;font-size:.92rem}
+footer a{color:#dfe9e5}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;margin:0 0 10px;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:6px}
+.pendiente{color:#f0b866;font-weight:600}
+.pie{border-top:1px solid #2c403a;margin-top:28px;padding-top:18px;font-size:.84rem}
+
+.panel{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+.panel th{text-align:left;color:var(--suave);font-weight:600;font-size:.78rem;padding:0 6px 8px 0;border-bottom:1px solid var(--linea)}
+.panel td{padding:9px 6px 9px 0;border-bottom:1px solid var(--linea);vertical-align:top}
+.panel td.num,.panel th.num{text-align:right;padding-right:0;white-space:nowrap}
+.panel td.num,.panel th.num{padding-left:10px}
+.panel tr:last-child td{border-bottom:0;font-weight:700;color:var(--tinta)}
+.venc{color:var(--ambar);font-weight:600}
+.comparar{width:100%;border-collapse:collapse;margin-top:24px;font-size:.95rem;background:var(--blanco);border:1px solid var(--linea);border-radius:var(--radio)}
+.comparar th,.comparar td{padding:12px 14px;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top}
+.comparar th{color:var(--tinta);background:var(--fondo);font-size:.85rem}
+.comparar tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.scroll:focus-visible{outline:3px solid var(--ambar)}
+.plan .porempresa{font-size:.9rem;color:var(--verde-osc);font-weight:600;margin:0 0 4px}
+@media (max-width:860px){
+  section{padding:48px 0}
+  .hero-grid,.dos,.pasos,.planes,footer .cols{grid-template-columns:1fr}
+  nav.menu a.enlace{display:none}
+  .hero{padding-top:36px}
+  .panel{font-size:.8rem}
+  .tarjeta{padding:16px}
+}
+@media (max-width:420px){
+  body{font-size:16px}
+  .boton{width:100%;text-align:center}
+  .acciones{flex-direction:column}
+  nav.menu .boton{width:auto;padding:10px 14px;font-size:.9rem}
+  .linea li{grid-template-columns:64px 1fr;gap:10px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Pagaplazo para asesorías: reclama las facturas de todos tus clientes desde un panel">
+<meta property="og:description" content="Panel multiempresa para asesorías y gestorías: avisos de pago escalonados por email a nombre de cada cliente tuyo. Holded, Quipu o CSV. Desde 39 € al mes + IVA por 10 empresas.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Pagaplazo para asesorías: reclama las facturas de todos tus clientes desde un panel","description":"Panel multiempresa para asesorías y gestorías: avisos de pago escalonados por email a nombre de cada cliente tuyo. Holded, Quipu o CSV. Desde 39 € al mes + IVA por 10 empresas.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Pagaplazo toca el dinero de mis clientes?","acceptedAnswer":{"@type":"Answer","text":"No. Los deudores pagan con el enlace de pago o el IBAN de la propia empresa. Nosotros solo enviamos los avisos."}},{"@type":"Question","name":"¿Es una agencia de recobro?","acceptedAnswer":{"@type":"Answer","text":"No. No reclamamos deudas ni tratamos con los deudores más allá de enviar recordatorios de pago por email. Las reclamaciones por otras vías las decide cada empresa con quien elija."}},{"@type":"Question","name":"¿Mezcla los datos de mis clientes entre sí?","acceptedAnswer":{"@type":"Answer","text":"No. Cada empresa tiene sus facturas, sus avisos, su remitente y su enlace de pago por separado. Dos empresas pueden tener una factura con el mismo número sin que se mezclen, y los avisos salen con el nombre y la dirección de respuesta de su empresa."}},{"@type":"Question","name":"¿Qué emails reciben los deudores?","acceptedAnswer":{"@type":"Answer","text":"Hasta cinco avisos por factura: 3 días antes del vencimiento, el día, y a los 7, 15 y 30 días. Llevan el nombre de la empresa, la factura, el importe y su enlace de pago, con un tono educado y sin amenazas."}},{"@type":"Question","name":"¿Quién es responsable de los datos de los deudores?","acceptedAnswer":{"@type":"Answer","text":"El responsable es cada empresa cliente y tu despacho actúa como su encargado; Pagaplazo es subencargado y solo usa los datos para enviar los avisos. Se firma un contrato de encargo en el alta, y está previsto que tu despacho lo pueda trasladar a sus clientes."}},{"@type":"Question","name":"¿Y si una factura ya está pagada?","acceptedAnswer":{"@type":"Answer","text":"Marca la factura como pagada en el panel o actualiza el programa de origen o el CSV, y los avisos paran. En esta primera versión no leemos el banco."}},{"@type":"Question","name":"¿Cómo conecto las empresas?","acceptedAnswer":{"@type":"Answer","text":"Una conexión por empresa: la clave de API de su Holded, las credenciales de su Quipu o un CSV con las facturas pendientes. Solo leemos las facturas de venta pendientes. Los conectores no están probados con cuentas reales; el CSV es la vía segura hasta entonces."}},{"@type":"Question","name":"¿Sirve para cobrar a particulares?","acceptedAnswer":{"@type":"Answer","text":"No. Está pensado para facturas entre empresas y profesionales. Cobrar a consumidores tiene reglas distintas y no las cubrimos."}},{"@type":"Question","name":"¿Por qué no hay WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Porque las normas de WhatsApp Business no permiten el cobro de deudas. Todo va por email."}},{"@type":"Question","name":"¿Puedo darme de baja?","acceptedAnswer":{"@type":"Answer","text":"Sí, cuando quieras y desde el panel. Los avisos se detienen y los datos se borran en el plazo de la política de privacidad. Propuesta pendiente de revisión legal: borrado de las facturas, deudores y avisos a los 30 días de la baja; copia de seguridad cifrada hasta 30 días más; se conserva lo que la ley obligue a conservar (registro de pagos y facturación propia)."}},{"@type":"Question","name":"¿Hay prueba gratuita?","acceptedAnswer":{"@type":"Answer","text":"No. El servicio se paga desde el primer día. Antes de contratar puedes ver el calendario y los textos de los avisos en esta página."}}]}]}</script>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="#inicio">Paga<span>plazo</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a class="enlace" href="#como">Cómo funciona</a>
+      <a class="enlace" href="#calculadora">Calculadora</a>
+      <a class="enlace" href="#planes">Planes</a>
+      <a class="enlace" href="#preguntas">Preguntas</a>
+      <a class="boton" href="#planes">Ver planes</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="contenedor hero-grid">
+    <div>
+      <span class="etiqueta">Para asesorías y gestorías</span>
+      <h1>Las facturas vencidas de todos tus clientes, en un solo panel</h1>
+      <p class="sub">Pagaplazo manda avisos de pago educados por email a los deudores de cada cliente tuyo, a nombre de su empresa y con su enlace de pago. Tú ves todo en un panel y dejas de recordar facturas una a una. Nunca tocamos el dinero.</p>
+      <div class="acciones">
+        <a class="boton" href="#planes">Ver planes desde 39 €/mes</a>
+        <a class="boton sec" href="#como">Cómo funciona</a>
+      </div>
+      <ul class="garantias">
+        <li>Holded, Quipu o CSV por cada empresa</li>
+        <li>Sin WhatsApp ni llamadas</li>
+        <li>Precios + IVA, 10 empresas por 39 €</li>
+      </ul>
+    </div>
+    <aside class="tarjeta" aria-label="Ejemplo del panel multiempresa">
+      <h3>Panel del despacho (datos inventados)</h3>
+      <div class="scroll" tabindex="0" role="region" aria-label="Tabla de ejemplo con tres empresas">
+      <table class="panel">
+        <thead><tr><th scope="col">Empresa</th><th scope="col" class="num">Pendiente</th><th scope="col" class="num">Vencido</th><th scope="col" class="num">Avisos</th></tr></thead>
+        <tbody>
+          <tr><td>Panadería Uno SL</td><td class="num">4.250,00 €</td><td class="num venc">1.800,00 €</td><td class="num">3</td></tr>
+          <tr><td>Taller Dos SL</td><td class="num">12.900,50 €</td><td class="num venc">5.120,00 €</td><td class="num">5</td></tr>
+          <tr><td>Estudio Tres</td><td class="num">980,00 €</td><td class="num">0,00 €</td><td class="num">1</td></tr>
+          <tr><td>Total del despacho</td><td class="num">18.130,50 €</td><td class="num">6.920,00 €</td><td class="num">9</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="nota-mini">Ejemplo ilustrativo. Cada aviso sale con el nombre y la dirección de respuesta de la empresa a la que pertenece la factura.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="fondo" id="integraciones">
+  <div class="contenedor">
+    <span class="etiqueta">Integraciones</span>
+    <h2>Trabaja con los programas que ya usan tus clientes</h2>
+    <p class="sub">Una conexión por empresa. Pega la clave de la cuenta de cada cliente o sube su CSV. Sin instalar nada.</p>
+    <ul class="integraciones">
+      <li>Holded<small>Con la clave de API de la cuenta de cada empresa</small></li>
+      <li>Quipu<small>Con las credenciales de API de cada empresa</small></li>
+      <li>CSV o Excel<small>Para cualquier otro programa</small></li>
+    </ul>
+    <p class="letra-pequena" style="margin-top:14px">Holded y Quipu dan acceso a su API según su plan y condiciones. Según la <a href="https://www.holded.com/en-us/developers/authentication">documentación pública de Holded</a>, la clave de API se genera en Ajustes &gt; API de cada cuenta de Holded; la documentación no dice qué planes incluyen la API ni si una clave sirve para varias empresas, así que asumimos una clave por empresa (<span class="pendiente">suposición sin confirmar</span>). De Quipu publica su <a href="https://quipuapp.github.io/api-v1-docs">API v1</a>, pero no hemos podido leer sus condiciones de acceso (<span class="pendiente">suposición sin confirmar</span>). Ninguno de los dos está probado con cuenta real.</p>
+  </div>
+</section>
+
+<section id="como">
+  <div class="contenedor">
+    <div class="centro">
+      <span class="etiqueta">Cómo funciona</span>
+      <h2>Das de alta a tus clientes y los avisos salen solos</h2>
+    </div>
+    <div class="pasos">
+      <div class="paso"><h3>Contrata y añade empresas</h3><p>Elige plan, paga online y añade cada empresa cliente con su nombre comercial, su email de respuesta y su enlace de pago o IBAN.</p></div>
+      <div class="paso"><h3>Conecta sus facturas</h3><p>Holded, Quipu o CSV, empresa por empresa. Ves las facturas pendientes y vencidas de todas en un solo panel y pausas lo que no quieras reclamar.</p></div>
+      <div class="paso"><h3>Pagaplazo avisa por ellos</h3><p>3 días antes, el día, y a los 7, 15 y 30 días. Los emails salen a nombre de cada empresa, con su respuesta directa. Si la factura se marca como pagada, los avisos paran.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fondo" id="calculadora">
+  <div class="contenedor dos">
+    <div>
+      <span class="etiqueta">Calculadora</span>
+      <h2>Cuánto cuesta hoy reclamar a mano</h2>
+      <p class="sub">Pon tus propios números: el cálculo es tuyo y orientativo. Te decimos qué plan encaja y cuánto te saldría por empresa.</p>
+      <p class="letra-pequena">Según el Observatorio de Morosidad de CEPYME, las pymes españolas tardaron de media 80,5 días en pagar en 2025, por encima del máximo legal de 60 días. Es una media y puede no reflejar a tus clientes. El interés de demora legal en operaciones comerciales es del 10,40 % anual en el segundo semestre de 2026 (<a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">Resolución de 30 de junio de 2026, BOE de 1 de julio</a>); además, la Ley 3/2004 prevé una indemnización mínima de 40 € por factura en cobro.</p>
+    </div>
+    <div class="calc">
+      <div class="campo"><label for="emp">Empresas clientes a las que reclamas facturas</label><input id="emp" type="number" min="0" step="1" value="15" inputmode="numeric"></div>
+      <div class="campo"><label for="fac">Facturas vencidas que reclamas al mes, por empresa</label><input id="fac" type="number" min="0" step="1" value="4" inputmode="numeric"></div>
+      <div class="campo"><label for="min">Minutos que tardas en cada recordatorio</label><input id="min" type="number" min="0" step="1" value="8" inputmode="numeric"></div>
+      <div class="campo"><label for="hora">Lo que vale una hora de tu equipo (€)</label><input id="hora" type="number" min="0" step="1" value="30" inputmode="decimal"></div>
+      <div class="resultado" aria-live="polite">
+        <div class="grande" id="horas">0 h al mes</div>
+        <p id="coste"></p>
+        <p id="plan"></p>
+      </div>
+      <p class="letra-pequena" style="margin-top:12px">Cálculo orientativo con los datos que escribes tú, un solo recordatorio por factura y mes. No incluye el seguimiento posterior. Los avisos de Pagaplazo no sustituyen la decisión de reclamar por otras vías.</p>
+    </div>
+  </div>
+</section>
+
+<section id="planes">
+  <div class="contenedor">
+    <div class="centro">
+      <span class="etiqueta">Planes</span>
+      <h2>Precio por despacho, sin permanencia</h2>
+      <p class="sub">Pago mensual desde el primer día, sin periodo de prueba. Precios sin IVA. Cancelas cuando quieras desde tu panel.</p>
+    </div>
+    <div class="planes">
+      <article class="plan">
+        <h3>Despacho</h3>
+        <div class="precio">39 €<span> /mes + IVA</span></div>
+        <p class="porempresa">3,90 € por empresa con las 10 incluidas</p>
+        <p class="letra-pequena">Para empezar con tus clientes con más impagos.</p>
+        <ul>
+          <li>Hasta 10 empresas</li>
+          <li>Hasta 500 facturas abiertas en total</li>
+          <li>Panel multiempresa</li>
+          <li>Holded, Quipu o CSV por empresa</li>
+          <li>Avisos a nombre de cada empresa</li>
+          <li>Pausar facturas, deudores o empresas</li>
+          <li>Exportar el estado de cobros a CSV</li>
+        </ul>
+        <a class="boton" href="#lista-espera-0">Avisarme del lanzamiento</a>
+      </article>
+      <article class="plan destacado">
+        <span class="cinta">Recomendado</span>
+        <h3>Plus</h3>
+        <div class="precio">69 €<span> /mes + IVA</span></div>
+        <p class="porempresa">2,30 € por empresa con las 30 incluidas</p>
+        <p class="letra-pequena">Para despachos con cartera media.</p>
+        <ul>
+          <li>Hasta 30 empresas</li>
+          <li>Hasta 1.500 facturas abiertas en total</li>
+          <li>Todo lo del plan Despacho</li>
+        </ul>
+        <a class="boton" href="#lista-espera-0">Avisarme del lanzamiento</a>
+      </article>
+      <article class="plan">
+        <h3>Max</h3>
+        <div class="precio">119 €<span> /mes + IVA</span></div>
+        <p class="porempresa">1,49 € por empresa con las 80 incluidas</p>
+        <p class="letra-pequena">Para despachos con muchos clientes.</p>
+        <ul>
+          <li>Hasta 80 empresas</li>
+          <li>Hasta 4.000 facturas abiertas en total</li>
+          <li>Todo lo del plan Despacho</li>
+        </ul>
+        <a class="boton" href="#lista-espera-0">Avisarme del lanzamiento</a>
+      </article>
+    </div>
+    <div style="margin-top:28px"><div data-lista-espera data-negocio="pagaplazo" data-producto="Pagaplazo" data-detalle="Aún no se vende. Apúntate y te avisamos cuando abramos, con los precios de arriba. No se cobra nada ahora."></div></div>
+    <p class="letra-pequena centro" style="margin-top:18px">Facturas abiertas: las pendientes de cobro que tienes cargadas a la vez en todas tus empresas. Si superas el límite, no se carga la sincronización y te avisamos para que cambies de plan. Devolución: <span class="pendiente">propuesta pendiente de revisión legal</span>, si en los 14 días siguientes a un pago no has enviado ningún aviso con la cuenta, te devolvemos ese pago íntegro; pasado ese plazo o con avisos enviados, no hay devolución del mes en curso, y puedes cancelar para que no se renueve.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Comparativa de planes de cobro">
+    <table class="comparar">
+      <caption class="letra-pequena" style="text-align:left;padding:10px 14px">Otras opciones del mercado, según sus páginas públicas (revisar antes de publicar)</caption>
+      <thead><tr><th scope="col">Opción</th><th scope="col">Pensada para</th><th scope="col">Lo que cambia</th></tr></thead>
+      <tbody>
+        <tr><td>AvisaFactura</td><td>Autónomos y micropymes</td><td>Una cuenta por negocio. <span class="pendiente">Precio y panel para despachos sin verificar (suposición).</span></td></tr>
+        <tr><td>Paymefy</td><td>Empresas medianas y grandes</td><td>Desde unos 79 €/mes por empresa según terceros, sin verificar.</td></tr>
+        <tr><td>Pagaplazo</td><td>Asesorías y gestorías</td><td>Un panel y un precio para todas las empresas de tu cartera.</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="fondo" id="preguntas">
+  <div class="contenedor">
+    <div class="centro">
+      <span class="etiqueta">Preguntas frecuentes</span>
+      <h2>Lo que suelen preguntar los despachos</h2>
+    </div>
+    <div class="faq">
+      <details><summary>¿Pagaplazo toca el dinero de mis clientes?</summary><p>No. Los deudores pagan con el enlace de pago o el IBAN de la propia empresa. Nosotros solo enviamos los avisos.</p></details>
+      <details><summary>¿Es una agencia de recobro?</summary><p>No. No reclamamos deudas ni tratamos con los deudores más allá de enviar recordatorios de pago por email. Las reclamaciones por otras vías las decide cada empresa con quien elija.</p></details>
+      <details><summary>¿Mezcla los datos de mis clientes entre sí?</summary><p>No. Cada empresa tiene sus facturas, sus avisos, su remitente y su enlace de pago por separado. Dos empresas pueden tener una factura con el mismo número sin que se mezclen, y los avisos salen con el nombre y la dirección de respuesta de su empresa.</p></details>
+      <details><summary>¿Qué emails reciben los deudores?</summary><p>Hasta cinco avisos por factura: 3 días antes del vencimiento, el día, y a los 7, 15 y 30 días. Llevan el nombre de la empresa, la factura, el importe y su enlace de pago, con un tono educado y sin amenazas.</p></details>
+      <details><summary>¿Quién es responsable de los datos de los deudores?</summary><p>El responsable es cada empresa cliente y tu despacho actúa como su encargado; Pagaplazo es subencargado y solo usa los datos para enviar los avisos. Se firma un contrato de encargo en el alta, y está previsto que tu despacho lo pueda trasladar a sus clientes.</p></details>
+      <details><summary>¿Y si una factura ya está pagada?</summary><p>Marca la factura como pagada en el panel o actualiza el programa de origen o el CSV, y los avisos paran. En esta primera versión no leemos el banco.</p></details>
+      <details><summary>¿Cómo conecto las empresas?</summary><p>Una conexión por empresa: la clave de API de su Holded, las credenciales de su Quipu o un CSV con las facturas pendientes. Solo leemos las facturas de venta pendientes. <span class="pendiente">Los conectores no están probados con cuentas reales; el CSV es la vía segura hasta entonces.</span></p></details>
+      <details><summary>¿Sirve para cobrar a particulares?</summary><p>No. Está pensado para facturas entre empresas y profesionales. Cobrar a consumidores tiene reglas distintas y no las cubrimos.</p></details>
+      <details><summary>¿Por qué no hay WhatsApp?</summary><p>Porque las normas de WhatsApp Business no permiten el cobro de deudas. Todo va por email.</p></details>
+      <details><summary>¿Puedo darme de baja?</summary><p>Sí, cuando quieras y desde el panel. Los avisos se detienen y los datos se borran en el plazo de la política de privacidad. <span class="pendiente">Propuesta pendiente de revisión legal: borrado de las facturas, deudores y avisos a los 30 días de la baja; copia de seguridad cifrada hasta 30 días más; se conserva lo que la ley obligue a conservar (registro de pagos y facturación propia).</span></p></details>
+      <details><summary>¿Hay prueba gratuita?</summary><p>No. El servicio se paga desde el primer día. Antes de contratar puedes ver el calendario y los textos de los avisos en esta página.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor centro">
+    <h2>Que tus clientes cobren antes, sin que lo hagas tú</h2>
+    <p class="sub">Elige tu plan y da de alta tus primeras empresas en unos minutos.</p>
+    <div class="acciones" style="justify-content:center"><a class="boton" href="#planes">Ver planes</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <strong style="color:#fff;font-size:1.1rem">Pagaplazo</strong>
+        <p style="margin-top:8px">Avisos de pago por email para asesorías y gestorías.</p>
+        <p>Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></li>
+          <li>Las condiciones de contratación se publicarán antes de abrir las ventas.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Producto</h4>
+        <ul>
+          <li><a href="#como">Cómo funciona</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie">Holded y Quipu son marcas de sus respectivos titulares. Pagaplazo no está afiliado a ellas. Los precios no incluyen IVA.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ids=['emp','fac','min','hora'], el={};
+  ids.forEach(function(i){el[i]=document.getElementById(i);});
+  var horas=document.getElementById('horas'), coste=document.getElementById('coste'), plan=document.getElementById('plan');
+  var PLANES=[{n:'Despacho',p:39,e:10,f:500},{n:'Plus',p:69,e:30,f:1500},{n:'Max',p:119,e:80,f:4000}];
+  var euro=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:0,useGrouping:'always'});
+  var euro2=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  var dec=new Intl.NumberFormat('es-ES',{maximumFractionDigits:1});
+  function num(e){var v=parseFloat(String(e.value).replace(',','.'));return isFinite(v)&&v>0?v:0;}
+  function calcular(){
+    var e=num(el.emp), f=num(el.fac), h=e*f*num(el.min)/60, abiertas=e*f;
+    horas.textContent=dec.format(h)+' h al mes';
+    coste.textContent=h>0?'Son unos '+euro.format(h*num(el.hora))+' al mes en tiempo de tu equipo.':'';
+    var elegido=null;
+    for(var i=0;i<PLANES.length;i++){if(e<=PLANES[i].e&&abiertas<=PLANES[i].f){elegido=PLANES[i];break;}}
+    if(e===0){plan.textContent='';}
+    else if(elegido){plan.textContent='Te encajaría el plan '+elegido.n+': '+elegido.p+' € al mes + IVA, unos '+euro2.format(elegido.p/e)+' por cada una de tus '+e+' empresas.';}
+    else{plan.textContent='Con ese volumen superas el plan Max (80 empresas o 4.000 facturas). Aún no hay un plan mayor.';}
+  }
+  ids.forEach(function(i){el[i].addEventListener('input',calcular);});
+  calcular();
+})();
+</script>
+<script src="../../comun/lista-espera/waitlist-config.js"></script>
+<script src="../../comun/lista-espera/waitlist.js" defer></script>
+</body>
+</html>

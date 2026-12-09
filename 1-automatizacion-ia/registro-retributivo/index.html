@@ -72,6 +72,14 @@ footer{border-top:1px solid var(--linea);padding:28px 0 40px;font:14px/1.6 syste
 @media (max-width:640px){nav a:not(.btn){display:none}.hero{padding:32px 0}section{padding:32px 0}.btn{width:100%;text-align:center}}
 @media print{header.top,.hero,#calculadora .caja:first-of-type,footer,.btn,nav{display:none}}
 </style>
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €">
+<meta property="og:description" content="Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €","description":"Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qué columnas debe tener el archivo","acceptedAnswer":{"@type":"Answer","text":"Obligatorias: sexo (H o M), grupo (grupo profesional, categoría o puesto) y salario_base (euros brutos realmente percibidos en el año). Opcionales: jornada (porcentaje, 100 si falta), horas_anuales (si las conoce, manda sobre la jornada), y todas las columnas comp_algo (complementos salariales) y extra_algo (percepciones extrasalariales) que quiera. Cada complemento sale por separado, como pide la ley. Separador ; , o tabulador. Importes con coma o punto decimal."}},{"@type":"Question","name":"¿Se guardan los salarios de mi plantilla?","acceptedAnswer":{"@type":"Answer","text":"No. El cálculo ocurre en su navegador y el archivo no se envía a ningún servidor."}},{"@type":"Question","name":"¿Qué pasa si tengo menos de 50 personas?","acceptedAnswer":{"@type":"Answer","text":"Debe tener el registro igualmente (art. 5 RD 902/2020, todas las empresas), pero la obligación de justificar diferencias por umbral empieza en 50 personas."}},{"@type":"Question","name":"¿Cuándo hay que informar de la brecha a la Comisión?","acceptedAnswer":{"@type":"Answer","text":"Según la disposición transitoria segunda, antes del 8 de junio de 2027 las empresas de 150 o más personas, y antes del 8 de junio de 2031 las de 50 a 149. La calculadora genera los indicadores del artículo 11 (brechas, complementos, cuartiles) para que los tenga a mano."}}]}]}</script>
 </head>
 <body>
 <header class="top"><div class="w">
@@ -89,7 +97,7 @@ footer{border-top:1px solid var(--linea);padding:28px 0 40px;font:14px/1.6 syste
 
 <section id="que-cambia"><div class="w">
   <h2>Qué exige ahora la ley</h2>
-  <p class="sub">El Real Decreto-ley 39/2026, de 17 de noviembre (<a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121">BOE-A-2026-24121</a>), en vigor desde el 19 de noviembre de 2026 y convalidado por el Congreso el 26 de noviembre de 2026.</p>
+  <p class="sub">El Real Decreto-ley 39/2026, de 17 de noviembre (<a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121">BOE-A-2026-24121</a>), en vigor desde el 19 de noviembre de 2026 y convalidado por la Diputación Permanente el 26 de noviembre de 2026 (según prensa especializada; acuerdo oficial no consultado).</p>
   <div class="grid">
     <div class="card"><h3>Registro de toda la plantilla</h3><p>Media y mediana, anual y por hora, por sexo y por grupo, categoría o puesto, con salario base y cada complemento por separado. Se conserva cuatro años y se consulta a la representación de la plantilla con diez días de antelación (art. 5 RD 902/2020).</p></div>
     <div class="card"><h3>Justificar diferencias</h3><p>Con 50 o más personas, si el promedio de un sexo supera al del otro en un 25 % o más, hay que justificarlo en el registro. Con 100 o más, el umbral baja al 5 % (art. 28.3 Estatuto de los Trabajadores).</p></div>
@@ -270,5 +278,6 @@ footer{border-top:1px solid var(--linea);padding:28px 0 40px;font:14px/1.6 syste
   $('btnPlantilla').onclick=function(){descarga('plantilla-registro-retributivo.csv',PLANTILLA)};
 })();
 </script>
+<aside aria-label="Más guías" style="max-width:760px;margin:24px auto;padding:0 20px;font:15px/1.6 system-ui,sans-serif"><strong>Más guías</strong><ul><li><a href="guias/plazos-informe-brecha-y-respuestas.html">Plazos del registro retributivo: informe de brecha 2027 y 2031 y respuesta en 2 meses</a></li><li><a href="guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25 % y del 5 % en la diferencia retributiva (RDL 39/2026)</a></li></ul></aside>
 </body>
 </html>
