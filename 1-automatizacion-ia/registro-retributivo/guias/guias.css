@@ -66,3 +66,29 @@ footer p{margin:0 0 8px;max-width:62em}footer a{color:var(--tinta)}
 @media (max-width:1000px){.cuerpo{padding-inline:20px}.indice{grid-column:1/-1;position:static;margin-bottom:28px;padding-right:0}article{grid-column:1/-1}.w,.mas{padding-inline:20px}}
 @media (max-width:640px){header.top nav a:not(.btn){display:none}header.top nav a.btn{margin-left:0;white-space:nowrap;padding:0 14px}.logo{font-size:18px}.cta .btn{width:100%}.cuerpo{padding-top:28px}.cta{padding:24px 20px}th:first-child,td:first-child{width:36%}body{font-size:17px}th,td{padding-right:10px}}
 @media print{header.top,.cta,.mas,footer,.indice{display:none}}
+/* Preguntas frecuentes y comprobador */
+td code,.formula{font:500 13.5px/1.5 var(--mono);overflow-wrap:anywhere;font-weight:500}
+td code{background:var(--tinte);padding:1px 5px}
+article code{font:500 14px var(--mono);background:var(--tinte);padding:1px 5px;overflow-wrap:anywhere}
+article details{border-bottom:1px solid var(--linea)}
+article details:first-of-type{border-top:1px solid var(--tinta)}
+article summary{cursor:pointer;font:500 21px/1.25 var(--serif);padding:18px 44px 18px 0;min-height:44px;list-style:none;position:relative;text-wrap:balance}
+article summary::-webkit-details-marker{display:none}
+article summary::after{content:"+";position:absolute;right:4px;top:16px;font:400 28px/1 var(--mono);color:var(--acento)}
+article details[open] summary::after{content:"\2212"}
+article summary:hover{color:var(--acento)}
+article details>p{margin:0 0 20px;max-width:42em}
+article h2.sin-linea{border-top:0;padding-top:0;margin-top:36px}
+.cmp{border:1px solid var(--tinta);padding:clamp(18px,3vw,28px);margin:0 0 32px;background:var(--papel2)}
+.cmp label{display:block;font:600 15px var(--sans);margin-bottom:8px}
+.cmp .fila-cmp{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+.cmp input[type=number]{width:160px;min-height:48px;padding:8px 12px;border:1px solid var(--tinta);border-radius:0;font:500 18px var(--mono);background:#fff;color:var(--tinta)}
+.cmp button.btn{cursor:pointer}
+.cmp small{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:var(--suave)}
+#res-cmp{margin:0 0 28px}
+#res-cmp .resumen{font:400 clamp(24px,2.6vw,32px)/1.15 var(--serif);margin:0 0 18px}
+#res-cmp .err{color:#8a1c1c;font-weight:600}
+table.cmp-t td:first-child{width:46%}
+table.cmp-t td:last-child{font-weight:500}
+table.cmp-t td:last-child b{font-weight:700}
+@media (max-width:640px){.cmp input[type=number]{width:100%}.cmp button.btn{width:100%}table.cmp-t td:first-child{width:44%}}

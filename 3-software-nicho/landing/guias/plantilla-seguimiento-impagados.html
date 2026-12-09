@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantilla de seguimiento de impagados con fórmulas para Excel y Sheets</title>
+<meta name="description" content="Plantilla gratuita en CSV para seguir facturas impagadas: columnas, fórmulas de días de retraso e interés de demora, y una rutina semanal. Con la Ley 3/2004.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f9f7">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../comun/fonts/fonts.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../editorial.css">
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-seguimiento-impagados.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Plantilla de seguimiento de impagados con fórmulas para Excel y Sheets">
+<meta property="og:description" content="Plantilla gratuita en CSV para seguir facturas impagadas: columnas, fórmulas de días de retraso e interés de demora, y una rutina semanal. Con la Ley 3/2004.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-seguimiento-impagados.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Plantilla de seguimiento de impagados","description":"Plantilla gratuita en CSV para seguir facturas impagadas: columnas, fórmulas de días de retraso e interés de demora, y una rutina semanal. Con la Ley 3/2004.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-seguimiento-impagados.html","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-seguimiento-impagados.html"}]}</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="../index.html" aria-label="Pagaplazo, inicio"><i aria-hidden="true"></i><span translate="no">Pagaplazo</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a class="enlace" href="../guias/index.html" aria-current="page">Guías</a>
+      <a class="enlace" href="../calculadora-aplazamiento.html">Calculadora gratis</a>
+      <a class="enlace" href="../preguntas-frecuentes.html">Preguntas</a>
+      <a class="boton peq" href="../index.html#precio">Ver la herramienta</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="cab-pag"><div class="contenedor"><span class="micro">Plantilla gratuita</span><h1>Plantilla de seguimiento de impagados</h1><p class="ent">Las columnas que necesitas, las fórmulas de días de retraso e interés de demora y una rutina semanal. Descarga el CSV y ábrelo en Excel, Google Sheets o LibreOffice.</p><p class="meta">Actualizado el 9 de diciembre de 2026</p></div></div><div class="contenedor cuerpo"><article class="texto">
+<div class="resumen"><span class="micro">En breve</span><p style="margin-bottom:14px">Diez columnas, tres fórmulas y una revisión semanal. Sin macros ni registros.</p><a class="boton" href="plantilla-seguimiento-impagados.csv" download>Descargar la plantilla (.csv)</a></div>
+
+<h2>Las columnas</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Columnas de la plantilla"><table class="tabla cards">
+<thead><tr><th scope="col">Col.</th><th scope="col">Nombre</th><th scope="col">Qué guardar</th></tr></thead>
+<tbody>
+<tr><td data-t="Col.">A</td><td data-t="Nombre"><code>cliente</code></td><td data-t="Qué guardar">Razón social del que debe pagar</td></tr>
+<tr><td data-t="Col.">B</td><td data-t="Nombre"><code>factura</code></td><td data-t="Qué guardar">Número de factura o referencia de la cuota</td></tr>
+<tr><td data-t="Col.">C</td><td data-t="Nombre"><code>importe</code></td><td data-t="Qué guardar">Importe pendiente, con coma decimal</td></tr>
+<tr><td data-t="Col.">D</td><td data-t="Nombre"><code>vencimiento</code></td><td data-t="Qué guardar">Fecha en que debía pagarse (dd/mm/aaaa)</td></tr>
+<tr><td data-t="Col.">E</td><td data-t="Nombre"><code>email</code></td><td data-t="Qué guardar">Correo al que se escribe</td></tr>
+<tr><td data-t="Col.">F</td><td data-t="Nombre"><code>estado</code></td><td data-t="Qué guardar">Pendiente, avisado, promesa de pago, pagada, en reclamación</td></tr>
+<tr><td data-t="Col.">G</td><td data-t="Nombre"><code>ultimo_aviso</code></td><td data-t="Qué guardar">Fecha del último mensaje enviado</td></tr>
+<tr><td data-t="Col.">H</td><td data-t="Nombre"><code>proximo_aviso</code></td><td data-t="Qué guardar">Fecha en la que toca el siguiente</td></tr>
+<tr><td data-t="Col.">I</td><td data-t="Nombre"><code>promesa_pago</code></td><td data-t="Qué guardar">Fecha que ha prometido el cliente, si la hay</td></tr>
+<tr><td data-t="Col.">J</td><td data-t="Nombre"><code>notas</code></td><td data-t="Qué guardar">Con quién hablaste y qué dijo</td></tr>
+</tbody></table></div>
+<p>Las cuatro primeras son las que importan: cliente, factura, importe y vencimiento. Con ellas puedes calcular todo lo demás. Las columnas de la F a la J son tu registro de gestión.</p>
+
+<h2>Tres fórmulas</h2>
+<p>Se escriben en la fila 2 y se arrastran hacia abajo. Están en castellano y con punto y coma, como en Excel o Google Sheets configurados en español; con el idioma en inglés, cambia <code>HOY</code> por <code>TODAY</code>, <code>SI</code> por <code>IF</code> y <code>REDONDEAR</code> por <code>ROUND</code>, y separa con comas.</p>
+<ol>
+<li><strong>Días de retraso</strong> (columna K): <code>=MAX(0;HOY()-D2)</code></li>
+<li><strong>Interés de demora</strong> (columna L), con el tipo en la celda <code>$O$1</code>: <code>=REDONDEAR(C2*$O$1/100*K2/365;2)</code></li>
+<li><strong>Compensación de 40 €</strong> (columna M): <code>=SI(K2&gt;0;40;0)</code></li>
+</ol>
+<p>Escribe el tipo anual en <code>O1</code>. Para el segundo semestre de 2026 el BOE publica un 10,40 % (escribe <code>10,4</code>). Cada semestre cambia, así que ponlo en una sola celda. Las fórmulas cuentan los días desde el día siguiente al vencimiento, sobre el importe de la factura, a razón de días reales entre 365, el mismo criterio que usa la <a href="../calculadora-aplazamiento.html">calculadora gratuita</a>.</p>
+<p>Un caso de comprobación: 5.120 € con 62 días de retraso a 10,40 % dan 90,45 € de interés. Si tu hoja da otra cifra, revisa que el tipo esté como número y no como texto.</p>
+<div class="sup"><span class="micro">Qué dice la ley</span><p>Artículo 7 de la Ley 3/2004: sin pacto distinto, el interés de demora es el tipo de la última operación principal de financiación del BCE anterior al semestre, más ocho puntos. Artículo 8: el acreedor puede reclamar una cantidad fija de 40 € por costes de cobro. Si el deudor prueba que no es responsable del retraso, no los debe.</p></div>
+
+<h2>Una rutina semanal de veinte minutos</h2>
+<ol>
+<li>Filtra por <code>estado</code> distinto de pagada y ordena por <code>vencimiento</code>.</li>
+<li>Actualiza lo cobrado desde el banco: la hoja no sabe lo que te han pagado.</li>
+<li>Filtra las filas con <code>proximo_aviso</code> de hoy o anterior y envía el aviso que toque.</li>
+<li>Apunta la fecha en <code>ultimo_aviso</code> y calcula la siguiente en <code>proximo_aviso</code>.</li>
+<li>Para las facturas con más de 45 días, decide: reclamación formal, pausar el servicio, o un fraccionamiento (<a href="aplazamientos-fraccionamientos-pago-clientes.html">guía de aplazamientos</a>).</li>
+</ol>
+<div class="sup"><span class="micro">Suposición</span><p>Los veinte minutos son una estimación para una cartera de unas cuarenta facturas abiertas; no lo hemos medido. Con más facturas, el tiempo lo comen los avisos.</p></div>
+
+<h2>Un texto de aviso para empezar</h2>
+<p>Para un primer aviso amistoso, tras unos días de vencida la factura:</p>
+<p style="padding-left:18px;border-left:1px solid var(--tinta)">Hola, [cliente]: según nuestros registros, la factura [número], por importe de [importe] €, venció el [fecha] y sigue pendiente. Puede ser un despiste. Puedes pagarla por transferencia a [IBAN]. Si ya la has pagado, ignora este mensaje y disculpa las molestias. Un saludo, [tu nombre].</p>
+
+<h2>Cuando la hoja se queda corta</h2>
+<p>Esta plantilla funciona hasta que redactar cada carta y calcular cada interés te lleva más tiempo que cobrar. Entonces Pagaplazo lee estas mismas cuatro primeras columnas (cliente, factura, importe, vencimiento, y el email si lo hay), ignora el resto, y calcula el interés de cada factura, redacta la carta según el retraso y te da un calendario de avisos. Todo en tu navegador, sin subir el archivo a ningún sitio. No envía los correos por ti.</p>
+<aside class="fuentes"><h2>Fuentes</h2><ul><li>Ley 3/2004, de 29 de diciembre, medidas de lucha contra la morosidad en las operaciones comerciales (BOE-A-2004-21830), texto consolidado: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830">boe.es/buscar/act.php?id=BOE-A-2004-21830</a>. Artículos 3, 4, 5, 6, 7 y 8. Consultado el 9 de diciembre de 2026.</li><li>Resolución de la Dirección General de Política Económica con el tipo de interés de demora del segundo semestre de 2026 (10,40 %), BOE del 1 de julio de 2026, BOE-A-2026-14327: <a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf</a>. Consultado el 9 de diciembre de 2026.</li></ul></aside>
+<aside class="rel"><h2 style="font-size:1rem;margin:0 0 .5em">Sigue leyendo</h2><ul><li><a href="controlar-cobros-pendientes-despacho.html">Cómo controlar los cobros pendientes de tus clientes</a></li><li><a href="aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos de pago: cómo acordarlos y seguirlos</a></li><li><a href="../calculadora-aplazamiento.html">Calculadora gratis de cuotas e intereses de demora</a></li></ul></aside>
+</article></div><section class="cierre-pag"><div class="contenedor g"><h2>Que la hoja calcule y redacte por ti</h2><p>Pagaplazo lee tu CSV, calcula días, intereses y los 40 €, y escribe la carta que toca a cada cliente. 39 € una vez.</p><div class="acciones"><a class="boton" href="../index.html#precio">Ver Pagaplazo <span aria-hidden="true">→</span></a><a class="boton sec" href="../calculadora-aplazamiento.html">Calculadora gratis</a></div></div></section>
+</main>
+<footer>
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <strong translate="no" style="color:#fff;font-size:1.1rem">Pagaplazo</strong>
+        <p style="margin-top:8px">Intereses de demora, cartas de cobro y calendario de avisos en tu navegador. 39&nbsp;€ una sola vez.</p>
+        <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>.</p>
+      </div>
+      <div>
+        <h2>Guías</h2>
+        <ul>
+          <li><a href="../guias/controlar-cobros-pendientes-despacho.html">Controlar cobros pendientes</a></li>
+          <li><a href="../guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos</a></li>
+          <li><a href="../guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="../index.html">Pagaplazo</a></li>
+          <li><a href="../calculadora-aplazamiento.html">Calculadora gratis</a></li>
+          <li><a href="../preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="../../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></li>
+          <li><a href="../../../comun/pagos/condiciones.html">Condiciones de compra</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie">Herramienta de apoyo: no es asesoramiento jurídico ni una agencia de recobro.</div>
+  </div>
+</footer>
+</body>
+</html>

@@ -396,3 +396,17 @@ footer.pie :focus-visible{outline-color:var(--papel)}
 
 .nota-fuera{margin:28px 0 0;padding-top:16px;border-top:1px solid currentColor;max-width:62ch;font:400 15px/1.5 var(--ui)}
 .nota-fuera a{color:inherit}
+
+/* preguntas frecuentes y glosario */
+.faq.pleno{margin-left:0;max-width:760px}
+.art-txt .faq.pleno details p{font-size:18px;line-height:1.55}
+.gl .indice{position:static}
+.gl .indice ol{columns:1}
+.glosario{margin:0;border-top:2px solid var(--tinta)}
+.glosario>div{padding:20px 0 6px;border-bottom:1px solid var(--tinta)}
+.glosario dt{font:700 clamp(24px,2.6vw,30px)/1.1 var(--serif);letter-spacing:-.01em;margin:0 0 8px}
+.glosario dd{margin:0}
+.art-txt .glosario p{font-size:18px;line-height:1.55;margin:0 0 .7em}
+.art-txt .glosario p.fuente{font:400 14.5px/1.5 var(--ui);color:var(--tinta-2)}
+.lista-art+.idx-pie .accion+.accion{grid-column:1/6}
+@media (max-width:767px){.cab nav a.n-opc:not([aria-current]){display:none}}

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €</title>
-<meta name="description" content="Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.">
+<title>Registro retributivo online (RDL 39/2026) | Desde 99 € al año</title>
+<meta name="description" content="Calculadora de registro retributivo según el RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y borradores de justificación. Cálculo en tu navegador, sin enviar el archivo.">
 <meta name="theme-color" content="#f6f8fb">
 <meta name="color-scheme" content="light">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
@@ -135,7 +135,7 @@ section .sub{color:var(--tinta);margin:0;max-width:34em;font-size:17px}
 .campo{display:flex;flex-direction:column;gap:6px;margin-top:22px;max-width:380px}
 .campo label{font:600 14px var(--sans);color:var(--tinta)}
 .campo small{font-size:13px;line-height:1.45;color:var(--suave)}
-input[type=number]{width:128px;min-height:44px;padding:8px 10px;border:1px solid var(--tinta);border-radius:2px;font:500 16px var(--mono);background:#fff;color:var(--tinta)}
+input[type=number]{width:128px;min-height:44px;padding:8px 10px;border:1px solid var(--tinta);border-radius:0;font:500 16px var(--mono);background:#fff;color:var(--tinta)}
 .msg{font-size:15px;line-height:1.5;padding:12px 16px;margin:16px 0;border-left:4px solid var(--tinta);background:var(--papel)}
 .msg.ok{border-left-color:var(--acento)}
 .msg.mal{border-left-color:var(--error);color:var(--error)}
@@ -185,7 +185,7 @@ tr.marca th{border-left-color:var(--acento)}
 .borrador{margin:20px 0}
 .borrador>div{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
 .borrador strong{font:600 15px var(--sans)}
-textarea{width:100%;min-height:200px;font:14px/1.55 var(--sans);padding:12px;border:1px solid var(--tinta);border-radius:2px;background:#fff;color:var(--tinta);resize:vertical}
+textarea{width:100%;min-height:200px;font:14px/1.55 var(--sans);padding:12px;border:1px solid var(--tinta);border-radius:0;background:#fff;color:var(--tinta);resize:vertical}
 /* faq */
 details{border-bottom:1px solid var(--linea)}
 details:first-of-type{border-top:1px solid var(--tinta)}
@@ -307,26 +307,26 @@ footer a{color:var(--tinta)}
 <link rel="canonical" href="https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €">
-<meta property="og:description" content="Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.">
+<meta property="og:title" content="Registro retributivo online (RDL 39/2026) | Desde 99 € al año">
+<meta property="og:description" content="Calculadora de registro retributivo según el RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y borradores de justificación. Cálculo en tu navegador, sin enviar el archivo.">
 <meta property="og:url" content="https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Registro retributivo en 2 minutos | Cálculo en tu navegador, desde 99 €","description":"Sube tu Excel de salarios y obtén el registro retributivo del RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y textos de justificación. Los datos no salen de tu navegador.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qué columnas debe tener el archivo","acceptedAnswer":{"@type":"Answer","text":"Obligatorias: sexo (H o M), grupo (grupo profesional, categoría o puesto) y salario_base (euros brutos realmente percibidos en el año). Opcionales: jornada (porcentaje, 100 si falta), horas_anuales (si las conoces, mandan sobre la jornada) y todas las columnas comp_algo (complementos salariales) y extra_algo (percepciones extrasalariales) que quieras. Cada complemento sale por separado, como pide la ley. Separador: punto y coma, coma o tabulador. Importes con coma o punto decimal."}},{"@type":"Question","name":"¿Se guardan los salarios de mi plantilla?","acceptedAnswer":{"@type":"Answer","text":"No. El cálculo ocurre en tu navegador y el archivo no se envía a ningún servidor."}},{"@type":"Question","name":"¿Qué pasa si tengo menos de 50 personas?","acceptedAnswer":{"@type":"Answer","text":"Debes tener el registro igualmente (art. 5 RD 902/2020, todas las empresas), pero la obligación de justificar diferencias por umbral empieza en 50 personas."}},{"@type":"Question","name":"¿Cuándo hay que informar de la brecha a la Comisión?","acceptedAnswer":{"@type":"Answer","text":"Según la disposición transitoria segunda, antes del 8 de junio de 2027 las empresas de 150 o más personas, y antes del 8 de junio de 2031 las de 50 a 149. La calculadora genera los indicadores del artículo 11 (brechas, complementos, cuartiles) para que los tengas a mano."}},{"@type":"Question","name":"¿Puedo guardar el informe en PDF?","acceptedAnswer":{"@type":"Answer","text":"Sí. Desde el informe, pulsa «Imprimir o guardar en PDF» y elige «Guardar como PDF» en el diálogo de tu navegador. El formato de impresión está preparado para A4."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Registro retributivo online (RDL 39/2026) | Desde 99 € al año","description":"Calculadora de registro retributivo según el RDL 39/2026: medias y medianas por sexo y grupo, diferencias marcadas y borradores de justificación. Cálculo en tu navegador, sin enviar el archivo.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qué columnas debe tener el archivo","acceptedAnswer":{"@type":"Answer","text":"Obligatorias: sexo (H o M), grupo (grupo profesional, categoría o puesto) y salario_base (euros brutos realmente percibidos en el año). Opcionales: jornada (porcentaje, 100 si falta), horas_anuales (si las conoces, mandan sobre la jornada) y todas las columnas comp_algo (complementos salariales) y extra_algo (percepciones extrasalariales) que quieras. Cada complemento sale por separado, como pide la ley. Separador: punto y coma, coma o tabulador. Importes con coma o punto decimal."}},{"@type":"Question","name":"¿Se guardan los salarios de mi plantilla?","acceptedAnswer":{"@type":"Answer","text":"No. El cálculo ocurre en tu navegador y el archivo no se envía a ningún servidor."}},{"@type":"Question","name":"¿Qué pasa si tengo menos de 50 personas?","acceptedAnswer":{"@type":"Answer","text":"Debes tener el registro igualmente (art. 5 RD 902/2020, todas las empresas), pero la obligación de justificar diferencias por umbral empieza en 50 personas."}},{"@type":"Question","name":"¿Cuándo hay que informar de la brecha a la Comisión?","acceptedAnswer":{"@type":"Answer","text":"Según la disposición transitoria segunda, antes del 8 de junio de 2027 las empresas de 150 o más personas, y antes del 8 de junio de 2031 las de 50 a 149. La calculadora genera los indicadores del artículo 11 (brechas, complementos, cuartiles) para que los tengas a mano."}},{"@type":"Question","name":"¿Puedo guardar el informe en PDF?","acceptedAnswer":{"@type":"Answer","text":"Sí. Desde el informe, pulsa «Imprimir o guardar en PDF» y elige «Guardar como PDF» en el diálogo de tu navegador. El formato de impresión está preparado para A4."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="w">
   <a class="logo" href="#contenido" aria-label="Registro Retributivo Fácil, inicio">Registro Retributivo Fácil
   </a>
-  <nav aria-label="Principal"><a href="#que-cambia">Qué exige la ley</a><a href="#precios">Precios</a><a href="guias/registro-retributivo-obligatorio.html">Guías</a><a class="btn" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="btn" href="#precios" data-solo-pago hidden>Comprar</a></nav>
+  <nav aria-label="Principal"><a href="#que-cambia">Qué exige la ley</a><a href="#precios">Precios</a><a href="#guias">Guías</a><a class="btn" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="btn" href="#precios" data-solo-pago hidden>Comprar</a></nav>
 </div></header>
 
 <main id="contenido">
 <div class="hero"><div class="w">
   <div>
     <span class="eyebrow">RDL 39/2026 · en vigor desde el 19&nbsp;nov&nbsp;2026</span>
-    <h1>Tu registro retributivo hecho en dos minutos, sin que los salarios salgan de tu ordenador</h1>
-    <p class="lead">Sube el Excel de tu plantilla y obtén medias y medianas por sexo y grupo, las diferencias que hay que justificar y los textos para hacerlo. Un pago al año desde 99&nbsp;€; las consultoras empiezan en 790&nbsp;€.</p>
+    <h1>Registro retributivo en minutos, sin que los salarios salgan de tu ordenador</h1>
+    <p class="lead">Sube el CSV de tu plantilla (tu Excel guardado como CSV) y obtén medias y medianas por sexo y grupo, las diferencias que hay que justificar y borradores de los textos. Un pago al año desde 99&nbsp;€; las consultoras empiezan en 790&nbsp;€.</p>
     <div class="cta-fila"><a class="btn" href="#lista-espera-0" data-solo-espera>Avisarme del lanzamiento</a><a class="btn" href="#precios" data-solo-pago hidden>Ver precios y comprar</a><a class="btn sec" href="#calculadora">Probar con un informe de ejemplo</a></div>
     <p class="pie-hero">El cálculo se hace en tu navegador y no guardamos tu archivo. Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
   </div>
@@ -360,23 +360,23 @@ footer a{color:var(--tinta)}
     <li><div><h3>Registro de toda la plantilla</h3><p>Media y mediana, anual y por hora, por sexo y por grupo, categoría o puesto, con salario base y cada complemento por separado. Se conserva cuatro años y se consulta a la representación de la plantilla con diez días de antelación (art. 5 RD 902/2020).</p></div></li>
     <li><div><h3>Justificar diferencias</h3><p>Con 50 o más personas, si el promedio de un sexo supera al del otro en un <span class="mono">25&nbsp;%</span> o más, hay que justificarlo en el registro. Con 100 o más, el umbral baja al <span class="mono">5&nbsp;%</span> (art. 28.3 Estatuto de los Trabajadores).</p></div></li>
     <li><div><h3>Responder a cada persona</h3><p>Quien lo pida por escrito recibe su retribución y las medias de su grupo por sexo, en un máximo de dos meses (art. 10 RD 902/2020).</p></div></li>
-    <li><div><h3>Sanciones</h3><p>No tener el registro o no informar pasa a ser infracción grave y puede ser causa de resolución de contratos públicos (disposiciones finales primera y segunda del RDL).</p></div></li>
+    <li><div><h3>Sanciones</h3><p>Incumplir las obligaciones de registro retributivo o de información a la Comisión pasa a ser infracción grave y puede llevar a penalidades o a la resolución de contratos públicos (disposiciones finales primera y segunda del RDL). <a href="guias/multas-sanciones-registro-retributivo.html">Importes y detalle</a>.</p></div></li>
   </ul>
 </div></section>
 
 <section id="proceso"><div class="w">
   <div class="cab2"><h2>Cómo funciona</h2>
-  <p class="sub">Todo en una sesión: sin llamadas, sin reuniones, sin esperar a nadie.</p></div>
+  <p class="sub">Todo automático y en una sesión: sin llamadas, sin reuniones y sin atención personalizada.</p></div>
   <div class="pasos">
     <div class="paso"><b>01</b><div><strong>Sube tu archivo</strong><p>CSV, o Excel guardado como CSV, con una fila por persona. La plantilla se descarga desde la calculadora.</p></div></div>
-    <div class="paso"><b>02</b><div><strong>Comprobamos el archivo antes de cobrar</strong><p>Te decimos cuántas personas y grupos hemos leído y qué filas fallan.</p></div></div>
+    <div class="paso"><b>02</b><div><strong>La herramienta comprueba el archivo antes de cobrar</strong><p>Te dice cuántas personas y grupos ha leído y qué filas fallan.</p></div></div>
     <div class="paso"><b>03</b><div><strong>Pagas y descargas</strong><p>Registro, brechas, grupos que superan el umbral y borradores de justificación y de carta de respuesta.</p></div></div>
   </div>
 </div></section>
 
 <section id="calculadora"><div class="w">
   <div class="cab2"><h2>Calculadora</h2>
-  <p class="sub">Prueba el informe con datos inventados. Para tu plantilla, sube el archivo y comprobamos que se lee bien antes de pagar.</p></div>
+  <p class="sub">Prueba el informe con datos inventados. Para tu plantilla, sube el archivo y la herramienta comprueba que se lee bien antes de pagar.</p></div>
   <div class="caja" style="margin-top:28px">
     <div class="drop" id="zona">
       <h3 id="t-archivo">Tu archivo CSV</h3>
@@ -410,8 +410,8 @@ footer a{color:var(--tinta)}
     <div class="tarifa suelta" data-solo-espera><h3>Respuesta suelta</h3><div class="precio">29&nbsp;€</div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
   </div>
   <p class="nota nota-precios" data-solo-espera>El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos.</p>
-  <p class="nota nota-precios" data-solo-pago hidden>Pago único con tarjeta en la página segura de Stripe; verás el importe final antes de confirmar y recibirás el recibo por correo. Al pagar se abre la herramienta con el informe completo en este mismo navegador: guarda esa página en favoritos. Al comprar aceptas el acceso inmediato y que, una vez dado, no hay desistimiento (<a href="../../comun/pagos/condiciones.html">condiciones</a>). Elige el plan según el número de personas de tu plantilla: la herramienta lo comprueba al leer tu archivo.</p>
-  <p class="nota nota-precios">El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ por un trabajo equivalente (fuente: me4equality.com). Existen plantillas gratuitas, incluida la del Ministerio de Trabajo, pero no calculan por ti ni redactan las justificaciones.</p>
+  <p class="nota nota-precios" data-solo-pago hidden>Pago con tarjeta en la página segura de Stripe; verás el importe final antes de confirmar y recibirás el recibo por correo. Al pagar se abre la herramienta con el informe completo en este mismo navegador: guarda esa página en favoritos. Al comprar aceptas el acceso inmediato y que, una vez dado, no hay desistimiento (<a href="../../comun/pagos/condiciones.html">condiciones</a>). Elige el plan según el número de personas de tu plantilla: la herramienta lo comprueba al leer tu archivo.</p>
+  <p class="nota nota-precios">El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ (fuente: me4equality.com) e incluye trato personal, que aquí no hay: el servicio es automático. Existen plantillas gratuitas, incluida la del Ministerio de Trabajo (<a href="guias/registro-retributivo-excel-plantilla.html">cómo usarla</a>), pero no redactan las justificaciones.</p>
 </div></section>
 
 <section id="lista" data-solo-espera><div class="w dos">
@@ -432,6 +432,22 @@ footer a{color:var(--tinta)}
   </ul>
 </div></section>
 
+<section id="guias"><div class="w dos">
+  <div class="lado">
+    <h2>Guías y herramienta gratuita</h2>
+    <p class="sub">Contenido útil sin registrarte ni pagar, con la fuente oficial citada en cada página.</p>
+  </div>
+  <ul class="leyes">
+    <li><div><h3><a href="comprobador-obligaciones.html">Comprobador de obligaciones por tamaño</a></h3><p>Indica cuántas personas tiene tu plantilla y ve qué obligaciones te corresponden y con qué plazos. No guarda ni envía nada.</p></div></li>
+    <li><div><h3><a href="guias/registro-retributivo-excel-plantilla.html">Registro retributivo en Excel</a></h3><p>Columnas, fórmulas de media y mediana y la herramienta gratuita del Ministerio.</p></div></li>
+    <li><div><h3><a href="guias/multas-sanciones-registro-retributivo.html">Multas por no tenerlo</a></h3><p>Qué tipifica el RDL 39/2026, importes del artículo 40 de la LISOS y efectos en contratos públicos.</p></div></li>
+    <li><div><h3><a href="guias/quien-esta-obligado-registro-retributivo.html">Quién está obligado</a></h3><p>Obligaciones con 1, 50, 100, 150 y 250 personas.</p></div></li>
+    <li><div><h3><a href="guias/registro-retributivo-obligatorio.html">Registro retributivo obligatorio</a></h3><p>Qué es, qué datos lleva, cuánto se conserva y a quién se consulta.</p></div></li>
+    <li><div><h3><a href="guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%</a></h3><p>Cuándo una diferencia entre sexos hay que justificarla.</p></div></li>
+    <li><div><h3><a href="guias/plazos-informe-brecha-y-respuestas.html">Plazos e informe de brecha</a></h3><p>Fechas de 2027 y 2031 y respuesta individual en dos meses.</p></div></li>
+  </ul>
+</div></section>
+
 <section id="faq"><div class="w dos">
   <div class="lado"><h2>Preguntas frecuentes</h2></div>
   <div>
@@ -439,7 +455,7 @@ footer a{color:var(--tinta)}
   <details><summary>¿Qué pasa si tengo menos de 50 personas?</summary><p>Debes tener el registro igualmente (art. 5 RD 902/2020, todas las empresas), pero la obligación de justificar diferencias por umbral empieza en 50 personas.</p></details>
   <details><summary>¿Cuándo hay que informar de la brecha a la Comisión?</summary><p>Según la disposición transitoria segunda, antes del 8 de junio de 2027 las empresas de 150 o más personas, y antes del 8 de junio de 2031 las de 50 a 149. La calculadora genera los indicadores del artículo 11 (brechas, complementos, cuartiles) para que los tengas a mano.</p></details>
   <details><summary>¿Puedo guardar el informe en PDF?</summary><p>Sí. Desde el informe, pulsa «Imprimir o guardar en PDF» y elige «Guardar como PDF» en el diálogo de tu navegador. El formato de impresión está preparado para A4.</p></details>
-  <p class="nota" style="margin-top:28px">Más detalle en las guías: <a href="guias/registro-retributivo-obligatorio.html">registro retributivo obligatorio</a>, <a href="guias/umbral-25-5-diferencia-retributiva.html">umbral del 25&nbsp;% y del 5&nbsp;%</a> y <a href="guias/plazos-informe-brecha-y-respuestas.html">plazos y respuestas</a>.</p>
+  <p class="nota" style="margin-top:28px">Más preguntas sobre compra, datos, reembolsos y soporte en las <a href="preguntas-frecuentes.html">preguntas frecuentes</a>.</p>
   </div>
 </div></section>
 </main>

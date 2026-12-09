@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de cuotas de aplazamiento e interés de demora legal 2026</title>
+<meta name="description" content="Calcula las cuotas de un fraccionamiento de pago y el interés de demora de la Ley 3/2004 (10,40 % en el segundo semestre de 2026). Gratis, sin registro y sin enviar datos.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f9f7">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="editorial.css">
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de cuotas de aplazamiento e interés de demora legal 2026">
+<meta property="og:description" content="Calcula las cuotas de un fraccionamiento de pago y el interés de demora de la Ley 3/2004 (10,40 % en el segundo semestre de 2026). Gratis, sin registro y sin enviar datos.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Calculadora de cuotas e interés de demora","description":"Calcula las cuotas de un fraccionamiento de pago y el interés de demora de la Ley 3/2004 (10,40 % en el segundo semestre de 2026). Gratis, sin registro y sin enviar datos.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html"}]}</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html" aria-label="Pagaplazo, inicio"><i aria-hidden="true"></i><span translate="no">Pagaplazo</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a class="enlace" href="guias/index.html">Guías</a>
+      <a class="enlace" href="calculadora-aplazamiento.html" aria-current="page">Calculadora gratis</a>
+      <a class="enlace" href="preguntas-frecuentes.html">Preguntas</a>
+      <a class="boton peq" href="index.html#precio">Ver la herramienta</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="cab-pag"><div class="contenedor"><span class="micro">Herramienta gratuita</span><h1>Calculadora de cuotas e interés de demora</h1><p class="ent">Dos cálculos para negociar con un cliente que no ha pagado: cuánto sale cada cuota de un fraccionamiento y cuánto interés de demora corresponde por ley. Todo se calcula en tu navegador y no se guarda nada.</p></div></div><div class="contenedor cuerpo"><div class="texto" style="grid-column:2/12;max-width:none">
+<h2 id="h-cuotas" style="margin-top:.8em">1. Cuotas de un fraccionamiento</h2>
+<p>Cuota constante: todas iguales salvo ajuste de céntimos en la última. Con interés 0 se reparte el importe a partes iguales.</p>
+<form class="calc" id="f-cuotas" novalidate aria-labelledby="h-cuotas">
+<div class="calc-g">
+<div class="campo"><label for="c-imp">Importe a fraccionar (€)</label><input id="c-imp" type="text" inputmode="decimal" autocomplete="off" value="6000"></div>
+<div class="campo"><label for="c-n">Número de cuotas</label><input id="c-n" type="number" inputmode="numeric" min="1" max="120" step="1" value="6"></div>
+<div class="campo"><label for="c-per">Periodicidad</label><select id="c-per"><option value="1" selected>Mensual</option><option value="2">Bimestral</option><option value="3">Trimestral</option><option value="6">Semestral</option></select></div>
+<div class="campo"><label for="c-int">Interés anual nominal (%)</label><input id="c-int" type="text" inputmode="decimal" autocomplete="off" value="0"><p class="ayuda">0 si no cobras interés por fraccionar.</p></div>
+<div class="campo"><label for="c-fecha">Fecha de la primera cuota</label><input id="c-fecha" type="date"></div>
+<div class="campo"><label for="c-cli">Nombre del cliente (solo para el CSV)</label><input id="c-cli" type="text" autocomplete="off" placeholder="Taller Dos SL"></div>
+</div>
+<div class="acciones"><button class="boton" type="submit">Calcular cuotas</button></div>
+<p class="msg" id="m-cuotas" role="status" aria-live="polite"></p>
+</form>
+<div id="r-cuotas" hidden>
+<div class="cifras"><div><span class="micro">Cuota</span><b id="k-cuota">0,00 €</b></div><div class="rojo"><span class="micro">Intereses</span><b id="k-int">0,00 €</b></div><div><span class="micro">Total a pagar</span><b id="k-tot">0,00 €</b></div></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Cuadro de cuotas" style="margin-top:24px"><table class="tabla cards"><thead><tr><th scope="col" class="num">N.º</th><th scope="col">Fecha</th><th scope="col" class="num">Cuota</th><th scope="col" class="num">Intereses</th><th scope="col" class="num">Capital</th><th scope="col" class="num">Pendiente</th></tr></thead><tbody id="t-cuotas"></tbody></table></div>
+<div class="acciones"><button class="boton sec" type="button" id="b-csv">Descargar las cuotas en CSV</button></div>
+<p class="msg" style="color:var(--suave)">El CSV tiene las columnas cliente, factura, importe y vencimiento, y se puede abrir en Excel o cargar en <a href="index.html">Pagaplazo</a> para seguir cada cuota como una factura.</p>
+</div>
+
+<h2 id="h-demora">2. Interés de demora legal</h2>
+<p>Interés de la Ley 3/2004 sobre una factura vencida, más los 40&nbsp;€ de compensación si quieres incluirlos.</p>
+<form class="calc" id="f-demora" novalidate aria-labelledby="h-demora">
+<div class="calc-g">
+<div class="campo"><label for="d-imp">Importe de la factura (€)</label><input id="d-imp" type="text" inputmode="decimal" autocomplete="off" value="5120"></div>
+<div class="campo"><label for="d-ven">Fecha de vencimiento</label><input id="d-ven" type="date"></div>
+<div class="campo"><label for="d-hoy">Calcular hasta</label><input id="d-hoy" type="date"></div>
+<div class="campo"><label for="d-tipo">Tipo de interés de demora anual (%)</label><input id="d-tipo" type="text" inputmode="decimal" autocomplete="off" value="10,40"><p class="ayuda">10,40 % en el segundo semestre de 2026 (BOE-A-2026-14327).</p></div>
+<div class="campo marca-chk"><input id="d-comp" type="checkbox" checked><label for="d-comp">Añadir los 40 € de compensación por costes de cobro</label></div>
+</div>
+<div class="acciones"><button class="boton" type="submit">Calcular interés</button></div>
+<p class="msg" id="m-demora" role="status" aria-live="polite"></p>
+</form>
+<div id="r-demora" hidden><div class="cifras"><div><span class="micro">Días de retraso</span><b id="k-dias">0</b></div><div class="rojo"><span class="micro">Interés de demora</span><b id="k-dint">0,00 €</b></div><div><span class="micro">Total con principal</span><b id="k-dtot">0,00 €</b></div></div></div>
+
+<h2>Cómo se calcula y qué no hace</h2>
+<ul>
+<li>Interés de demora: importe × tipo anual × días / 365, contando desde el día siguiente al vencimiento. Es el mismo criterio que usa <a href="index.html">Pagaplazo</a>.</li>
+<li>Según el artículo 7 de la Ley 3/2004, sin pacto distinto el tipo legal es el del BCE más ocho puntos, fijado cada semestre. Si el retraso cruza de semestre, el tipo cambia: calcula cada tramo por separado con el tipo que publica el BOE.</li>
+<li>La ley se aplica a operaciones entre empresas y profesionales, no a consumidores.</li>
+<li>Los 40 € son la cantidad fija del artículo 8. Reclamarlos por cada factura es la práctica habitual; confírmalo en tu caso.</li>
+<li>En el fraccionamiento, el interés nominal anual se divide entre los periodos del año. No es una TAE y no incluye comisiones. No es asesoramiento jurídico ni financiero.</li>
+<li>No se recoge ningún dato: nada se envía ni se guarda en el navegador.</li>
+</ul>
+<p>Fuentes: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830">Ley 3/2004 (BOE-A-2004-21830)</a> y <a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">tipo del segundo semestre de 2026 (BOE-A-2026-14327)</a>, consultadas el 9 de diciembre de 2026.</p>
+<aside class="rel"><h2 style="font-size:1rem;margin:0 0 .5em">Guías relacionadas</h2><ul>
+<li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos de pago: cómo acordarlos y seguirlos</a></li>
+<li><a href="guias/controlar-cobros-pendientes-despacho.html">Cómo controlar los cobros pendientes de tus clientes</a></li>
+<li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento de impagados con fórmulas</a></li></ul></aside>
+</div></div><section class="cierre-pag"><div class="contenedor g"><h2>Si son muchas facturas</h2><p>Pagaplazo hace este cálculo con todo tu CSV de golpe, redacta la carta de cada cliente y genera un calendario de avisos. 39 € una vez.</p><div class="acciones"><a class="boton" href="index.html#precio">Ver Pagaplazo <span aria-hidden="true">→</span></a></div></div></section>
+</main>
+<footer>
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <strong translate="no" style="color:#fff;font-size:1.1rem">Pagaplazo</strong>
+        <p style="margin-top:8px">Intereses de demora, cartas de cobro y calendario de avisos en tu navegador. 39&nbsp;€ una sola vez.</p>
+        <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>.</p>
+      </div>
+      <div>
+        <h2>Guías</h2>
+        <ul>
+          <li><a href="guias/controlar-cobros-pendientes-despacho.html">Controlar cobros pendientes</a></li>
+          <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos</a></li>
+          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="index.html">Pagaplazo</a></li>
+          <li><a href="calculadora-aplazamiento.html">Calculadora gratis</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></li>
+          <li><a href="../../comun/pagos/condiciones.html">Condiciones de compra</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie">Herramienta de apoyo: no es asesoramiento jurídico ni una agencia de recobro.</div>
+  </div>
+</footer>
+<script src="calculadora.js"></script>
+<script src="calculadora-pagina.js"></script>
+</body>
+</html>

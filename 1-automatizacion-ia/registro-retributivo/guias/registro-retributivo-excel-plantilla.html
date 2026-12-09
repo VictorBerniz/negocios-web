@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registro retributivo en Excel: plantilla y fórmulas paso a paso</title><meta name="description" content="Cómo hacer el registro retributivo en Excel: columnas, fórmulas de media y mediana por sexo y grupo, errores frecuentes y la herramienta gratuita del Ministerio.">
+<meta name="theme-color" content="#f6f4ee">
+<meta name="color-scheme" content="light">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../../comun/fonts/fonts.css">
+<link rel="stylesheet" href="guias.css">
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/registro-retributivo-excel-plantilla.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Registro retributivo en Excel: plantilla y fórmulas paso a paso">
+<meta property="og:description" content="Cómo hacer el registro retributivo en Excel: columnas, fórmulas de media y mediana por sexo y grupo, errores frecuentes y la herramienta gratuita del Ministerio.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/registro-retributivo-excel-plantilla.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Registro retributivo en Excel: plantilla gratuita y fórmulas paso a paso","description":"Cómo hacer el registro retributivo en Excel: columnas, fórmulas de media y mediana por sexo y grupo, errores frecuentes y la herramienta gratuita del Ministerio.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/registro-retributivo-excel-plantilla.html","url":"https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/registro-retributivo-excel-plantilla.html"}]}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="w">
+<a class="logo" href="../index.html">Registro Retributivo Fácil</a>
+<nav aria-label="Principal"><a href="../index.html#calculadora">Calculadora</a><a href="../index.html#precios">Precios</a><a class="btn" href="../index.html#lista-espera-0">Lista de espera</a></nav>
+</div></header>
+<main id="contenido">
+<div class="cabeza"><div class="w">
+<p class="mig"><a href="../index.html">Inicio</a> / <a href="registro-retributivo-obligatorio.html">Guías</a></p>
+<h1>Registro retributivo en Excel: plantilla gratuita y fórmulas paso a paso</h1>
+<p class="meta">Actualizada el 9 de diciembre de 2026 · RDL 39/2026</p>
+</div></div>
+<div class="cuerpo">
+<nav class="indice" aria-label="En esta página"><b>En esta página</b><ol><li><a href="#que-calcular">Qué tiene que calcular</a></li><li><a href="#herramienta-ministerio">La herramienta gratuita del Ministerio</a></li><li><a href="#tu-propio-excel">Hacerlo en tu propio Excel</a></li><li><a href="#errores">Errores frecuentes</a></li><li><a href="#cuando-no-basta">Cuándo deja de compensar</a></li></ol></nav>
+<article>
+<div class="aviso" role="note"><p>Información general con fecha 9 de diciembre de 2026; no es asesoramiento jurídico. Contrasta los plazos con tu asesoría laboral o con el BOE.</p></div>
+<p>Para un registro retributivo no hace falta ningún programa especial: sirve una hoja de cálculo si calculas lo correcto y lo guardas bien. Esta guía explica qué debe salir de esa hoja, dónde está la herramienta gratuita del Ministerio de Trabajo y cómo montar tu propio Excel con fórmulas.</p>
+<h2 id="que-calcular">Qué tiene que calcular</h2>
+<p>El artículo 5.2 del Real Decreto 902/2020, en la redacción dada por el RDL 39/2026, pide por cada grupo profesional, categoría, nivel retributivo o puesto, y separado por sexo:</p>
+<ul><li>La media aritmética y la mediana de lo <strong>realmente percibido</strong>, no del salario teórico del convenio.</li><li>En cómputo anual y también por hora de trabajo.</li><li>Por separado para el salario base, cada complemento salarial y cada percepción extrasalarial, sin sumarlos.</li></ul>
+<p>El registro cubre toda la plantilla, incluido el personal directivo y los altos cargos (art. 5.1). El periodo de referencia es, por regla general, el año natural (art. 5.4).</p>
+<h2 id="herramienta-ministerio">La herramienta gratuita del Ministerio</h2>
+<p>El Ministerio de Trabajo y Economía Social publica un Excel llamado «Herramienta de Registro Retributivo», con un ejemplo de uso y una guía en PDF, en <a href="https://www.mites.gob.es/es/portada/herramienta_registro_retributivo/index.htm">su página oficial</a>. El artículo 5.5 del Real Decreto 902/2020 dice que el documento del registro puede tener el formato de los portales oficiales de Trabajo e Igualdad, así que usarlo es una vía válida.</p>
+<p><strong>Suposición, no verificada:</strong> la disposición adicional primera del RDL 39/2026 prevé actualizar las herramientas oficiales, y no hemos comprobado si la hoja publicada ya recoge los cambios de noviembre de 2026 (por ejemplo, las medianas por hora o el desglose por cada complemento). Revisa la versión y la fecha antes de usarla.</p>
+<h2 id="tu-propio-excel">Hacerlo en tu propio Excel</h2>
+<p>Prepara una fila por persona con estas columnas: sexo (H o M), grupo, salario base anual, una columna por cada complemento, y horas anuales. Si no tienes las horas, una suposición habitual es 1.800 horas para jornada completa; comprueba tu convenio. Estas fórmulas, con separador de puntos y comas como en Excel en español, dan los dos valores clave (B es el sexo, C el grupo, E el importe anual, A2 el nombre del grupo):</p>
+<table><tr><th scope="col">Qué calcula</th><th scope="col">Fórmula</th></tr>
+<tr><td>Media anual de mujeres en un grupo</td><td><code>=PROMEDIO.SI.CONJUNTO(E:E;B:B;"M";C:C;A2)</code></td></tr>
+<tr><td>Mediana anual de mujeres en un grupo</td><td><code>=MEDIANA(SI((B2:B500="M")*(C2:C500=A2);E2:E500))</code></td></tr>
+<tr><td>Importe por hora de cada persona</td><td><code>=E2/F2</code> (F2 son sus horas anuales)</td></tr>
+<tr><td>Diferencia porcentual entre sexos</td><td><code>=(MAX(G2;H2)-MIN(G2;H2))/MIN(G2;H2)</code> (G2 y H2, las medias de cada sexo)</td></tr></table>
+<p>Repite la media y la mediana para hombres (cambia <code>"M"</code> por <code>"H"</code>), para cada complemento y también con el importe por hora. En versiones de Excel anteriores a 365, la fórmula de la mediana se confirma con Ctrl+Mayús+Entrar. En Excel en inglés, las funciones se llaman AVERAGEIFS, MEDIAN e IF y el separador es la coma.</p>
+<p>La última fórmula mide la diferencia sobre el sexo que cobra menos. Es el criterio que usa nuestra calculadora y es una interpretación prudente, no un texto de la norma (ver la <a href="umbral-25-5-diferencia-retributiva.html">guía del umbral</a>). Si tienes 50 o más personas, esa diferencia decide si hay que justificar un grupo.</p>
+<p>Guarda el archivo y los datos de nómina que lo sustentan: el artículo 5.7 exige conservar el registro y la documentación y los datos de soporte durante cuatro años.</p>
+<h2 id="errores">Errores frecuentes</h2>
+<ul><li>Sumar todos los complementos en una sola columna. La norma pide cada percepción especificada de modo diferenciado.</li><li>Usar el salario del convenio en lugar de lo realmente cobrado en el año, con horas extra, pluses y atrasos.</li><li>No pasar las jornadas parciales a su equivalente a jornada completa antes de comparar.</li><li>Dejar fuera a directivos y altos cargos, que sí forman parte del registro.</li><li>Olvidar la consulta a la representación legal con al menos diez días de antelación (art. 5.6) o no conservar los datos de soporte.</li><li>Comparar por puesto cuando solo hay una persona de un sexo en el grupo: la media no dice nada útil y conviene agrupar con criterio.</li></ul>
+<h2 id="cuando-no-basta">Cuándo deja de compensar</h2>
+<p>Con pocos grupos y un par de complementos, una hoja de cálculo basta. Cuando hay muchos grupos, varios complementos y hay que repetirlo cada año, las fórmulas se multiplican y los errores también. Para ese caso, nuestra <a href="../index.html#calculadora">calculadora</a> lee un CSV con una fila por persona, calcula todo lo anterior en tu navegador y marca los grupos que superan el umbral. Se puede probar gratis con datos de ejemplo; el informe con tu propio archivo es de pago desde 99 € al año. No sustituye a tu asesoría: los textos son borradores que debe revisar tu empresa.</p>
+
+<p class="fuente">Fuentes: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121">Real Decreto-ley 39/2026 (BOE-A-2026-24121)</a> (art. 5 del RD 902/2020 en su nueva redacción, leído en el BOE); <a href="https://www.mites.gob.es/es/portada/herramienta_registro_retributivo/index.htm">herramienta de registro retributivo del Ministerio de Trabajo y Economía Social</a> (página leída el 9 de diciembre de 2026; archivo Excel no abierto). Las fórmulas son un ejemplo propio, no oficial. Información general, no sustituye a tu asesoría laboral.</p>
+<aside class="cta"><b>Prepara tu registro retributivo en minutos</b><p>El cálculo se hace en tu navegador: el archivo de salarios no se envía a ningún servidor. Servicio automático, sin atención personalizada.</p><div class="fila"><a class="btn" href="../index.html#lista-espera-0">Apuntarme a la lista</a><a class="btn sec" href="../index.html#calculadora">Ver el informe de ejemplo</a></div></aside>
+</article>
+</div>
+<nav class="mas" aria-label="Sigue leyendo"><h2>Sigue leyendo</h2><a href="multas-sanciones-registro-retributivo.html">Multas por no tener el registro<span aria-hidden="true">→</span></a><a href="quien-esta-obligado-registro-retributivo.html">Quién está obligado<span aria-hidden="true">→</span></a><a href="registro-retributivo-obligatorio.html">Registro retributivo obligatorio<span aria-hidden="true">→</span></a><a href="umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%<span aria-hidden="true">→</span></a><a href="../comprobador-obligaciones.html">Comprobador de obligaciones por tamaño<span aria-hidden="true">→</span></a></nav>
+</main>
+<footer><div class="w"><p>Registro Retributivo Fácil. Guías: <a href="../guias/registro-retributivo-excel-plantilla.html">Registro retributivo en Excel</a> · <a href="../guias/multas-sanciones-registro-retributivo.html">Multas por no tenerlo</a> · <a href="../guias/quien-esta-obligado-registro-retributivo.html">Quién está obligado</a> · <a href="../guias/registro-retributivo-obligatorio.html">Registro retributivo obligatorio</a> · <a href="../guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%</a> · <a href="../guias/plazos-informe-brecha-y-respuestas.html">Plazos e informe de brecha</a> · <a href="../comprobador-obligaciones.html">comprobador de obligaciones</a> · <a href="../preguntas-frecuentes.html">preguntas frecuentes</a></p><p>Herramienta de cálculo y plantillas, no asesoramiento jurídico. Titular: Victor Berniz Mansilla. Contacto: victor.berniz@gmail.com. <a href="../../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p></div></footer>
+
+</body></html>

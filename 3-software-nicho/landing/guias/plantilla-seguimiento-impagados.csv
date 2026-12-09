@@ -1,0 +1,3 @@
+cliente;factura;importe;vencimiento;email;estado;ultimo_aviso;proximo_aviso;promesa_pago;notas
+Taller Dos SL;F-0412;5120,00;08/10/2026;pagos@tallerdos.example;avisado;25/10/2026;09/12/2026;;Ejemplo inventado: sustituye esta fila por tus datos
+Estudio Tres;F-0501;980,00;17/12/2026;;pendiente;;14/12/2026;;Ejemplo inventado
