@@ -70,7 +70,7 @@ section{padding:0;border-top:1px solid var(--tinta)}
 .hero .lead{font-size:20px;line-height:1.5;color:var(--tinta-2);margin:0 0 32px;max-width:52ch;border-top:1px solid var(--tinta);padding-top:18px}
 .acciones{display:flex;gap:12px;flex-wrap:wrap}
 .acciones .btn{min-width:260px}
-.hero .meta{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr 1.5fr;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta)}
+.hero .meta{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta)}
 .hero .meta li{padding:14px 16px 14px 0;font:400 13.5px/1.35 var(--ui);color:var(--tinta-2)}
 .hero .meta li+li{padding-left:16px;border-left:1px solid var(--tinta)}
 .hero .meta b{display:block;font:700 34px/1.05 var(--serif);letter-spacing:-.02em;color:var(--tinta)}
@@ -393,3 +393,6 @@ footer.pie :focus-visible{outline-color:var(--papel)}
   .art-txt .tabla table.rot td::before{content:attr(data-l);font:600 13px/1.4 var(--ui);letter-spacing:.04em;text-transform:uppercase;color:var(--gris)}
   .art-txt .tabla table.rot tbody th{font:600 14px/1.3 var(--mono);color:var(--acento);padding-bottom:6px}
 }
+
+.nota-fuera{margin:28px 0 0;padding-top:16px;border-top:1px solid currentColor;max-width:62ch;font:400 15px/1.5 var(--ui)}
+.nota-fuera a{color:inherit}

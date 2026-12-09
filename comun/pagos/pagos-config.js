@@ -13,7 +13,12 @@ window.PAGOS = {
 
   // Negocio 2. Informe semanal de licitaciones (suscripción; el envío semanal es automático, ver la guía)
   "informe-mensual": "",       // 29 €/mes
-  "informe-anual": ""          // 290 €/año
+  "informe-anual": "",         // 290 €/año
 
-  // Negocio 4 (Vigía CAE) y negocio 3 (Pagaplazo): NO ACTIVAR. Motivos en comun/pagos/GUIA-STRIPE.md, apartado "Lo que no se cobra todavía".
+  // Negocio 4. Vigía CAE: avisos verificados por correo (suscripción; el envío diario es automático, ver la guía)
+  "vigia-mensual": "",         // 19 €/mes
+  "vigia-anual": "",           // 190 €/año
+
+  // Negocio 3. Pagaplazo: herramienta en el navegador (pago único)
+  "pagaplazo": ""              // 39 €
 };
