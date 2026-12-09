@@ -28,6 +28,11 @@ main:focus{outline:none}
 .cab-n a.cta:hover{background:var(--tinta)}
 .boton{display:inline-flex;align-items:center;justify-content:space-between;gap:18px;min-height:52px;padding:14px 18px;border:1px solid var(--tinta);border-radius:0;background:var(--tinta);color:var(--papel);font:700 1rem/1 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s}
 .boton:hover{background:var(--papel);color:var(--tinta)}
+.migas{border-bottom:1px solid var(--fina);font-family:var(--mono);font-size:.8rem;padding:12px 0;color:var(--suave)}
+.migas ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 10px}
+.migas li+li::before{content:"/";margin-right:10px}
+.migas a{color:var(--suave)}
+.migas a:hover{color:var(--tinta)}
 .cabecera-art{border-bottom:1px solid var(--linea);padding:72px 0 48px}
 .cabecera-art .num{grid-column:1 / span 2;font-family:var(--mono);font-size:.85rem;padding-top:.8em}
 .cabecera-art .tx{grid-column:3 / span 9}
