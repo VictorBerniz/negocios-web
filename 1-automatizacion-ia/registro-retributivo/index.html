@@ -318,7 +318,7 @@ footer a{color:var(--tinta)}
 <header class="top"><div class="w">
   <a class="logo" href="#contenido" aria-label="Registro Retributivo Fácil, inicio">Registro Retributivo Fácil
   </a>
-  <nav aria-label="Principal"><a href="#que-cambia">Qué exige la ley</a><a href="#precios">Precios</a><a href="guias/registro-retributivo-obligatorio.html">Guías</a><a class="btn" href="#lista-espera-0">Lista de espera</a></nav>
+  <nav aria-label="Principal"><a href="#que-cambia">Qué exige la ley</a><a href="#precios">Precios</a><a href="guias/registro-retributivo-obligatorio.html">Guías</a><a class="btn" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="btn" href="#precios" data-solo-pago hidden>Comprar</a></nav>
 </div></header>
 
 <main id="contenido">
@@ -327,7 +327,7 @@ footer a{color:var(--tinta)}
     <span class="eyebrow">RDL 39/2026 · en vigor desde el 19&nbsp;nov&nbsp;2026</span>
     <h1>Tu registro retributivo hecho en dos minutos, sin que los salarios salgan de tu ordenador</h1>
     <p class="lead">Sube el Excel de tu plantilla y obtén medias y medianas por sexo y grupo, las diferencias que hay que justificar y los textos para hacerlo. Un pago al año desde 99&nbsp;€; las consultoras empiezan en 790&nbsp;€.</p>
-    <div class="cta-fila"><a class="btn" href="#lista-espera-0">Avisarme del lanzamiento</a><a class="btn sec" href="#calculadora">Probar con un informe de ejemplo</a></div>
+    <div class="cta-fila"><a class="btn" href="#lista-espera-0" data-solo-espera>Avisarme del lanzamiento</a><a class="btn" href="#precios" data-solo-pago hidden>Ver precios y comprar</a><a class="btn sec" href="#calculadora">Probar con un informe de ejemplo</a></div>
     <p class="pie-hero">El cálculo se hace en tu navegador y no guardamos tu archivo. Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
   </div>
 
@@ -402,17 +402,19 @@ footer a{color:var(--tinta)}
 
 <section id="precios" class="precios"><div class="w">
   <div class="cab2"><h2>Precios</h2>
-  <p class="sub">Un pago al año, por año natural de registro. Sin cuotas mensuales. Renovación anual al 60&nbsp;%, con aviso por correo antes del cobro y cancelación en un clic.</p></div>
+  <p class="sub">Un pago al año, por año natural de registro. Sin cuotas mensuales. El año siguiente puedes renovar con un pago nuevo al 60&nbsp;%. No hay cobro automático ni cuotas.</p></div>
   <div class="tarifas">
-    <div class="tarifa"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€</div><p>Registro completo, brechas y textos. Desde el segundo año, 59&nbsp;€.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
-    <div class="tarifa"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€</div><p>Con umbral del 25&nbsp;% y datos del artículo 11. Desde el segundo año, 119&nbsp;€.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
-    <div class="tarifa"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€</div><p>Con umbral del 5&nbsp;% y justificación por grupo. Desde el segundo año, 209&nbsp;€.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
-    <div class="tarifa suelta"><h3>Respuesta suelta</h3><div class="precio">29&nbsp;€</div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€</div><p>Registro completo, brechas y textos. Desde el segundo año, 59&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-hasta49" data-pago-texto="Comprar por 99 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€</div><p>Con umbral del 25&nbsp;% y datos del artículo 11. Desde el segundo año, 119&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-50-99" data-pago-texto="Comprar por 199 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€</div><p>Con umbral del 5&nbsp;% y justificación por grupo. Desde el segundo año, 209&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-100-249" data-pago-texto="Comprar por 349 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa suelta" data-solo-espera><h3>Respuesta suelta</h3><div class="precio">29&nbsp;€</div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
   </div>
-  <p class="nota nota-precios">El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos. El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ por un trabajo equivalente (fuente: me4equality.com). Existen plantillas gratuitas, incluida la del Ministerio de Trabajo, pero no calculan por ti ni redactan las justificaciones.</p>
+  <p class="nota nota-precios" data-solo-espera>El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos.</p>
+  <p class="nota nota-precios" data-solo-pago hidden>Pago único con tarjeta en la página segura de Stripe; verás el importe final antes de confirmar y recibirás el recibo por correo. Al pagar se abre la herramienta con el informe completo en este mismo navegador: guarda esa página en favoritos. Al comprar aceptas el acceso inmediato y que, una vez dado, no hay desistimiento (<a href="../../comun/pagos/condiciones.html">condiciones</a>). Elige el plan según el número de personas de tu plantilla: la herramienta lo comprueba al leer tu archivo.</p>
+  <p class="nota nota-precios">El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ por un trabajo equivalente (fuente: me4equality.com). Existen plantillas gratuitas, incluida la del Ministerio de Trabajo, pero no calculan por ti ni redactan las justificaciones.</p>
 </div></section>
 
-<section id="lista"><div class="w dos">
+<section id="lista" data-solo-espera><div class="w dos">
   <div class="lado">
     <h2>Lista de espera</h2>
     <p class="sub">El cobro aún no está abierto. Apúntate y te avisamos cuando se pueda comprar al precio de arriba. Mientras tanto, la calculadora con datos de ejemplo es gratuita.</p>
@@ -443,12 +445,14 @@ footer a{color:var(--tinta)}
 </main>
 
 <footer><div class="w">
-  <p>Registro Retributivo Fácil es una herramienta de cálculo y plantillas. No constituye asesoramiento jurídico. Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+  <p>Registro Retributivo Fácil es una herramienta de cálculo y plantillas. No constituye asesoramiento jurídico. Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p> <span data-solo-pago hidden><a href="../../comun/pagos/condiciones.html">Condiciones de compra</a>.</span>
   <p>Fuentes: texto del RDL 39/2026 en el BOE; convalidación el 26-nov-2026 según evenpay.io y littler.com.</p>
 </div></footer>
 
 <script src="../../comun/lista-espera/waitlist-config.js"></script>
 <script src="../../comun/lista-espera/waitlist.js" defer></script>
+<script src="../../comun/pagos/pagos-config.js"></script>
+<script src="../../comun/pagos/pagos.js"></script>
 <script>
 (function(){
   /* Maqueta: mismos datos de ejemplo, umbral 25 % o 5 % */
@@ -471,7 +475,9 @@ footer a{color:var(--tinta)}
 <script src="calc.js"></script>
 <script>
 (function(){
-  var PAGO_ACTIVO = false; // Hasta que haya pasarela de cobro: el informe completo solo se ve con los datos de ejemplo.
+  var MAX={hasta49:49,de50a99:99,de100a249:249};
+  var LIC=(function(){try{var l=JSON.parse(localStorage.getItem('rr_licencia')||'null');return l&&MAX[l.plan]&&/^cs_(live|test)_[A-Za-z0-9]{20,}$/.test(l.sesion)?l:null}catch(e){return null}})();
+  var PAGO_ACTIVO = !!LIC; // Puerta blanda: la licencia la guarda bienvenida.html tras el pago de Stripe. Ver comun/pagos/GUIA-STRIPE.md (límites).
   var $ = function(id){return document.getElementById(id)};
   var fmt = function(x,d){return x===null||x===undefined||!isFinite(x)?'n/d':x.toLocaleString('es-ES',{minimumFractionDigits:d===undefined?2:d,maximumFractionDigits:d===undefined?2:d})};
   var pct = function(x){return x===null||x===undefined||!isFinite(x)?'n/d':fmt(x,1)+' %'};
@@ -583,8 +589,9 @@ footer a{color:var(--tinta)}
       if(!r.ok){est.innerHTML='<div class="msg mal"><strong>No podemos leer el archivo.</strong><br>'+r.errores.map(esc).join('<br>')+'<br>Descarga la plantilla CSV para ver el formato esperado.</div>';return}
       var msg='<div class="msg ok"><strong>Archivo leído:</strong> '+r.empresa.personas+' personas ('+r.empresa.mujeres+' mujeres y '+r.empresa.hombres+' hombres), '+r.registro.length+' grupos y '+(r.conceptos.length-1)+' complementos o percepciones.'+(r.filasOmitidas?' <strong>'+r.filasOmitidas+' fila(s) con problemas, no incluidas.</strong>':'')+'</div>';
       if(r.filasOmitidas)msg+='<div class="msg mal"><ul>'+r.avisos.filter(function(a){return /^Fila omitida/.test(a)}).slice(0,8).map(function(a){return '<li>'+esc(a.replace('Fila omitida. ',''))+'</li>'}).join('')+'</ul></div>';
-      if(esEjemplo||PAGO_ACTIVO){est.innerHTML=msg;pintaCompleto(r,esEjemplo)}
-      else est.innerHTML=msg+'<div class="msg info">El informe completo se desbloquea al comprar. El cobro está en preparación: deja tu archivo listo y vuelve en unos días, o <a href="#lista-espera-0">apúntate a la lista de espera</a>.</div>';
+      if(!esEjemplo&&PAGO_ACTIVO&&r.empresa.personas>MAX[LIC.plan]){est.innerHTML=msg+'<div class="msg mal"><strong>Tu plantilla ('+r.empresa.personas+' personas) supera el plan que has comprado (hasta '+MAX[LIC.plan]+').</strong> Compra el plan que corresponde en <a href="#precios">precios</a> para ver el informe completo.</div>'}
+      else if(esEjemplo||PAGO_ACTIVO){est.innerHTML=msg;pintaCompleto(r,esEjemplo)}
+      else est.innerHTML=msg+(window.PAGOS_ACTIVO?'<div class="msg info">El informe completo se desbloquea al comprar el plan de tu plantilla. <a href="#precios">Ver precios</a>. Tu archivo no sale de tu ordenador: tras pagar, vuelve a subirlo.</div>':'<div class="msg info">El informe completo se desbloquea al comprar. El cobro está en preparación: deja tu archivo listo y vuelve en unos días, o <a href="#lista-espera-0">apúntate a la lista de espera</a>.</div>');
     },30);
   }
 
@@ -594,6 +601,7 @@ footer a{color:var(--tinta)}
   ['dragenter','dragover'].forEach(function(t){z.addEventListener(t,function(e){e.preventDefault();z.classList.add('sobre')})});
   ['dragleave','drop'].forEach(function(t){z.addEventListener(t,function(e){e.preventDefault();z.classList.remove('sobre')})});
   z.addEventListener('drop',function(e){lee(e.dataTransfer&&e.dataTransfer.files[0])});
+  if(LIC)$('estado').innerHTML='<div class="msg ok"><strong>Acceso completo activo.</strong> Plan hasta '+MAX[LIC.plan]+' personas. Sube tu archivo CSV.</div>';
   $('btnEjemplo').onclick=function(){procesa(ejemplo(),true)};
   $('btnPlantilla').onclick=function(){descarga('plantilla-registro-retributivo.csv',PLANTILLA)};
 })();

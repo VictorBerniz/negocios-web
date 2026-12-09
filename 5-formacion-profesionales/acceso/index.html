@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Acceso al curso Ficha a Visita</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<style>
+:root{--papel:#faf8f4;--tinta:#1b1712;--tenue:#5d554b;--linea:#1b1712;--acento:#b4532a}
+@media (prefers-color-scheme:dark){:root{--papel:#16130f;--tinta:#f1ece3;--tenue:#b3a99a;--linea:#f1ece3;--acento:#e48a5f}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.6 "Outfit",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:12vh 24px 64px}
+.k{font:500 12px/1 "Geist Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin:0 0 20px}
+h1{font:300 clamp(30px,6vw,46px)/1.1 "Outfit",sans-serif;letter-spacing:-.01em;margin:0 0 20px}
+p{margin:0 0 16px;max-width:52ch}
+.nota{border-top:1px solid var(--linea);padding-top:16px;margin-top:32px;font-size:.9em;color:var(--tenue)}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+label{display:block;font-weight:600;font-size:.9em;margin:24px 0 6px}
+input{display:block;width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--linea);border-radius:0;background:transparent;color:inherit;font:16px "Geist Mono",ui-monospace,monospace}
+button{display:block;width:100%;min-height:52px;margin-top:12px;padding:12px 18px;border:1px solid var(--tinta);border-radius:0;background:var(--tinta);color:var(--papel);font:600 1em "Outfit",sans-serif;text-align:left;cursor:pointer}
+.err{color:var(--acento);min-height:1.5em;margin:8px 0 0}
+</style>
+</head>
+<body>
+<main id="m">
+  <p class="k">Ficha a Visita</p>
+  <h1 id="t">Abriendo el curso…</h1>
+  <div id="c"><p>Un momento.</p></div>
+</main>
+<noscript><main><p>Para abrir el curso hace falta activar JavaScript en el navegador.</p></main></noscript>
+<script>
+(function () {
+  "use strict";
+  var ALM = "fav_acceso", ARCH = "curso.enc.json", INICIO = "index.html", archivos = null;
+  function $(i) { return document.getElementById(i); }
+  function b64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function texto(u8) { return new TextDecoder("utf-8").decode(u8); }
+
+  function pidePuerta(msg) {
+    document.title = "Acceso al curso Ficha a Visita";
+    var m = document.querySelector("main"); m.id = "m";
+    m.innerHTML = '<p class="k">Ficha a Visita</p><h1 id="t">Acceso al curso</h1>' +
+      '<p>Esta página es la entrada al curso. Se abre sola desde el enlace que aparece justo después de pagar. Si ya has pagado y has perdido ese enlace, escribe a <a href="mailto:victor.berniz@gmail.com">victor.berniz@gmail.com</a> desde el correo con el que pagaste.</p>' +
+      '<form id="f" novalidate><label for="cl">Código de acceso (solo si lo tienes)</label><input id="cl" autocomplete="off" autocapitalize="off" spellcheck="false"><p class="err" id="er" role="alert"></p><button type="submit">Abrir el curso</button></form>' +
+      '<p class="nota">El curso está cifrado: sin el código de acceso, el contenido no se puede leer.</p>';
+    if (msg) $("er").textContent = msg;
+    $("f").addEventListener("submit", function (e) { e.preventDefault(); var v = $("cl").value.trim(); if (v) arranca(v); else $("er").textContent = "Escribe el código."; });
+  }
+
+  async function descifra(clave) {
+    var r = await fetch(ARCH, { cache: "no-cache" }); if (!r.ok) throw new Error("archivo");
+    var o = await r.json();
+    var base = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
+    var k = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(o.salt), iterations: o.vueltas, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    var claro = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(o.iv) }, k, b64(o.d)); // falla si la clave es otra
+    return JSON.parse(texto(new Uint8Array(claro)));
+  }
+
+  function nombreDe(href) {
+    if (!href || /^(https?:|mailto:|tel:|#|data:|javascript:)/i.test(href)) return null;
+    var n = href.split("#")[0].split("?")[0].replace(/^\.\//, "");
+    return archivos && Object.prototype.hasOwnProperty.call(archivos, n) ? n : null;
+  }
+  function descarga(n) {
+    var f = archivos[n], blob = new Blob([b64(f.b)], { type: f.t }), a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = n.split("/").pop(); document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  }
+  function alClic(e) {
+    var a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+    var n = nombreDe(a.getAttribute("href")); if (!n) return;
+    e.preventDefault();
+    if (/\.html$/.test(n)) { if (location.hash === "#" + n) muestra(n); else location.hash = "#" + n; } else descarga(n);
+  }
+  function alHash() { var n = decodeURIComponent(location.hash.slice(1)) || INICIO; muestra(archivos[n] && /\.html$/.test(n) ? n : INICIO); }
+
+  function muestra(n) {
+    var html = texto(b64(archivos[n].b));
+    if (archivos["estilos.css"]) html = html.replace(/<link[^>]*href="estilos\.css"[^>]*>/, function () { return "<style>" + texto(b64(archivos["estilos.css"].b)) + "</style>"; });
+    document.open(); document.write(html); document.close();
+    document.addEventListener("click", alClic);
+    window.addEventListener("hashchange", alHash);
+    window.scrollTo(0, 0);
+  }
+
+  async function arranca(clave) {
+    try {
+      archivos = await descifra(clave);
+      try { localStorage.setItem(ALM, clave); } catch (e) {}
+      alHash();
+    } catch (e) {
+      try { localStorage.removeItem(ALM); } catch (x) {}
+      pidePuerta("Ese código no abre el curso. Revisa que lo has copiado entero.");
+    }
+  }
+
+  var q = new URLSearchParams(location.search), k = q.get("k");
+  if (!k) { try { k = localStorage.getItem(ALM); } catch (e) {} }
+  if (!window.crypto || !crypto.subtle) pidePuerta("Este navegador no puede abrir el curso. Prueba con una versión actual de Chrome, Safari, Firefox o Edge.");
+  else if (k) arranca(k); else pidePuerta("");
+})();
+</script>
+</body>
+</html>

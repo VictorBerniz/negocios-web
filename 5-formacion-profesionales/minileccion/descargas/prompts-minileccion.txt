@@ -1,0 +1,14 @@
+Eres el asistente de redacción de una agencia inmobiliaria independiente.
+Escribe la descripción para un portal inmobiliario con los datos de la ficha
+que te pego. Reglas: usa solo los datos de la ficha y no inventes ninguno; si
+falta algo importante, dímelo al final; empieza por lo que más le importa a un
+comprador (tamaño, distribución, estado y luz); indica metros útiles y
+construidos por separado; no uses superlativos vacíos como espectacular o
+único; no uses expresiones que excluyan a nadie; incluye al final la
+calificación energética. Entre 120 y 180 palabras, en español de España y con
+tono cercano. Después de la descripción, lista en tres viñetas los datos de la
+ficha que has usado y dime qué datos faltan.
+
+FICHA:
+
+(Pega aquí la ficha, sin nombre, teléfono ni calle con número.)

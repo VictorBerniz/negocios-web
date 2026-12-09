@@ -220,7 +220,7 @@ footer a{color:var(--ambar)}
 <meta property="og:description" content="Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.">
 <meta property="og:url" content="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Informe semanal de licitaciones públicas por sector: las 10 que te encajan y a qué precio se adjudican","description":"Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Presentáis ofertas por mí?","acceptedAnswer":{"@type":"Answer","text":"No. Solo lectura y análisis de datos públicos. No redactamos pliegos."}},{"@type":"Question","name":"¿Y si hay un error en un dato?","acceptedAnswer":{"@type":"Answer","text":"Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir."}},{"@type":"Question","name":"¿Salen personas físicas?","acceptedAnswer":{"@type":"Answer","text":"No mostramos nombres de autónomos en los informes."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Informe semanal de licitaciones públicas por sector: las 10 que te encajan y a qué precio se adjudican","description":"Cada lunes, las 10 licitaciones públicas abiertas de tu sector y zona, puntuadas, con la baja media a la que se adjudicaron las anteriores del mismo órgano. Lista de espera.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo me doy de baja?","acceptedAnswer":{"@type":"Answer","text":"Desde el enlace de gestión de suscripción que lleva cada correo (página de Stripe). Se cancela al instante y no se vuelve a cobrar; mantienes el informe hasta el final del periodo pagado."}},{"@type":"Question","name":"¿Cuándo llega el primer informe?","acceptedAnswer":{"@type":"Answer","text":"El lunes siguiente a tu pago, a la dirección de correo que uses en Stripe. Si un lunes no hay licitaciones que encajen, el correo te lo dice."}},{"@type":"Question","name":"¿Puedo cambiar de sector, provincia o palabras clave?","acceptedAnswer":{"@type":"Answer","text":"Todavía no. Hoy el informe es de limpieza y mantenimiento en toda España y no se personaliza."}},{"@type":"Question","name":"¿Y si el correo no llega?","acceptedAnswer":{"@type":"Answer","text":"Revisa la carpeta de spam y marca el correo como seguro. El remitente es el correo de contacto del pie de esta página. El servicio es automático y no atiende consultas individuales."}},{"@type":"Question","name":"¿Presentáis ofertas por mí?","acceptedAnswer":{"@type":"Answer","text":"No. Solo lectura y análisis de datos públicos. No redactamos pliegos."}},{"@type":"Question","name":"¿Y si hay un error en un dato?","acceptedAnswer":{"@type":"Answer","text":"Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir."}},{"@type":"Question","name":"¿Salen personas físicas?","acceptedAnswer":{"@type":"Answer","text":"No mostramos nombres de autónomos en los informes."}}]}]}</script>
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -230,17 +230,17 @@ footer a{color:var(--ambar)}
   <nav class="cab-n" aria-label="Principal">
     <a class="en" href="#ejemplo">Ejemplo</a>
     <a class="en" href="#precio">Precio</a>
-    <a class="cta" href="#lista-espera-0">Lista de espera</a>
+    <a class="cta" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="cta" href="#precio" data-solo-pago hidden>Suscribirme</a>
   </nav>
 </div></header>
 
 <main id="contenido" tabindex="-1">
 <div class="hero"><div class="c g">
   <div class="tx">
-    <h1>Las 10 licitaciones públicas de tu sector que merecen tu tiempo, cada lunes.</h1>
+    <h1>Las 10 licitaciones públicas de limpieza y mantenimiento que merecen tu tiempo, cada lunes.</h1>
     <p class="lead">Un informe ya leído: puntuado por encaje, con el plazo oficial, lo que se exige de solvencia y a qué precio se adjudicaron las anteriores del mismo órgano.</p>
     <div class="acciones">
-      <a class="boton" href="#lista-espera-0">Apuntarme a la lista <span aria-hidden="true">→</span></a>
+      <a class="boton" href="#lista-espera-0" data-solo-espera>Apuntarme a la lista <span aria-hidden="true">→</span></a><a class="boton" href="#precio" data-solo-pago hidden>Ver precio y suscribirme <span aria-hidden="true">→</span></a>
       <a class="boton sec" href="#ejemplo">Ver un informe de ejemplo</a>
     </div>
   </div>
@@ -269,7 +269,7 @@ footer a{color:var(--ambar)}
       <h2>Menos lectura, más criterio para decidir a cuál presentarte.</h2>
       <p class="intro">Cada lunes, el trabajo de rastrear la Plataforma ya está hecho. Tú decides.</p>
       <ol class="filas">
-        <li><span class="n">1</span><h3>Solo lo que encaja</h3><p>Eliges sector, provincias, rango de importe y palabras clave. Cada licitación abierta lleva una nota de 1 a 5 y el motivo.</p></li>
+        <li><span class="n">1</span><h3>Solo lo que encaja</h3><p>Hoy cubre el sector de limpieza y mantenimiento, en toda España. Cada licitación abierta lleva una nota de 1 a 5 y el motivo.</p></li>
         <li><span class="n">2</span><h3>Precios de antes</h3><p>Baja media a la que se adjudicaron contratos parecidos del mismo órgano. Saber a cuánto ofertar es lo que más tiempo lleva hacer a mano.</p></li>
         <li><span class="n">3</span><h3>Datos oficiales</h3><p>Plazos e importes se copian del fichero abierto de la Plataforma de Contratación del Sector Público, con enlace al expediente. Nunca los inventa una IA.</p></li>
       </ol>
@@ -319,13 +319,13 @@ footer a{color:var(--ambar)}
     <p class="num">/04</p>
     <div class="cuerpo">
       <h2>Tarifa simple, sin permanencia.</h2>
-      <p class="intro">Precio previsto al lanzar.</p>
+      <p class="intro" data-solo-espera>Precio previsto al lanzar.</p><p class="intro" data-solo-pago hidden>Pago con tarjeta en la página segura de Stripe. Cancelas cuando quieras desde el enlace de cada correo.</p>
       <div class="precios">
-        <div><p class="tipo">Mensual</p><p class="imp">29&nbsp;€<small>/mes</small></p><p class="d">Un sector y zona. Sin permanencia.</p></div>
-        <div><p class="tipo">Anual</p><p class="imp">290&nbsp;€<small>/año</small></p><p class="d">Dos meses gratis frente al mensual.</p></div>
-        <div><p class="tipo">Ampliación</p><p class="imp">+15&nbsp;€<small>/mes</small></p><p class="d">Por cada sector o zona extra.</p></div>
+        <div><p class="tipo">Mensual</p><p class="imp">29&nbsp;€<small>/mes</small></p><p class="d">Limpieza y mantenimiento, toda España. Sin permanencia.</p><a class="boton" href="#lista-espera-0" data-pago="informe-mensual" data-pago-texto="Suscribirme por 29 €/mes">Avisarme del lanzamiento</a></div>
+        <div><p class="tipo">Anual</p><p class="imp">290&nbsp;€<small>/año</small></p><p class="d">Dos meses gratis frente al mensual.</p><a class="boton" href="#lista-espera-0" data-pago="informe-anual" data-pago-texto="Suscribirme por 290 €/año">Avisarme del lanzamiento</a></div>
+        <div data-solo-espera><p class="tipo">Ampliación</p><p class="imp">+15&nbsp;€<small>/mes</small></p><p class="d">Por cada sector o zona extra.</p></div>
       </div>
-      <p class="aviso-n">Precios previstos, pueden cambiar antes del lanzamiento. Ahora no se puede contratar.</p>
+      <p class="aviso-n" data-solo-espera>Precios previstos, pueden cambiar antes del lanzamiento. Ahora no se puede contratar.</p><p class="aviso-n" data-solo-pago hidden>Precio final. El primer informe llega el lunes siguiente a tu pago, por correo. Los precios de adjudicaciones anteriores se incorporan a medida que se acumula histórico: las primeras semanas pueden faltar. Servicio automático: no hay atención personalizada, las dudas habituales están en esta página. <a href="../../comun/pagos/condiciones.html">Condiciones de compra</a>.</p>
     </div>
   </div>
 </section>
@@ -336,6 +336,10 @@ footer a{color:var(--ambar)}
     <div class="cuerpo">
       <h2>Lo que conviene saber antes de apuntarte.</h2>
       <div class="faq">
+        <details data-solo-pago hidden><summary>¿Cómo me doy de baja?</summary><p>Desde el enlace de gestión de suscripción que lleva cada correo (página de Stripe). Se cancela al instante y no se vuelve a cobrar; mantienes el informe hasta el final del periodo pagado.</p></details>
+        <details data-solo-pago hidden><summary>¿Cuándo llega el primer informe?</summary><p>El lunes siguiente a tu pago, a la dirección de correo que uses en Stripe. Si un lunes no hay licitaciones que encajen, el correo te lo dice.</p></details>
+        <details data-solo-pago hidden><summary>¿Puedo cambiar de sector, provincia o palabras clave?</summary><p>Todavía no. Hoy el informe es de limpieza y mantenimiento en toda España y no se personaliza.</p></details>
+        <details data-solo-pago hidden><summary>¿Y si el correo no llega?</summary><p>Revisa la carpeta de spam y marca el correo como seguro. El remitente es el correo de contacto del pie de esta página. El servicio es automático y no atiende consultas individuales.</p></details>
         <details><summary>¿Presentáis ofertas por mí?</summary><p>No. Solo lectura y análisis de datos públicos. No redactamos pliegos.</p></details>
         <details><summary>¿Y si hay un error en un dato?</summary><p>Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir.</p></details>
         <details><summary>¿Salen personas físicas?</summary><p>No mostramos nombres de autónomos en los informes.</p></details>
@@ -344,7 +348,7 @@ footer a{color:var(--ambar)}
   </div>
 </section>
 
-<section id="lista-espera" style="border-bottom:0">
+<section id="lista-espera" style="border-bottom:0" data-solo-espera>
   <div class="c g">
     <p class="num">/06</p>
     <div class="cuerpo">
@@ -374,5 +378,7 @@ footer a{color:var(--ambar)}
 
 <script src="../../comun/lista-espera/waitlist-config.js"></script>
 <script src="../../comun/lista-espera/waitlist.js" defer></script>
+<script src="../../comun/pagos/pagos-config.js"></script>
+<script src="../../comun/pagos/pagos.js"></script>
 </body>
 </html>

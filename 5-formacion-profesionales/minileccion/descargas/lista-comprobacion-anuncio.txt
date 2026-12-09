@@ -1,0 +1,10 @@
+[ ] Todos los datos del anuncio están en la ficha (nada inventado)
+[ ] Precio y metros coinciden con la ficha, metros útiles y construidos separados
+[ ] Calificación energética incluida (consumo y emisiones) y el certificado existe
+[ ] Si es alquiler en zona tensionada: indicado en el anuncio con la información
+    obligatoria de la normativa
+[ ] Sin nombre, teléfono ni calle con número del propietario
+[ ] Sin fotos con personas reconocibles
+[ ] Sin expresiones que excluyan a un grupo
+[ ] Si alguna imagen está retocada o amueblada virtualmente, está indicado
+[ ] Una persona de la agencia ha leído el texto entero

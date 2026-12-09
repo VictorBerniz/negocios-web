@@ -1,0 +1,60 @@
+BLOQUE A. DATOS BÁSICOS
+1. Referencia interna:
+2. Operación (venta o alquiler):
+3. Precio:
+4. Tipo (piso, ático, casa, local, otro):
+5. Zona o barrio (sin calle ni número):
+6. Metros útiles:
+7. Metros construidos:
+
+BLOQUE B. ESTADO Y CARACTERÍSTICAS
+8. Habitaciones:
+9. Baños:
+10. Planta y ascensor (sí o no):
+11. Orientación y luz (solo si lo has comprobado en persona):
+12. Año aproximado de construcción:
+13. Estado (a reformar, buen estado, reformado) y qué se reformó y cuándo:
+14. Calefacción y tipo de ventanas:
+15. Extras (terraza, garaje, trastero, piscina, aire acondicionado):
+
+BLOQUE C. ENTORNO Y GASTOS
+16. Transporte y servicios a menos de 10 minutos a pie (solo los que existan):
+17. Gastos de comunidad (€ al mes):
+18. IBI (€ al año):
+19. Situación (libre, alquilado, ocupado):
+
+BLOQUE D. PAPELES Y NOTAS INTERNAS
+20. Calificación energética (consumo y emisiones) y si hay certificado:
+21. Zona tensionada (sí, no, no sé):
+22. Puntos fuertes (3):
+23. Puntos débiles (3):
+24. Perfil de comprador que encaja:
+25. Cosas que NO se pueden decir ni publicar:
+
+EJEMPLO RELLENO (ficticio)
+
+1. Referencia interna: DEMO-001
+2. Operación: venta
+3. Precio: 215.000 €
+4. Tipo: piso
+5. Zona: barrio de ejemplo, ciudad de ejemplo
+6. Metros útiles: 78
+7. Metros construidos: 92
+8. Habitaciones: 3
+9. Baños: 2
+10. Planta y ascensor: 4.ª planta, con ascensor
+11. Orientación y luz: exterior, orientación sur, comprobado en visita
+12. Año aproximado: 1998
+13. Estado: buen estado, cocina reformada en 2021
+14. Calefacción y ventanas: gas individual, ventanas de PVC con doble acristalamiento
+15. Extras: trastero, terraza de 6 m²
+16. Transporte y servicios: parada de autobús a 3 minutos, colegio a 5, supermercado a 4
+17. Gastos de comunidad: 65 €/mes
+18. IBI: 310 €/año
+19. Situación: libre
+20. Calificación energética: consumo D, emisiones D, certificado en vigor
+21. Zona tensionada: no aplica (venta)
+22. Puntos fuertes: cocina reformada, luminoso por orientación sur, ascensor
+23. Puntos débiles: sin garaje, baños sin reformar, tercer dormitorio pequeño
+24. Perfil de comprador: familia pequeña o pareja con teletrabajo
+25. No publicar: situación laboral del propietario, edad de los vecinos

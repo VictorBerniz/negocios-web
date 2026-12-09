@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#f6f3ec">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/outfit-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<title>Mini-lección: de la ficha al anuncio con IA | Ficha a Visita</title>
+<meta name="description" content="Siete minutos para escribir la descripción de un inmueble con IA sin que se invente nada y sin pegar datos personales. Ejemplo ficticio.">
+<link rel="icon" href="data:,"><style>
+:root{color-scheme:light;--paper:#f6f3ec;--ink:#1a1816;--muted:#5a544c;--rule:#cdc6b8;--acc:#a8381c;--acc-d:#872c15;--f-h:"Outfit",system-ui,sans-serif;--f-t:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--f-m:"Geist Mono",ui-monospace,Menlo,monospace;--m:clamp(20px,4vw,56px)}
+*{box-sizing:border-box}html{overflow-x:clip}
+body{margin:0;font-family:var(--f-t);background:var(--paper);color:var(--ink);line-height:1.6;font-size:1.0625rem;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:12px 16px;z-index:20}.skip:focus{left:8px}
+a{color:var(--acc);text-underline-offset:3px}a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header.top{border-bottom:1px solid var(--ink)}
+.top-in{max-width:1360px;margin:0 auto;padding:0 var(--m);min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;min-height:44px;font:400 1.375rem/1 var(--f-h);color:var(--ink);text-decoration:none}.brand:hover{color:var(--acc)}
+.top-in span{font:400 .85rem var(--f-m);color:var(--muted)}
+main{flex:1;padding:clamp(32px,6vw,80px) var(--m) clamp(32px,5vw,64px);scroll-margin-top:8px}.c{max-width:1360px;margin:0 auto}
+section{display:none}section.on{display:block}
+h1,h2,h3{font-family:var(--f-h);font-weight:300;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.5rem,6.4vw,5.5rem);line-height:.98;letter-spacing:-.03em;max-width:15ch;margin-bottom:40px}
+h2{font-size:clamp(1.9rem,4.2vw,3.5rem);line-height:1.04;margin-bottom:32px;max-width:22ch}
+h3{font-weight:400;font-size:1.5rem;margin:0 0 10px}
+.big{list-style:none;counter-reset:b;margin:0;padding:0;max-width:760px;border-bottom:1px solid var(--rule)}
+.big li{counter-increment:b;display:grid;grid-template-columns:minmax(56px,1fr) 5fr;column-gap:24px;align-items:baseline;padding:20px 0;border-top:1px solid var(--rule);font:300 clamp(1.4rem,2.6vw,2rem)/1.2 var(--f-h)}
+.big li::before{content:counter(b,decimal-leading-zero);font:200 clamp(2rem,4vw,3rem)/1 var(--f-h);font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);max-width:1000px}
+.box{padding:28px 32px 32px 0}.box+.box{padding:28px 0 32px 32px;border-left:1px solid var(--ink)}
+.box p{margin:0;font:300 clamp(1.25rem,2.2vw,1.75rem)/1.3 var(--f-h);max-width:30ch}.box p .r{font-size:.85em}.box .r{color:var(--acc);font-family:var(--f-m);font-weight:400}
+@media(max-width:700px){.two{grid-template-columns:1fr}.box,.box+.box{padding:24px 0;border-left:0}.box+.box{border-top:1px solid var(--rule)}}
+.sem{display:grid;max-width:900px;border-bottom:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:28px 1fr;gap:20px;align-items:start;padding:24px 0;border-top:1px solid var(--ink);font-size:1.1875rem}
+.row i{display:block;width:18px;height:18px;margin-top:10px;border:2px solid var(--ink);position:relative}
+.row.y i::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50%;background:var(--ink)}
+.row.r i{background:var(--acc);border-color:var(--acc)}
+.row b{display:block;font:400 1.75rem var(--f-h);margin-bottom:4px}
+pre{overflow:auto;background:#fbfaf6;border:1px solid var(--ink);padding:20px;white-space:pre-wrap;overflow-wrap:anywhere;font:clamp(.8rem,1.6vw,.92rem)/1.6 var(--f-m);max-height:52vh;margin:0;max-width:900px}
+.chk{list-style:none;padding:0;margin:0;max-width:900px;border-bottom:1px solid var(--ink);font-size:clamp(1.05rem,2.2vw,1.35rem)}
+.chk li{border-top:1px solid var(--ink);padding:18px 0 18px 48px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:50%;width:20px;height:20px;margin-top:-10px;border:2px solid var(--ink)}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--ink);max-width:1000px}
+.mods span{padding:20px 20px 24px 0;font:300 1.5rem/1.15 var(--f-h);border-bottom:1px solid var(--rule)}
+.big2{font:300 clamp(1.4rem,2.6vw,2rem)/1.2 var(--f-h);margin:32px 0;max-width:26ch}.src{color:var(--muted);font-size:.9rem;margin-top:16px}
+.dl{list-style:none;padding:0;margin:0 0 32px;max-width:900px;border-bottom:1px solid var(--ink)}.dl li{padding:14px 0;border-top:1px solid var(--rule)}.dl li:first-child{border-top:1px solid var(--ink)}.dl .alt{margin-left:16px;font-size:.95rem}.dl a{display:inline-block;padding:8px 0}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--acc);color:#fff;border:1px solid var(--acc);font-weight:600;text-decoration:none;transition:background-color .15s,color .15s}.cta:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#bar{position:sticky;bottom:0;background:var(--ink);color:var(--paper);padding:14px var(--m) calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--paper)}
+#bar-in{max-width:1360px;margin:0 auto}#sub{font-size:clamp(.92rem,2vw,1.05rem);line-height:1.5;max-height:20vh;overflow:auto;margin:0 0 12px;white-space:pre-line}
+#ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#n{flex:1;min-width:140px;font:400 .85rem var(--f-m)}
+button{font:600 .95rem var(--f-t);padding:0 20px;min-height:44px;border:1px solid var(--paper);border-radius:0;cursor:pointer;background:transparent;color:var(--paper);touch-action:manipulation;transition:background-color .15s,color .15s}
+button:hover:not(:disabled){background:var(--paper);color:var(--ink)}button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}button:disabled{opacity:.45;cursor:default}
+#bar button:focus-visible{outline-color:var(--paper)}
+.tag{font:400 .85rem var(--f-m)}
+@media(max-width:600px){
+.top-in{flex-direction:column;align-items:flex-start;gap:0;padding-top:6px;padding-bottom:12px}.top-in span{font-size:.8125rem;line-height:1.4}
+#sub{max-height:15vh;font-size:.9375rem}
+#ctl{display:grid;grid-template-columns:1fr 1fr;gap:8px}#ctl button{width:100%}#a{grid-column:1/-1}#n{grid-column:1/-1;order:-1;min-width:0}
+.dl .alt{display:block;margin-left:0}}
+</style><link rel="canonical" href="https://victorberniz.github.io/negocios-web/5-formacion-profesionales/minileccion/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Mini-lección: de la ficha al anuncio con IA | Ficha a Visita">
+<meta property="og:description" content="Siete minutos para escribir la descripción de un inmueble con IA sin que se invente nada y sin pegar datos personales. Ejemplo ficticio.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/5-formacion-profesionales/minileccion/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Mini-lección: de la ficha al anuncio con IA | Ficha a Visita","description":"Siete minutos para escribir la descripción de un inmueble con IA sin que se invente nada y sin pegar datos personales. Ejemplo ficticio.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/5-formacion-profesionales/minileccion/"}]}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="top-in"><a class="brand" href="../landing/index.html">Ficha a Visita</a><span class="tag">Ejemplo ficticio. Agencia e inmueble inventados.</span></div></header>
+<main id="contenido" tabindex="-1"><section data-n="1" data-t="Gancho y promesa" data-v="En esta mini-lección vas a ver cómo escribir la descripción de un inmueble con inteligencia artificial sin que se invente nada y sin pegar datos personales de nadie. Tardarás unos siete minutos. Al final tendrás tres cosas: una ficha de inmueble, un texto que puedes revisar y publicar, y una lista para comprobar cualquier anuncio antes de subirlo. Los datos de esta mini-lección son inventados, la agencia no existe y nadie aparece en cámara. Son pantallas con subtítulos y la voz es opcional." class=on><div class="c"><h1>De la ficha al anuncio con IA, sin datos personales</h1><ol class="big"><li>Una ficha de inmueble</li><li>Una descripción lista para revisar</li><li>Una lista para no meter la pata</li></ol></div></section><section data-n="2" data-t="El error de partida" data-v="El error más común es pegar todo lo que tienes sobre el inmueble en la herramienta: la calle con número, el nombre del propietario, su teléfono. La Agencia Española de Protección de Datos recomienda no compartir con estas herramientas datos personales como el nombre completo, la dirección, el teléfono o el DNI. Y un propietario con su calle y su nombre es un dato personal suyo. La solución es sencilla: la herramienta solo necesita los datos técnicos del inmueble. Metros, habitaciones, estado, zona o barrio. Eso no identifica a nadie."><div class="c"><h2>El error de partida</h2><div class="two"><div class="box bad"><h3>Lo que suele pasar</h3><p>«Escríbeme un anuncio para el piso de la calle <b class="r">[calle]</b> número <b class="r">[n]</b> que vende <b class="r">[nombre]</b>, teléfono <b class="r">[teléfono]</b>»</p></div><div class="box good"><h3>Lo que haremos</h3><p>Datos técnicos del inmueble: sin nombre, sin teléfono, sin calle con número.</p></div></div></div></section><section data-n="3" data-t="El semáforo" data-v="Lo resumimos en un semáforo. Verde: datos técnicos del inmueble, que puedes usar en cualquier herramienta. Amarillo: consultas de clientes sin nombre ni teléfono, y solo en un plan de empresa que incluya contrato de tratamiento de datos. Rojo: nombre, teléfono, correo, DNI, nóminas, notas simples con el titular y fotos con personas. Esos no se pegan en ninguna herramienta de IA. Hoy trabajamos solo en verde."><div class="c"><h2>El semáforo de los datos</h2><div class="sem"><div class="row g"><i></i><div><b>Verde</b>Metros, habitaciones, estado, calificación energética, barrio</div></div><div class="row y"><i></i><div><b>Amarillo</b>Consultas de clientes sin nombre ni teléfono, solo en plan de empresa con contrato de tratamiento de datos</div></div><div class="row r"><i></i><div><b>Rojo</b>Nombre, teléfono, correo, DNI, nóminas, notas simples con titular, fotos con personas</div></div></div><p class="src">Fuente: decálogo de la AEPD sobre IA (comprobar el enlace el día de enviar).</p></div></section><section data-n="4" data-t="La ficha" data-v="Esta es la ficha. Son veinticinco campos en cuatro bloques, y la idea es escribir los datos bien una sola vez. De aquí saldrán todos los textos. Fíjate en cuatro detalles. En la zona, solo barrio, sin calle ni número. En la orientación y la luz, solo lo que hayas comprobado en persona, porque si escribes luminoso y no lo es, la herramienta lo repetirá. Los puntos débiles también se escriben, porque ayudan a no vender un inmueble que no es. Y el último campo es para uso interno: lo que no se puede decir ni publicar. Lo que no sepas, déjalo en blanco. Aquí tienes el ejemplo ya relleno: un piso inventado de setenta y ocho metros útiles, tres habitaciones, cuarta planta con ascensor."><div class="c"><h2>La ficha de 25 campos (ejemplo DEMO-001)</h2><pre>1. Referencia interna: DEMO-001
+2. Operación: venta
+3. Precio: 215.000 €
+4. Tipo: piso
+5. Zona: barrio de ejemplo, ciudad de ejemplo
+6. Metros útiles: 78
+7. Metros construidos: 92
+8. Habitaciones: 3
+9. Baños: 2
+10. Planta y ascensor: 4.ª planta, con ascensor
+11. Orientación y luz: exterior, orientación sur, comprobado en visita
+12. Año aproximado: 1998
+13. Estado: buen estado, cocina reformada en 2021
+14. Calefacción y ventanas: gas individual, ventanas de PVC con doble acristalamiento
+15. Extras: trastero, terraza de 6 m²
+16. Transporte y servicios: parada de autobús a 3 minutos, colegio a 5, supermercado a 4
+17. Gastos de comunidad: 65 €/mes
+18. IBI: 310 €/año
+19. Situación: libre
+20. Calificación energética: consumo D, emisiones D, certificado en vigor
+21. Zona tensionada: no aplica (venta)
+22. Puntos fuertes: cocina reformada, luminoso por orientación sur, ascensor
+23. Puntos débiles: sin garaje, baños sin reformar, tercer dormitorio pequeño
+24. Perfil de comprador: familia pequeña o pareja con teletrabajo
+25. No publicar: situación laboral del propietario, edad de los vecinos
+</pre></div></section><section data-n="5" data-t="Demostración" data-v="Veamos el método con el prompt y la ficha que tienes en la descarga. Abres un chat nuevo, pegas este prompt y debajo la ficha del piso de ejemplo. Esto es lo que debes mirar en la respuesta: que empiece por el tamaño y la distribución, que separe metros útiles y construidos, que mencione un punto débil sin dramatizar y que al final te diga qué datos ha usado y cuáles faltan. Eso importa, porque en vez de inventar, te avisa.
+
+Después viene la parte que no se salta: leerlo con ojo crítico. Si aparece algo que no está en la ficha, pídele: elimina todo lo que no esté en la ficha y deja la calificación energética al final. Cronometra tú el proceso. Tu tiempo dependerá de tu ficha y de tu práctica, y aquí no prometemos ninguno."><div class="c"><h2>Demostración: prompt + ficha</h2><pre class="pr">Eres el asistente de redacción de una agencia inmobiliaria independiente. Escribe la descripción para un portal inmobiliario con los datos de la ficha que te pego. Reglas: usa solo los datos de la ficha y no inventes ninguno; si falta algo importante, dímelo al final; empieza por lo que más le importa a un comprador (tamaño, distribución, estado y luz); indica metros útiles y construidos por separado; no uses superlativos vacíos como espectacular o único; no uses expresiones que excluyan a nadie; incluye al final la calificación energética. Entre 120 y 180 palabras, en español de España y con tono cercano. Después de la descripción, lista en tres viñetas los datos de la ficha que has usado y dime qué datos faltan.
+
+FICHA:
+</pre><p class="src">Esta mini-lección no incluye la respuesta de una herramienta de IA. Pruébalo con tu ficha y apunta tu tiempo en la hoja de registro del curso.</p></div></section><section data-n="6" data-t="Revisión antes de publicar" data-v="Antes de publicar, cinco comprobaciones. Una: todo lo que dice el anuncio está en la ficha. Dos: la calificación energética está incluida y el certificado existe. Según el Ministerio para la Transición Ecológica, quien publique la venta o el alquiler de un inmueble está obligado a incluirla. Tres: si es un alquiler en zona tensionada, el anuncio necesita información adicional que la herramienta no pone si no se la das. Cuatro: sin nombre, teléfono ni calle con número del propietario. Y cinco: una persona de tu agencia ha leído el texto entero. La herramienta redacta, tú compruebas, y lo que se publica es responsabilidad tuya. Estas cinco comprobaciones están en la lista de tu descarga."><div class="c"><h2>Cinco comprobaciones antes de publicar</h2><ul class="chk"><li>Todo lo del anuncio está en la ficha</li><li>Calificación energética incluida y certificado existente</li><li>Si es alquiler en zona tensionada, información obligatoria añadida</li><li>Sin nombre, teléfono ni calle con número</li><li>Una persona ha leído el texto entero</li></ul><p class="src">Fuente: Ministerio para la Transición Ecológica (etiqueta energética).</p></div></section><section data-n="7" data-t="Qué hay en el curso y cierre" data-v="Esto es una parte del primer módulo. El curso completo tiene cuatro módulos: fichas y anuncios, atención a consultas, seguimiento y visitas, y captación de propietarios con un panel de medición. Cada uno con lecciones en texto y pantallas, plantillas y un ejercicio de unos treinta minutos que haces con tus propios inmuebles. No hay directos ni soporte personal, y tienes treinta días de garantía de devolución. El precio actual está en la página del curso. Gracias por llegar hasta aquí. Descarga la ficha y la lista, y prueba con un inmueble tuyo esta misma semana."><div class="c"><h2>Qué hay en el curso</h2><div class="mods"><span>1 Fichas y anuncios</span><span>2 Atención a consultas</span><span>3 Seguimiento y visitas</span><span>4 Captación y panel</span></div><p class="big2">Ficha a Visita. Curso en texto y pantallas. 30 días de garantía de devolución.</p><h3>Tus descargas</h3><ul class="dl"><li><a href="descargas/ficha-inmueble.pdf" download>Ficha de inmueble de 25 campos (PDF)</a> <a class="alt" href="descargas/ficha-inmueble.docx" download>Word editable</a></li><li><a href="descargas/lista-comprobacion-anuncio.pdf" download>Lista de comprobación del anuncio (PDF)</a> <a class="alt" href="descargas/lista-comprobacion-anuncio.docx" download>Word editable</a></li><li><a href="descargas/prompts-minileccion.txt" download>Prompts de la mini-lección (texto para copiar)</a></li></ul><p><a class="cta" href="../landing/index.html">Ver el curso completo →</a></p></div></section></main>
+<div id="bar"><div id="bar-in"><p id="sub"></p><div id="ctl"><button id="p" type="button">Anterior</button><button id="x" type="button">Siguiente</button><button id="a" type="button" aria-pressed="false">Voz del navegador</button><span id="n" aria-live="polite"></span></div></div></div>
+<script>
+const S=[...document.querySelectorAll('section')];let i=0,speak=false;const sub=document.getElementById('sub'),nn=document.getElementById('n'),P=document.getElementById('p'),X=document.getElementById('x'),A=document.getElementById('a');
+const hasVoice='speechSynthesis' in window;if(!hasVoice){A.disabled=true;A.textContent='Sin voz en este navegador'}
+function show(k,keepScroll){i=Math.max(0,Math.min(S.length-1,k));S.forEach((s,j)=>s.classList.toggle('on',j==i));sub.textContent=S[i].dataset.v;nn.textContent=(i+1)+' de '+S.length+'. '+S[i].dataset.t;P.disabled=i==0;X.disabled=i==S.length-1;if(hasVoice)speechSynthesis.cancel();
+if(speak&&hasVoice){const u=new SpeechSynthesisUtterance(S[i].dataset.v);u.lang='es-ES';u.onend=()=>{if(speak&&i<S.length-1)show(i+1)};speechSynthesis.speak(u)}if(!keepScroll)window.scrollTo(0,0)}
+P.onclick=()=>show(i-1);X.onclick=()=>show(i+1);A.onclick=()=>{speak=!speak;A.setAttribute('aria-pressed',speak);A.textContent=speak?'Parar voz':'Voz del navegador';show(i,true)};
+addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('pre'))return;if(e.key=='ArrowRight')show(i+1);if(e.key=='ArrowLeft')show(i-1)});show(0,true);
+</script></body></html>
