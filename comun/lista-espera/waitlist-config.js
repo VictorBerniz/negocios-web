@@ -4,7 +4,7 @@
 window.LISTA_ESPERA = {
   // URL de FormSubmit con el código aleatorio que Victor recibe tras activar su correo.
   // Ejemplo: "https://formsubmit.co/a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6"
-  endpoint: "",
+  endpoint: "https://formsubmit.co/victor.berniz@gmail.com",
   // Quién es el responsable del tratamiento (nombre y apellidos o razón social, NIF).
   responsable: "Victor Berniz Mansilla",
   // Correo público para darse de baja y ejercer derechos RGPD.
