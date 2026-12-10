@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f2f3f5">
-<title>Licitaciones de limpieza y mantenimiento: informe semanal</title>
-<meta name="description" content="Cada lunes, por email, las licitaciones abiertas de limpieza y mantenimiento en España con nota de encaje, plazo e importe. Lista de espera.">
+<title>Licitaciones de limpieza y mantenimiento: informe cada lunes</title>
+<meta name="description" content="Cada lunes, por email, las licitaciones abiertas de limpieza y mantenimiento de toda España con nota de encaje, plazo e importe. 29 €/mes. Muestra descargable.">
 <!-- Página en fase de lista de espera: el servicio todavía no se vende ni se cobra. El formulario se activa al configurar el endpoint en comun/lista-espera/waitlist-config.js. -->
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-mono-latin-wght-normal.woff2">
@@ -211,16 +211,24 @@ footer a{color:var(--ambar)}
   .tab td[data-e]::before{content:attr(data-e);display:block;font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--suave);font-weight:400;margin-bottom:2px}
   .tab td[data-e="Nº"]::before,.tab td[data-e="Licitación"]::before{display:none}
 }
+.barra{display:none}
+@media(max-width:700px){
+  .barra{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--papel);border-top:1px solid var(--linea);padding:10px 18px calc(10px + env(safe-area-inset-bottom))}
+  .barra .boton{width:100%;background:var(--acento);border-color:var(--acento);color:#fff}
+  .barra .boton:hover{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .barra[hidden]{display:none!important}
+  footer{padding-bottom:96px}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 <link rel="canonical" href="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Licitaciones de limpieza y mantenimiento: informe semanal">
-<meta property="og:description" content="Cada lunes, por email, las licitaciones abiertas de limpieza y mantenimiento en España con nota de encaje, plazo e importe. Lista de espera.">
+<meta property="og:title" content="Licitaciones de limpieza y mantenimiento: informe cada lunes">
+<meta property="og:description" content="Cada lunes, por email, las licitaciones abiertas de limpieza y mantenimiento de toda España con nota de encaje, plazo e importe. 29 €/mes. Muestra descargable.">
 <meta property="og:url" content="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Licitaciones de limpieza y mantenimiento: informe semanal","description":"Cada lunes, por email, las licitaciones abiertas de limpieza y mantenimiento en España con nota de encaje, plazo e importe. Lista de espera.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo me doy de baja?","acceptedAnswer":{"@type":"Answer","text":"Desde el enlace de gestión de suscripción que lleva cada correo (página de Stripe). Se cancela al instante y no se vuelve a cobrar; mantienes el informe hasta el final del periodo pagado."}},{"@type":"Question","name":"¿Cuándo llega el primer informe?","acceptedAnswer":{"@type":"Answer","text":"El lunes siguiente a tu pago, a la dirección de correo que uses en Stripe. Si un lunes no hay licitaciones que encajen, el correo te lo dice."}},{"@type":"Question","name":"¿Puedo cambiar de sector, provincia o palabras clave?","acceptedAnswer":{"@type":"Answer","text":"Todavía no. Hoy el informe es de limpieza y mantenimiento en toda España y no se personaliza."}},{"@type":"Question","name":"¿Y si el correo no llega?","acceptedAnswer":{"@type":"Answer","text":"Revisa la carpeta de spam y marca el correo como seguro. El remitente es el correo de contacto del pie de esta página. El servicio es automático y no atiende consultas individuales."}},{"@type":"Question","name":"¿Presentáis ofertas por mí o me asesoráis?","acceptedAnswer":{"@type":"Answer","text":"No. Solo leemos y ordenamos datos públicos. No redactamos pliegos, no presentamos ofertas y no damos asesoría."}},{"@type":"Question","name":"¿Y si hay un error en un dato?","acceptedAnswer":{"@type":"Answer","text":"Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir."}},{"@type":"Question","name":"¿Salen personas físicas?","acceptedAnswer":{"@type":"Answer","text":"No mostramos nombres de autónomos en los informes."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Licitaciones de limpieza y mantenimiento: informe cada lunes","description":"Cada lunes, por email, las licitaciones abiertas de limpieza y mantenimiento de toda España con nota de encaje, plazo e importe. 29 €/mes. Muestra descargable.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo me doy de baja?","acceptedAnswer":{"@type":"Answer","text":"Desde el enlace de gestión de suscripción que lleva cada correo (página de Stripe). Se cancela al instante y no se vuelve a cobrar; mantienes el informe hasta el final del periodo pagado."}},{"@type":"Question","name":"¿Cuándo llega el primer informe?","acceptedAnswer":{"@type":"Answer","text":"El lunes siguiente a tu pago, a la dirección de correo que uses en Stripe. Si un lunes no hay licitaciones que encajen, el correo te lo dice."}},{"@type":"Question","name":"¿Puedo cambiar de sector, provincia o palabras clave?","acceptedAnswer":{"@type":"Answer","text":"Todavía no. Hoy el informe es de limpieza y mantenimiento en toda España y no se personaliza."}},{"@type":"Question","name":"¿Y si el correo no llega?","acceptedAnswer":{"@type":"Answer","text":"Revisa la carpeta de spam y marca el correo como seguro. El remitente es el correo de contacto del pie de esta página. El servicio es automático y no atiende consultas individuales."}},{"@type":"Question","name":"¿Presentáis ofertas por mí o me asesoráis?","acceptedAnswer":{"@type":"Answer","text":"No. Solo leemos y ordenamos datos públicos. No redactamos pliegos, no presentamos ofertas y no damos asesoría."}},{"@type":"Question","name":"¿Y si hay un error en un dato?","acceptedAnswer":{"@type":"Answer","text":"Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir."}},{"@type":"Question","name":"¿Salen personas físicas?","acceptedAnswer":{"@type":"Answer","text":"No mostramos nombres de autónomos en los informes."}}]}]}</script>
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -238,11 +246,11 @@ footer a{color:var(--ambar)}
 <main id="contenido" tabindex="-1">
 <div class="hero"><div class="c g">
   <div class="tx">
-    <h1>Informe semanal de licitaciones públicas de limpieza y mantenimiento, en tu email.</h1>
-    <p class="lead">Cada lunes, las licitaciones abiertas de la Plataforma de Contratación del Sector Público ya ordenadas: nota de encaje, plazo oficial, importe y, cuando hay datos, a qué precio se adjudicaron las anteriores del mismo órgano.</p>
+    <h1>Las licitaciones de limpieza y mantenimiento de toda España, ordenadas, cada lunes en tu email.</h1>
+    <p class="lead">Un correo por semana con las licitaciones abiertas de la Plataforma de Contratación del Sector Público: nota de 1 a 5 con el motivo, plazo oficial, importe y enlace al expediente. <strong>29 €/mes más IVA, sin permanencia.</strong></p>
     <div class="acciones">
       <a class="boton" href="#lista-espera-0" data-solo-espera>Apuntarme a la lista <span aria-hidden="true">→</span></a><a class="boton" href="#precio" data-solo-pago hidden>Ver precio y suscribirme <span aria-hidden="true">→</span></a>
-      <a class="boton sec" href="#ejemplo">Ver un informe de ejemplo</a>
+      <a class="boton sec" href="muestra-informe.html" download="muestra-informe-licitaciones.html">Descargar un informe de muestra</a>
     </div>
   </div>
   <div class="pg">
@@ -260,19 +268,19 @@ footer a{color:var(--ambar)}
       <p class="hoja-pie">Muestra con datos reales de la Plataforma de Contratación del 30/11/2026 (un solo día, perfil de ejemplo sin provincia ni palabras clave).</p>
     </div>
   </div>
-    <p class="estado"><span>Lista de espera. Todavía no se vende.</span><span>Nota 1 a 5 con el motivo</span><span>Datos abiertos oficiales</span></p>
+    <p class="estado"><span data-solo-espera>Lista de espera. Todavía no se vende.</span><span data-solo-pago hidden>Pago seguro con Stripe. Cancelas cuando quieras.</span><span>Nota 1 a 5 con el motivo</span><span>Datos abiertos oficiales</span></p>
 </div></div>
 
 <section id="recibiras">
   <div class="c g">
     <p class="num">/01</p>
     <div class="cuerpo">
-      <h2>Menos lectura para decidir a cuáles te presentas.</h2>
-      <p class="intro">Cada lunes, el rastreo de la Plataforma está hecho. Tú decides y presentas tus ofertas.</p>
+      <h2>Qué recibes cada lunes.</h2>
+      <p class="intro">Un solo correo, con el rastreo de la Plataforma ya hecho. Tú decides a cuáles te presentas y preparas la oferta.</p>
       <ol class="filas">
         <li><span class="n">1</span><h3>Solo lo que encaja</h3><p>Hoy cubre el sector de limpieza y mantenimiento, en toda España. Cada licitación abierta lleva una nota de 1 a 5 y el motivo.</p></li>
         <li><span class="n">2</span><h3>Precios de antes</h3><p>Cuando hay adjudicaciones anteriores publicadas, la baja media sobre el presupuesto de contratos parecidos del mismo órgano. Las primeras semanas puede faltar.</p></li>
-        <li><span class="n">3</span><h3>Datos oficiales</h3><p>Plazos e importes se copian del fichero abierto de la Plataforma de Contratación del Sector Público, con enlace al expediente. Nunca los inventa una IA.</p></li>
+        <li><span class="n">3</span><h3>Plazo e importe, sin inventar</h3><p>Plazos e importes se copian del fichero abierto de la Plataforma de Contratación del Sector Público, con enlace al expediente. Nunca los inventa una IA. Y el correo lleva enlace de baja.</p></li>
       </ol>
     </div>
   </div>
@@ -283,7 +291,7 @@ footer a{color:var(--ambar)}
     <p class="num">/02</p>
     <div class="cuerpo">
       <h2>Así se ve una licitación en tu informe.</h2>
-      <p class="intro" style="color:#bdbbb2">Ejemplo con datos reales del 30/11/2026.</p>
+      <p class="intro" style="color:#bdbbb2">Ejemplo con datos reales del 30/11/2026. <a href="muestra-informe.html" download="muestra-informe-licitaciones.html">Descarga el informe completo de muestra (HTML)</a>: es de un solo día de datos, por eso trae pocas oportunidades y aún sin comparación de precios.</p>
       <div class="term">
 <pre><span class="p">1. [3/5]</span> <span class="t">Servicio de mantenimiento preventivo y correctivo de los vehículos oficiales del CRMF-SAN FERNANDO</span>
    <span class="k">Órgano:</span> Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz
@@ -300,17 +308,20 @@ footer a{color:var(--ambar)}
   <div class="c g">
     <p class="num">/03</p>
     <div class="cuerpo">
-      <h2>Por qué no basta con un buscador gratis.</h2>
-      <p class="intro">Hay buscadores y avisos gratuitos, y están bien para vigilar. Esto es para quien quiere ahorrar horas de lectura.</p>
+      <h2>Contratica es gratis. Esto es lo que añade y lo que no.</h2>
+      <p class="intro">Si ya te sirve un buscador gratuito, quédate con él. Este informe solo compensa si lo que te sobra es tiempo de lectura y no de búsqueda.</p>
       <table class="comp">
-        <caption>Comparación entre un aviso o buscador gratis y el informe semanal</caption>
-        <thead><tr><th scope="col"><span style="position:absolute;left:-9999px">Aspecto</span></th><th scope="col">Aviso o buscador gratis</th><th scope="col">Informe semanal</th></tr></thead>
+        <caption>Comparación entre Contratica (plan gratuito) y el informe semanal</caption>
+        <thead><tr><th scope="col"><span style="position:absolute;left:-9999px">Aspecto</span></th><th scope="col">Contratica (gratis)</th><th scope="col">Este informe</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Resultado</th><td data-e="Aviso o buscador gratis">Lista larga de licitaciones</td><td class="si" data-e="Informe semanal">Las abiertas de limpieza y mantenimiento, ordenadas por encaje</td></tr>
-          <tr><th scope="row">Por qué</th><td data-e="Aviso o buscador gratis">Coincidencia de palabras</td><td class="si" data-e="Informe semanal">Nota 1 a 5 con el motivo</td></tr>
-          <tr><th scope="row">Precio de adjudicaciones anteriores</th><td data-e="Aviso o buscador gratis">Hay que buscarlo uno mismo</td><td class="si" data-e="Informe semanal">Incluido cuando hay adjudicaciones anteriores publicadas</td></tr>
+          <tr><th scope="row">Precio</th><td data-e="Contratica (gratis)">0 € en el plan gratuito. Los de pago eran de 19 y 39 €/mes en nuestro estudio de diciembre de 2026; compruébalo en su web.</td><td class="si" data-e="Este informe">29 €/mes más IVA, o 290 €/año.</td></tr>
+          <tr><th scope="row">Alcance</th><td data-e="Contratica (gratis)">Buscador general de licitaciones, con más sectores que nosotros.</td><td class="si" data-e="Este informe">Solo limpieza y mantenimiento, toda España. Sin personalizar todavía.</td></tr>
+          <tr><th scope="row">Qué haces tú</th><td data-e="Contratica (gratis)">Filtrar, leer y descartar licitaciones tú mismo.</td><td class="si" data-e="Este informe">Recibes la lista ya ordenada por encaje, con el motivo de cada nota.</td></tr>
+          <tr><th scope="row">Precios de adjudicaciones anteriores</th><td data-e="Contratica (gratis)">Hay que buscarlos uno mismo.</td><td class="si" data-e="Este informe">Incluidos cuando hay adjudicaciones anteriores publicadas. Las primeras semanas pueden faltar.</td></tr>
+          <tr><th scope="row">Avisos al instante</th><td data-e="Contratica (gratis)">Mejor para vigilar a diario.</td><td class="si" data-e="Este informe">No: un correo por semana.</td></tr>
         </tbody>
       </table>
+      <p class="aviso-n"><span class="mono">Sin verificar:</span> lo que Contratica ofrece hoy en cada plan puede haber cambiado. Esta tabla describe lo que sabemos de nuestro estudio; contrástalo en su web antes de decidir.</p>
     </div>
   </div>
 </section>
@@ -379,10 +390,12 @@ footer a{color:var(--ambar)}
   <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz+negocios@gmail.com">victor.berniz+negocios@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
 </div></footer>
 
+<div class="barra" data-solo-espera><a class="boton" href="#lista-espera-0">Apuntarme a la lista <span aria-hidden="true">→</span></a></div>
+<div class="barra" data-solo-pago hidden><a class="boton" href="#precio">Ver precio y suscribirme <span aria-hidden="true">→</span></a></div>
 <script src="../../comun/lista-espera/waitlist-config.js"></script>
 <script src="../../comun/lista-espera/waitlist.js" defer></script>
 <script src="../../comun/pagos/pagos-config.js"></script>
 <script src="../../comun/pagos/pagos.js"></script>
-<aside aria-label="Más guías" style="max-width:1280px;margin:0 auto;padding:32px 20px 48px;border-top:1px solid currentColor;font:inherit;font-size:15px;line-height:1.6;color:inherit"><strong>Más guías</strong><ul style="list-style:none;margin:12px 0 0;padding:0"><li><a href="guias/baja-de-adjudicacion-y-ofertas-anormalmente-bajas.html">Baja de adjudicación y ofertas anormalmente bajas</a></li><li><a href="guias/como-encontrar-licitaciones-publicas-de-tu-sector.html">Cómo encontrar licitaciones públicas de tu sector | Guía</a></li><li><a href="guias/como-recibir-alertas-de-contratos-publicos.html">Cómo recibir alertas de contratos públicos por email</a></li><li><a href="guias/que-es-el-cpv-y-como-elegirlo.html">Qué es el CPV y cómo elegir los códigos de tu actividad</a></li><li><a href="guias/recurso-especial-contratacion-plazos-y-cuando-cabe.html">Recurso especial en materia de contratación: plazos y cuándo cabe</a></li><li><a href="guias/regulacion-armonizada-umbrales-2026-licitaciones.html">Regulación armonizada: umbrales de 2026 y qué cambia para una pyme</a></li><li><a href="guias/solvencia-y-clasificacion-para-pymes.html">Solvencia y clasificación para pymes en licitaciones</a></li><li><a href="guias/subcontratacion-y-pago-a-subcontratistas-licitaciones.html">Subcontratación y pago a subcontratistas en contratos públicos</a></li><li><a href="guias/valor-estimado-presupuesto-base-y-precio.html">Valor estimado, presupuesto base y precio: diferencias</a></li></ul></aside>
+<aside aria-label="Más guías" style="max-width:1280px;margin:0 auto;padding:32px 20px 48px;border-top:1px solid currentColor;font:inherit;font-size:15px;line-height:1.6;color:inherit"><strong>Más guías</strong><ul style="list-style:none;margin:12px 0 0;padding:0"><li><a href="guias/alertas-licitaciones-empresas-de-limpieza-y-construccion.html">Alertas de licitaciones para empresas de limpieza y construcción</a></li><li><a href="guias/baja-de-adjudicacion-y-ofertas-anormalmente-bajas.html">Baja de adjudicación y ofertas anormalmente bajas</a></li><li><a href="guias/como-encontrar-licitaciones-publicas-de-tu-sector.html">Cómo encontrar licitaciones públicas de tu sector | Guía</a></li><li><a href="guias/como-preparar-una-oferta-a-una-licitacion-publica.html">Cómo preparar una oferta a una licitación pública paso a paso</a></li><li><a href="guias/como-recibir-alertas-de-contratos-publicos.html">Cómo recibir alertas de contratos públicos por email</a></li><li><a href="guias/que-es-el-cpv-y-como-elegirlo.html">Qué es el CPV y cómo elegir los códigos de tu actividad</a></li><li><a href="guias/recurso-especial-contratacion-plazos-y-cuando-cabe.html">Recurso especial en materia de contratación: plazos y cuándo cabe</a></li><li><a href="guias/regulacion-armonizada-umbrales-2026-licitaciones.html">Regulación armonizada: umbrales de 2026 y qué cambia para una pyme</a></li><li><a href="guias/solvencia-y-clasificacion-para-pymes.html">Solvencia y clasificación para pymes en licitaciones</a></li><li><a href="guias/subcontratacion-y-pago-a-subcontratistas-licitaciones.html">Subcontratación y pago a subcontratistas en contratos públicos</a></li><li><a href="guias/valor-estimado-presupuesto-base-y-precio.html">Valor estimado, presupuesto base y precio: diferencias</a></li></ul></aside>
 </body>
 </html>

@@ -1,0 +1,104 @@
+FICHA DE CAPTACIÓN EN EXCLUSIVA
+
+Plantilla gratuita de Ficha a Visita. Rellénala con el propietario en la reunión de captación. Orientativa: no es un contrato ni asesoramiento jurídico. Los datos personales del propietario se guardan en tu sistema; no los pegues en una herramienta de IA.
+
+A. PROPIETARIO Y CONTACTO
+(Datos personales: solo para uso interno de la agencia.)
+- Nombre y apellidos (o razón social):
+- Teléfono y mejor franja para llamar:
+- Correo:
+- Cotitulares y si firman todos:
+- Quién decide el precio y quién firma el encargo:
+[ ] Le he informado de para qué uso sus datos (ver bloque J)
+
+B. INMUEBLE
+(En el anuncio solo va la zona; la dirección completa es interna.)
+- Tipo (piso, ático, casa, local, otro):
+- Dirección completa, planta y puerta:
+- Referencia catastral:
+- Zona o barrio para el anuncio:
+- Referencia interna de la agencia:
+
+C. SUPERFICIES, CON SU ORIGEN
+(Anota de dónde sale cada cifra. No mezcles útil con construida.)
+- Metros útiles    Origen: escritura / cédula / catastro / medición propia:
+- Metros construidos    Origen: ...:
+- Metros registrales (si constan)    Origen: nota simple / escritura:
+- Terraza, trastero, garaje: metros y si van incluidos en el precio:
+
+D. DISTRIBUCIÓN Y ESTADO
+(Distingue lo que has visto de lo que cuenta el propietario.)
+- Habitaciones y baños:
+- Planta y ascensor:
+- Orientación (solo si la has comprobado en persona):
+- Año aproximado y estado general:
+- Reformas hechas: qué y cuándo:
+- Defectos conocidos (humedades, ruidos, instalaciones):
+- Calefacción, ventanas y aire acondicionado:
+- Qué incluye la venta o el alquiler (muebles, electrodomésticos):
+
+E. GASTOS
+(Pide el último recibo o justificante de cada uno.)
+- Comunidad (importe y periodicidad):
+- IBI (importe anual):
+- Derramas aprobadas o previstas:
+- Obras o juntas pendientes en la comunidad:
+- Suministros: tipo y coste aproximado:
+
+F. SITUACIÓN JURÍDICA Y OCUPACIÓN
+(Contrasta con la nota simple: lo que diga el Registro manda sobre lo que se recuerde.)
+- Titularidad y régimen (privativo, ganancial, herencia sin repartir):
+- Hipoteca u otras cargas conocidas:
+- Vivienda con protección oficial u otra limitación de venta o alquiler: sí / no / no sé:
+- Situación: libre / alquilada / ocupada:
+- Si está alquilada: inquilino actual, renta, fecha de fin y si hay opción de compra:
+[ ] Nota simple solicitada    Fecha:
+
+G. DOCUMENTOS
+(Marca lo que ya tienes y apunta quién lo aporta y la fecha.)
+[ ] Escritura de propiedad
+[ ] Nota simple actual
+[ ] Último recibo del IBI
+[ ] Certificado de eficiencia energética: calificación ____  fecha ____  n.º de registro ____
+[ ] Certificado de deudas con la comunidad y estatutos, si los hay
+[ ] Cédula de habitabilidad u otro documento que pida tu comunidad autónoma (consulta cuál)
+[ ] Contrato de alquiler vigente, si está alquilada
+[ ] Llaves y cómo se coordinan las visitas
+
+H. CONDICIONES COMERCIALES Y DEL ENCARGO
+(Esto no se publica. Ponlo por escrito y entrega copia firmada al propietario.)
+- Precio de salida del anuncio:
+- Precio mínimo que el propietario ha comunicado (interno):
+- Honorarios: importe o porcentaje, y cuándo se devengan:
+- Exclusiva: sí / no    Duración: ____    Renovación: automática / expresa:
+- Qué incluye la agencia: fotos, anuncio en portales, visitas, informe periódico, gestión de documentos:
+- Frecuencia y forma del informe al propietario (por ejemplo, un correo cada 15 días):
+- Permiso para cartel, fotografías y visitas con aviso previo de ____ horas:
+- Qué ocurre si el propietario vende por su cuenta durante el encargo (a definir con tu asesor):
+- Cómo se puede resolver el encargo y con qué aviso (a definir con tu asesor):
+
+I. DATOS PARA EL ANUNCIO Y COSAS QUE NO SE DICEN
+- Tres puntos fuertes reales:
+- Tres puntos débiles reales:
+- Perfil de comprador o inquilino que encaja:
+- No publicar nunca (situación personal del propietario, vecinos, motivos de la venta):
+
+J. PROTECCIÓN DE DATOS
+(Obligación de informar al recoger datos del propietario (RGPD art. 13; LOPDGDD art. 11, información por capas).)
+[ ] Identidad de la agencia y contacto
+[ ] Finalidad: gestionar el encargo y comunicarme contigo sobre el inmueble
+[ ] Cómo ejercer sus derechos y dónde está el resto de la información (política de privacidad)
+
+PREGUNTAS PARA LA REUNION
+1. Para qué vende o alquila y para cuándo le conviene tenerlo resuelto.
+2. Si ya lo ha anunciado antes, dónde, a qué precio y cuánto tiempo.
+3. Si hay otra agencia con encargo vigente y hasta cuándo.
+4. Qué precio tiene en la cabeza y en qué se basa.
+5. Qué pasa si en 60 días no hay ofertas: qué estaría dispuesto a cambiar.
+6. Quién más debe dar el visto bueno (pareja, hermanos, banco).
+7. Qué obras, problemas o derramas hay en el edificio que un comprador acabará descubriendo.
+8. Cómo prefiere recibir noticias de las visitas y cada cuánto.
+9. Qué horarios admite para visitas y si el inmueble está habitado.
+10. Qué documentos puede tener en tu mano esta semana.
+
+Ficha a Visita. Curso de IA para inmobiliarias independientes. Más plantillas y artículos en la web del curso.

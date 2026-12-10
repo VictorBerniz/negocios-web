@@ -1,0 +1,27 @@
+*** EJEMPLO. TEXTO DE MUESTRA CON DATOS INVENTADOS. NO ES UN MODELO JURÍDICO REVISADO POR UN ABOGADO. ***
+Sustituye los datos de ejemplo y revisa cada dato antes de enviarlo. No lo envíes tal cual.
+
+Cálculo de la muestra (ficticio, a 9 de diciembre de 2026):
+- Principal: 5.120,00 euros, factura F-0412, vencida el 8/10/2026
+- Días de retraso: 62
+- Interés de demora al 10,40 % anual (Ley 3/2004, art. 7; BOE-A-2026-14327): 90,45 euros
+- Costes de cobro (art. 8): 40,00 euros
+- Total a esa fecha: 5.250,45 euros
+
+----------------------------------------------------------------
+Asunto: Reclamación de pago de la factura F-0412
+
+Hola, Taller Dos SL (ejemplo):
+
+La factura F-0412 (5.120,00 €) venció el 8/10/2026, hace 62 días, y sigue sin pagarse pese a nuestros avisos.
+
+La Ley 3/2004 por la que se establecen medidas contra la morosidad en las operaciones comerciales prevé el devengo de intereses de demora (a hoy, 90,45 €) y una indemnización de 40 € por los costes de cobro. Preferimos resolverlo sin llegar ahí: si abonas el principal en los próximos 7 días, lo hablamos.
+
+Puedes pagar por transferencia a nuestro IBAN habitual o responder a este correo si necesitas otro medio.
+Si ya lo has pagado, ignora este mensaje y disculpa las molestias.
+
+Un saludo,
+Tu Empresa SL (ejemplo)
+----------------------------------------------------------------
+Antes de enviar: confirma que el cliente es una empresa o un profesional (la Ley 3/2004 no vale frente a consumidores), que la factura está vencida según contrato o ley, y guarda el texto enviado y el justificante.
+Texto generado con la plantilla de reclamación formal de Pagaplazo.

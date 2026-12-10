@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pagaplazo: intereses de demora y cartas de cobro, desde CSV</title>
-<meta name="description" content="Carga tu CSV y obtén facturas vencidas, interés de demora y 40 € (Ley 3/2004), cartas de cobro y calendario de avisos. En tu navegador, 39 € una vez.">
+<title>Pagaplazo: reclama facturas vencidas con intereses</title>
+<meta name="description" content="Calcula gratis el interés de demora y los 40 € de una factura vencida (Ley 3/2004). Herramienta completa con cartas y calendario: 39 € una vez.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f5f9f7">
 <link rel="icon" href="data:,">
@@ -287,6 +287,30 @@ footer li{margin-bottom:8px}
   main .le{padding:18px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* prueba gratis */
+.pr{grid-column:1/-1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:40px}
+.pr-calc{grid-column:1/8}
+.pr-lado{grid-column:9/13;align-self:start;border-top:3px solid var(--tinta);padding-top:16px}
+.pr-campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px;border-top:1px solid var(--tinta);padding-top:14px}
+.pr label{display:block;font-weight:600;font-size:.9rem;color:var(--tinta);margin:0 0 8px;line-height:1.3}
+.pr input{width:100%;min-height:48px;font-size:1.1rem;padding:10px 12px;border:1px solid var(--tinta);border-radius:0;font-family:var(--mono);color:var(--tinta);background:var(--campo)}
+.pr input[aria-invalid=true]{border-color:var(--error);border-width:2px}
+.pr-res{margin-top:28px;border-top:3px solid var(--tinta);padding-top:18px}
+.pr-total{font-size:clamp(2.4rem,5vw,3.75rem);font-weight:600;color:var(--acento);line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums;margin:0 0 6px}
+.pr-desg{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--linea)}
+.pr-desg li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--linea);font-size:.98rem}
+.pr-desg b{font-family:var(--mono);font-weight:500;color:var(--tinta);white-space:nowrap}
+.pr-lado h3{font-size:1.05rem;margin:0 0 8px}
+.pr-lado ul{list-style:none;margin:0 0 20px;padding:0}
+.pr-lado li{padding:8px 0;border-bottom:1px solid var(--linea);font-size:.95rem}
+.pr-lado li.pago{color:var(--suave)}
+.pr-ej{grid-column:1/-1}
+.obj{grid-column:3/13;margin:0;border-top:1px solid var(--tinta)}
+.obj div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--linea)}
+.obj dt{font-weight:700;color:var(--tinta)}
+.obj dd{margin:0}
+@media (max-width:1023px){.pr-calc,.pr-lado{grid-column:1/-1}.obj{grid-column:1/-1}}
+@media (max-width:767px){.pr-campos{grid-template-columns:minmax(0,1fr)}.pr-campos>div{margin-bottom:14px}.obj div{grid-template-columns:minmax(0,1fr);gap:6px}}
 /* herramienta */
 .herr{grid-column:1/-1}
 .bloqueo{border:1px solid var(--tinta);background:var(--campo);padding:32px;max-width:720px}
@@ -334,6 +358,7 @@ footer li{margin-bottom:8px}
   .precio-uno{grid-template-columns:minmax(0,1fr)}
   .bloqueo{padding:22px}
   .tabla-res,.tabla-res tbody,.tabla-res tr,.tabla-res td{display:block}
+  .tabla-res caption{display:block;width:100%}
   .tabla-res thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .tabla-res tr{padding:12px 0;border-bottom:1px solid var(--linea)}
   .tabla-res td{border:0;padding:3px 0;text-align:left!important}
@@ -346,11 +371,11 @@ footer li{margin-bottom:8px}
 <link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="Pagaplazo: intereses de demora y cartas de cobro, desde CSV">
-<meta property="og:description" content="Carga tu CSV y obtén facturas vencidas, interés de demora y 40 € (Ley 3/2004), cartas de cobro y calendario de avisos. En tu navegador, 39 € una vez.">
+<meta property="og:title" content="Pagaplazo: reclama facturas vencidas con intereses">
+<meta property="og:description" content="Calcula gratis el interés de demora y los 40 € de una factura vencida (Ley 3/2004). Herramienta completa con cartas y calendario: 39 € una vez.">
 <meta property="og:url" content="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Pagaplazo: intereses de demora y cartas de cobro, desde CSV","description":"Carga tu CSV y obtén facturas vencidas, interés de demora y 40 € (Ley 3/2004), cartas de cobro y calendario de avisos. En tu navegador, 39 € una vez.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Mis facturas se suben a algún servidor?","acceptedAnswer":{"@type":"Answer","text":"No. El archivo se lee y se calcula en tu navegador. No hay servidor que lo reciba, ni cuenta, ni base de datos. Al cerrar la pestaña, los datos desaparecen."}},{"@type":"Question","name":"¿Envía los correos a mis deudores?","acceptedAnswer":{"@type":"Answer","text":"No. Redacta el texto y tú lo envías desde tu correo, con tu nombre. Es lo que permite que no haya cuota mensual ni que tus datos viajen a ningún sitio. Si quieres que los avisos salgan solos, las opciones de la comparativa lo hacen."}},{"@type":"Question","name":"¿De dónde salen los intereses y los 40 €?","acceptedAnswer":{"@type":"Answer","text":"De la Ley 3/2004, de medidas contra la morosidad en operaciones comerciales: el interés de demora es el tipo del BCE más 8 puntos (artículo 7) y el deudor debe además 40&nbsp;€ por factura como mínimo por los costes de cobro (artículo 8). Vale entre empresas y profesionales, no frente a consumidores. El tipo del segundo semestre de 2026 es el 10,40&nbsp;% publicado en el BOE. Si tu contrato fija otro tipo o plazo, cámbialo en el campo. Para un cálculo suelto tienes la calculadora gratuita ."}},{"@type":"Question","name":"¿Qué formato de CSV necesito?","acceptedAnswer":{"@type":"Answer","text":"Una cabecera con cliente, factura, importe y vencimiento; el email es opcional. Acepta separador punto y coma, coma o tabulador, importes como 1.234,56 y fechas como 31/12/2026 o 2026-12-31. Si falta algo, la herramienta te dice qué fila falla y por qué. Tienes un ejemplo dentro."}},{"@type":"Question","name":"¿Sirve para cobrar a particulares?","acceptedAnswer":{"@type":"Answer","text":"No. La Ley 3/2004 y las cartas están pensadas para facturas entre empresas y profesionales. Cobrar a consumidores tiene reglas distintas y no las cubrimos."}},{"@type":"Question","name":"¿Es una agencia de recobro?","acceptedAnswer":{"@type":"Answer","text":"No. No reclama deudas ni trata con los deudores. Te ayuda a calcular y a redactar. Las reclamaciones por otras vías las decides tú con quien elijas."}},{"@type":"Question","name":"¿Cómo recupero el acceso en otro ordenador?","acceptedAnswer":{"@type":"Answer","text":"El acceso queda guardado en el navegador con el que pagaste. Para abrirlo en otro, guarda la dirección de la página que aparece tras el pago y ábrela allí. No la compartas: es tu acceso."}},{"@type":"Question","name":"¿Puedo pedir la devolución?","acceptedAnswer":{"@type":"Answer","text":"Es un producto digital que se entrega al pagar, por lo que al comprar pierdes el derecho de desistimiento de 14 días. Si no funciona por un fallo nuestro, puedes pedirla escribiendo al correo de contacto de las condiciones."}},{"@type":"Question","name":"¿Hay soporte?","acceptedAnswer":{"@type":"Answer","text":"Es automático: las respuestas de esta web y los mensajes de la herramienta, que dicen qué fila del CSV falla y por qué. No se garantiza atención personal ni plazo de respuesta. Más en las preguntas frecuentes ."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Pagaplazo: reclama facturas vencidas con intereses","description":"Calcula gratis el interés de demora y los 40 € de una factura vencida (Ley 3/2004). Herramienta completa con cartas y calendario: 39 € una vez.","inLanguage":"es","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Mis facturas se suben a algún servidor?","acceptedAnswer":{"@type":"Answer","text":"No. El archivo se lee y se calcula en tu navegador. No hay servidor que lo reciba, ni cuenta, ni base de datos. Al cerrar la pestaña, los datos desaparecen."}},{"@type":"Question","name":"¿Envía los correos a mis deudores?","acceptedAnswer":{"@type":"Answer","text":"No. Redacta el texto y tú lo envías desde tu correo, con tu nombre. Es lo que permite que no haya cuota mensual ni que tus datos viajen a ningún sitio. Si quieres que los avisos salgan solos, las opciones de la comparativa lo hacen."}},{"@type":"Question","name":"¿De dónde salen los intereses y los 40 €?","acceptedAnswer":{"@type":"Answer","text":"De la Ley 3/2004, de medidas contra la morosidad en operaciones comerciales: el interés de demora es el tipo del BCE más 8 puntos (artículo 7) y el deudor debe además 40&nbsp;€ por factura como mínimo por los costes de cobro (artículo 8). Vale entre empresas y profesionales, no frente a consumidores. El tipo del segundo semestre de 2026 es el 10,40&nbsp;% publicado en el BOE. Si tu contrato fija otro tipo o plazo, cámbialo en el campo. Para un cálculo suelto tienes la calculadora gratuita ."}},{"@type":"Question","name":"¿Qué formato de CSV necesito?","acceptedAnswer":{"@type":"Answer","text":"Una cabecera con cliente, factura, importe y vencimiento; el email es opcional. Acepta separador punto y coma, coma o tabulador, importes como 1.234,56 y fechas como 31/12/2026 o 2026-12-31. Si falta algo, la herramienta te dice qué fila falla y por qué. Tienes un ejemplo dentro."}},{"@type":"Question","name":"¿Sirve para cobrar a particulares?","acceptedAnswer":{"@type":"Answer","text":"No. La Ley 3/2004 y las cartas están pensadas para facturas entre empresas y profesionales. Cobrar a consumidores tiene reglas distintas y no las cubrimos."}},{"@type":"Question","name":"¿Es una agencia de recobro?","acceptedAnswer":{"@type":"Answer","text":"No. No reclama deudas ni trata con los deudores. Te ayuda a calcular y a redactar. Las reclamaciones por otras vías las decides tú con quien elijas."}},{"@type":"Question","name":"¿Cómo recupero el acceso en otro ordenador?","acceptedAnswer":{"@type":"Answer","text":"El acceso queda guardado en el navegador con el que pagaste. Para abrirlo en otro, guarda la dirección de la página que aparece tras el pago y ábrela allí. No la compartas: es tu acceso."}},{"@type":"Question","name":"¿Puedo pedir la devolución?","acceptedAnswer":{"@type":"Answer","text":"Es un producto digital que se entrega al pagar, por lo que al comprar pierdes el derecho de desistimiento de 14 días. Si no funciona por un fallo nuestro, puedes pedirla escribiendo al correo de contacto de las condiciones."}},{"@type":"Question","name":"¿Hay soporte?","acceptedAnswer":{"@type":"Answer","text":"Es automático: las respuestas de esta web y los mensajes de la herramienta, que dicen qué fila del CSV falla y por qué. No se garantiza atención personal ni plazo de respuesta. Más en las preguntas frecuentes ."}}]}]}</script>
 </head>
 <body>
 <a class="salto" href="#inicio">Saltar al contenido</a>
@@ -359,10 +384,10 @@ footer li{margin-bottom:8px}
   <div class="contenedor barra">
     <a class="marca" href="#inicio" aria-label="Pagaplazo, inicio"><i aria-hidden="true"></i><span translate="no">Pagaplazo</span></a>
     <nav class="menu" aria-label="Principal">
+      <a class="enlace" href="#prueba">Prueba gratis</a>
       <a class="enlace" href="#como">Cómo funciona</a>
       <a class="enlace" href="#precio">Precio</a>
       <a class="enlace" href="guias/index.html">Guías</a>
-      <a class="enlace" href="calculadora-aplazamiento.html">Calculadora gratis</a>
       <a class="enlace" href="#preguntas">Preguntas</a>
       <a class="boton peq" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Lista de espera</a>
     </nav>
@@ -374,12 +399,12 @@ footer li{margin-bottom:8px}
 <section class="hero">
   <div class="contenedor g hero-grid">
     <div class="hero-txt">
-      <span class="micro">Para asesorías, gestorías y empresas con facturas vencidas</span>
-      <h1>Qué te deben, cuánto interés les corresponde y la carta para cobrarlo</h1>
-      <p class="sub">Sube el CSV de tus facturas pendientes. Pagaplazo calcula en tu navegador qué está vencido, los intereses de demora y los 40&nbsp;€ por factura de la Ley 3/2004, te redacta la carta que toca a cada deudor y te da un calendario de avisos. Tus facturas no salen de tu ordenador.</p>
+      <span class="micro">Para autónomos, pymes y despachos que reclaman facturas a otras empresas</span>
+      <h1>Cuánto te deben, con intereses, y la carta para cobrarlo</h1>
+      <p class="sub">Sube el CSV de tus facturas pendientes y Pagaplazo calcula en tu navegador qué está vencido, el interés de demora y los 40&nbsp;€ de la Ley 3/2004, y te escribe la carta que toca a cada cliente. Tus facturas no salen de tu ordenador. Puedes probar el cálculo gratis, sin registrarte.</p>
       <div class="acciones">
-        <a class="boton" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a>
-        <a class="boton sec" href="#como">Ver cómo funciona <span aria-hidden="true">→</span></a>
+        <a class="boton" href="#prueba">Probar gratis con datos de ejemplo <span aria-hidden="true">→</span></a>
+        <a class="boton sec" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera</a>
       </div>
     </div>
     <aside class="hero-pieza" aria-label="Ejemplo de resultado">
@@ -404,15 +429,61 @@ footer li{margin-bottom:8px}
     </aside>
     <ul class="garantias">
       <li>Funciona en tu navegador: sin subir archivos</li>
-      <li>Cartas con tono de cobro, de amistoso a formal</li>
+      <li>Cálculo gratis; cartas, calendario y CSV con el pago</li>
       <li>39&nbsp;€ una sola vez, sin cuotas</li>
     </ul>
   </div>
 </section>
 
+<section class="fondo" id="prueba">
+  <div class="contenedor g">
+    <div class="sn"><b>01</b><span class="micro">Prueba gratis</span></div>
+    <div class="sh"><h2>Calcula el interés de una factura vencida</h2><p class="sub">Ya están cargados datos de ejemplo. Cámbialos por los de una factura tuya y ves al momento cuánto interés de demora y cuántos 40&nbsp;€ puedes reclamar. No hay registro ni se envía nada.</p></div>
+    <div class="pr">
+      <div class="pr-calc">
+        <div class="pr-campos">
+          <div><label for="p-imp">Importe de la factura (€)</label><input type="text" id="p-imp" inputmode="decimal" autocomplete="off" value="5.120,00"></div>
+          <div><label for="p-venc">Fecha de vencimiento</label><input type="date" id="p-venc"></div>
+          <div><label for="p-tipo">Interés de demora anual (%)</label><input type="text" id="p-tipo" inputmode="decimal" autocomplete="off" value="10,40"></div>
+        </div>
+        <p class="msg" id="p-msg" role="alert"></p>
+        <div class="pr-res" aria-live="polite">
+          <span class="micro">Lo que puedes reclamar a hoy (ejemplo)</span>
+          <p class="pr-total" id="p-total">0,00&nbsp;€</p>
+          <ul class="pr-desg">
+            <li><span>Principal</span><b id="p-princ">0,00 €</b></li>
+            <li><span>Días de retraso</span><b id="p-dias">0</b></li>
+            <li><span>Interés de demora</span><b id="p-int">0,00 €</b></li>
+            <li><span>Costes de cobro (art. 8)</span><b id="p-comp">0,00 €</b></li>
+          </ul>
+        </div>
+        <p class="letra-pequena" style="margin-top:16px">Cálculo orientativo: principal por tipo por días entre 365, con el 10,40&nbsp;% del segundo semestre de 2026 (BOE-A-2026-14327), salvo que tu contrato fije otro. Los 40&nbsp;€ se suman si la factura está vencida. No es asesoramiento jurídico.</p>
+        <div class="acciones"><button type="button" class="boton sec" id="p-ver5">Ver el cálculo con cinco facturas de ejemplo</button></div>
+      </div>
+      <aside class="pr-lado" aria-label="Qué es gratis y qué es de pago">
+        <h3>Gratis, aquí mismo</h3>
+        <ul><li>Cálculo de interés y 40&nbsp;€ de una factura</li><li>Tabla de ejemplo con cinco facturas</li><li><a href="guias/carta-reclamacion-ejemplo.txt" download>Una carta de ejemplo (.txt)</a>, marcada como ejemplo</li><li><a href="calculadora-aplazamiento.html">Calculadora de cuotas e interés</a></li></ul>
+        <h3>Con el pago de 39&nbsp;€</h3>
+        <ul><li class="pago">Cargar tu propio CSV sin tope de facturas</li><li class="pago">Una carta por factura, en cuatro tonos</li><li class="pago">Calendario de avisos (.ics)</li><li class="pago">Resumen descargable (.csv)</li></ul>
+        <a class="boton" href="#precio">Ver el precio</a>
+      </aside>
+      <div class="pr-ej" id="p-ej" hidden>
+        <div class="scroll" tabindex="0" role="region" aria-label="Cinco facturas de ejemplo calculadas" style="overflow-x:auto">
+        <table class="tabla-res">
+          <caption class="letra-pequena" style="text-align:left;padding-bottom:8px">Datos inventados, calculados con la fecha de hoy. Las cartas, el calendario y el CSV son parte de la herramienta de pago.</caption>
+          <thead><tr><th scope="col">Cliente</th><th scope="col">Factura</th><th scope="col" class="num">Importe</th><th scope="col">Vence</th><th scope="col" class="num">Días</th><th scope="col" class="num">Interés</th><th scope="col">Estado</th></tr></thead>
+          <tbody id="p-filas"></tbody>
+        </table>
+        </div>
+        <p class="msg" id="p-tot"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec-top" id="como" style="padding-bottom:96px">
   <div class="contenedor g">
-    <div class="sn"><b>01</b><span class="micro">Cómo funciona</span></div>
+    <div class="sn"><b>02</b><span class="micro">Cómo funciona</span></div>
     <div class="sh"><h2>De un Excel a las cartas, en tres pasos</h2></div>
     <ol class="pasos sb">
       <li class="paso"><span class="n">1</span><h3>Exporta tus facturas pendientes</h3><p>Desde Holded, Quipu, A3, Contasol o Excel, guarda un CSV con cuatro columnas: cliente, factura, importe y vencimiento. Con una quinta, el email, preparas el correo en un clic. También puedes pegar las filas desde Excel.</p></li>
@@ -421,20 +492,20 @@ footer li{margin-bottom:8px}
     </ol>
     <div class="sb nunca">
       <h3>Lo que Pagaplazo no hace</h3>
-      <p class="sub">No envía correos por ti: tú copias el texto y lo mandas desde tu cuenta, con tu nombre. No cobra, no toca dinero y no es una agencia de recobro. No lee tu banco, así que lo que ya te han pagado lo quitas tú del CSV. Tampoco es un panel multiempresa: no hay cuentas por cliente, cargas el CSV de una empresa cada vez y no se guarda nada entre cargas.</p>
+      <p class="sub">No envía correos por ti: tú copias el texto y lo mandas desde tu cuenta, con tu nombre. No cobra, no toca dinero y no es una agencia de recobro. No lee tu banco, así que lo que ya te han pagado lo quitas tú del CSV. Tampoco es un panel multiempresa: no hay cuentas por cliente. Si eres autónomo o pyme cargas tus facturas; si eres un despacho, el CSV de un cliente cada vez. No se guarda nada entre cargas.</p>
     </div>
   </div>
 </section>
 
 <section class="fondo" id="herramienta">
   <div class="contenedor g">
-    <div class="sn"><b>02</b><span class="micro">La herramienta</span></div>
-    <div class="sh"><h2>Tus impagos, calculados</h2><p class="sub" id="herr-sub">Se desbloquea al comprar. Tus datos no salen de este navegador: el cálculo se hace en tu ordenador.</p></div>
+    <div class="sn"><b>03</b><span class="micro">La herramienta completa</span></div>
+    <div class="sh"><h2>Tus impagos, calculados</h2><p class="sub" id="herr-sub">La parte de pago: tu CSV, las cartas, el calendario y el resumen. El cálculo de ejemplo de arriba es gratis. Tus datos no salen de este navegador: el cálculo se hace en tu ordenador.</p></div>
     <div class="herr">
       <div class="bloqueo" id="herr-bloqueo">
         <h3>La herramienta está disponible tras la compra</h3>
         <p>Pagas una vez, 39&nbsp;€, y se abre aquí mismo en el navegador con el que pagues. Guarda la página que se abre tras el pago: es tu acceso.</p>
-        <a class="boton" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a>
+        <div class="acciones"><a class="boton" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a><a class="boton sec" href="#prueba">Probar antes el cálculo gratis</a></div>
       </div>
       <div id="herr-app" hidden>
         <div class="entrada">
@@ -490,7 +561,7 @@ footer li{margin-bottom:8px}
 
 <section class="sec-top" id="precio">
   <div class="contenedor g">
-    <div class="sn"><b>03</b><span class="micro">Precio</span></div>
+    <div class="sn"><b>04</b><span class="micro">Precio</span></div>
     <div class="sh"><h2>39&nbsp;€, una sola vez</h2><p class="sub">Precio final. Sin cuotas ni renovación, y sin tope de facturas ni de clientes (archivos de hasta 5&nbsp;MB). Pagas con tarjeta en la página segura de Stripe y se abre la herramienta.</p></div>
     <div class="sb precio-uno">
       <div><h3>Pagaplazo</h3><div class="precio">39&nbsp;€<span>pago único</span></div></div>
@@ -525,6 +596,20 @@ footer li{margin-bottom:8px}
   </div>
 </section>
 
+<section class="sec-top" id="dudas">
+  <div class="contenedor g">
+    <div class="sn"><b>05</b><span class="micro">Antes de comprar</span></div>
+    <div class="sh"><h2>Las dudas de siempre</h2></div>
+    <dl class="obj">
+      <div><dt>Ya hay calculadoras gratis</dt><dd>Sí, y esta web tiene una. Calculan una factura. Pagaplazo lee todo tu CSV, ordena de más a menos urgente, calcula el interés y los 40&nbsp;€ de cada factura y escribe la carta que corresponde según los días de retraso.</dd></div>
+      <div><dt>Soy autónomo y tengo pocos clientes</dt><dd>Te sirve igual. La ley llama empresa a cualquier persona física o jurídica que actúa en su actividad económica o profesional (artículo 2), y vale entre empresas y profesionales. Con una sola factura te basta la calculadora gratis; con varias, el CSV ahorra el trabajo repetido.</dd></div>
+      <div><dt>No quiero subir mis facturas a ningún sitio</dt><dd>No se suben. El archivo se lee y se calcula en tu navegador, sin servidor ni cuenta.</dd></div>
+      <div><dt>No quiero otra cuota mensual</dt><dd>Son 39&nbsp;€ una sola vez. A cambio, no envía los correos por ti: copias la carta y la mandas tú con tu nombre.</dd></div>
+      <div><dt>¿Y si no me sirve?</dt><dd>Prueba antes el cálculo gratis de arriba. Es un producto digital que se entrega al pagar, así que no hay desistimiento de 14 días, pero si falla por un error nuestro puedes pedir la devolución (ver las condiciones).</dd></div>
+    </dl>
+  </div>
+</section>
+
 <section class="espera sec-top" id="lista-espera" data-solo-espera>
   <div class="contenedor g">
     <div class="espera-txt">
@@ -536,7 +621,7 @@ footer li{margin-bottom:8px}
 
 <section class="fondo" id="preguntas">
   <div class="contenedor g">
-    <div class="sn"><b>04</b><span class="micro">Preguntas</span></div>
+    <div class="sn"><b>06</b><span class="micro">Preguntas</span></div>
     <div class="sh"><h2>Lo que suelen preguntar</h2></div>
     <div class="faq">
       <details><summary>¿Mis facturas se suben a algún servidor?</summary><p>No. El archivo se lee y se calcula en tu navegador. No hay servidor que lo reciba, ni cuenta, ni base de datos. Al cerrar la pestaña, los datos desaparecen.</p></details>
@@ -590,7 +675,7 @@ footer li{margin-bottom:8px}
         <ul>
           <li><a href="guias/controlar-cobros-pendientes-despacho.html">Controlar cobros pendientes</a></li>
           <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos</a></li>
-          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/index.html">Todas las guías</a></li>
+          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/reclamar-factura-vencida-a-empresa-autonomos-pymes.html">Reclamar una factura vencida (autónomos)</a></li><li><a href="guias/ejemplo-carta-reclamacion-factura-impagada.html">Ejemplo de carta de reclamación</a></li><li><a href="guias/index.html">Todas las guías</a></li>
         </ul>
       </div>
     </div>
@@ -648,6 +733,40 @@ footer li{margin-bottom:8px}
     $('carta').scrollIntoView({block:'nearest',behavior:'smooth'});
   }
   function baja(nombre,texto,tipo){var b=new Blob([texto],{type:tipo}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=nombre;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)}
+
+  /* Prueba gratuita: mismo cálculo que la herramienta, con una factura y datos de ejemplo. */
+  (function(){
+    var DIA=86400000, hoy=C.hoyUTC();
+    $('p-venc').value=new Date(hoy.getTime()-62*DIA).toISOString().slice(0,10);
+    function pm(t){var m=$('p-msg');m.textContent=t||'';m.className='msg'+(t?' mal':'')}
+    function pcalc(){
+      var imp=C.parseImporte($('p-imp').value), ven=C.parseFecha($('p-venc').value), t=parseFloat(String($('p-tipo').value).replace(',','.'));
+      $('p-imp').setAttribute('aria-invalid',String(!(imp>0)));$('p-venc').setAttribute('aria-invalid',String(!ven));$('p-tipo').setAttribute('aria-invalid',String(!(isFinite(t)&&t>=0)));
+      if(!(imp>0)){pm('Escribe un importe mayor que 0, por ejemplo 1.250,00.');return}
+      if(!ven){pm('Elige la fecha de vencimiento.');return}
+      if(!(isFinite(t)&&t>=0)){pm('El interés debe ser un número igual o mayor que 0.');return}
+      var r=C.analizar([['cliente','factura','importe','vencimiento'],['x','x',String(imp),C.fechaES(ven)]],hoy,t), f=r.facturas[0];
+      if(!f){pm('No se ha podido calcular.');return}
+      pm(f.vencida?'':'Esa factura aún no ha vencido: no hay interés ni 40 € que reclamar.');
+      $('p-total').textContent=e(f.importe+f.interes+f.compensacion);$('p-princ').textContent=e(f.importe);
+      $('p-dias').textContent=String(f.vencida?f.dias:0);$('p-int').textContent=e(f.interes);$('p-comp').textContent=e(f.compensacion);
+    }
+    ['p-imp','p-venc','p-tipo'].forEach(function(i){$(i).addEventListener('input',pcalc)});pcalc();
+    var b=$('p-ver5');
+    b.addEventListener('click',function(){
+      var cont=$('p-ej'),abre=cont.hidden;
+      if(abre){
+        var r=C.analizar(C.parseCSV(EJEMPLO),hoy,C.TIPO_DEFECTO),tb=$('p-filas');tb.textContent='';
+        r.facturas.forEach(function(f){var tr=document.createElement('tr');
+          tr.appendChild(td(f.cliente,'cl','Cliente'));tr.appendChild(td(f.factura,'','Factura'));tr.appendChild(td(e(f.importe),'num','Importe'));tr.appendChild(td(C.fechaES(f.vencimiento),'','Vence'));
+          tr.appendChild(td(String(f.dias),'num','Días'));tr.appendChild(td(f.vencida?e(f.interes):'-','num','Interés'));
+          var s=document.createElement('td');s.setAttribute('data-t','Estado');var sp=document.createElement('span');sp.className='etp '+(f.vencida?'v':'f');sp.textContent=NOMBRE[f.etapa];s.appendChild(sp);tr.appendChild(s);tb.appendChild(tr)});
+        $('p-tot').textContent='Pendiente '+e(r.total)+'. Vencido '+e(r.vencido)+'. Intereses '+e(r.intereses)+' y '+e(r.compensaciones)+' de compensación.';
+      }
+      cont.hidden=!abre;b.textContent=abre?'Ocultar el ejemplo de cinco facturas':'Ver el cálculo con cinco facturas de ejemplo';b.setAttribute('aria-expanded',String(abre));
+    });
+    b.setAttribute('aria-expanded','false');
+  })();
   $('analizar').addEventListener('click',function(){analizar($('csv-texto').value)});
   $('ejemplo').addEventListener('click',function(){$('csv-texto').value=EJEMPLO;analizar(EJEMPLO)});
   $('csv-archivo').addEventListener('change',function(ev){

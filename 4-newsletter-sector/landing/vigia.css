@@ -410,3 +410,12 @@ footer.pie :focus-visible{outline-color:var(--papel)}
 .art-txt .glosario p.fuente{font:400 14.5px/1.5 var(--ui);color:var(--tinta-2)}
 .lista-art+.idx-pie .accion+.accion{grid-column:1/6}
 @media (max-width:767px){.cab nav a.n-opc:not([aria-current]){display:none}}
+
+/* checklist, muestra y bienvenida */
+.lista-chk{list-style:none;padding:0;margin:0 0 14px}
+.lista-chk li{position:relative;padding:8px 0 8px 34px;border-bottom:1px solid var(--linea);font-size:18px;line-height:1.5}
+.lista-chk li::before{content:"";position:absolute;left:0;top:12px;width:18px;height:18px;border:2px solid var(--tinta)}
+.art-txt .hoja{max-width:720px;margin:0 0 28px}
+.art-txt .hoja .btn{text-decoration:none;color:var(--papel)}
+.art-txt .hoja .btn:hover{color:var(--tinta)}
+@media print{.skip,.cab nav,.fila-folio,.cta-art,.pie,.migas{display:none!important}body{background:#fff}.art-cab{padding-top:0}.logo{font-size:40px}}

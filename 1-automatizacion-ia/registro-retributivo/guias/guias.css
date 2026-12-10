@@ -92,3 +92,6 @@ table.cmp-t td:first-child{width:46%}
 table.cmp-t td:last-child{font-weight:500}
 table.cmp-t td:last-child b{font-weight:700}
 @media (max-width:640px){.cmp input[type=number]{width:100%}.cmp button.btn{width:100%}table.cmp-t td:first-child{width:44%}}
+table.ops td:last-child{font-weight:400}
+table.ops td:first-child{font-weight:600}
+@media (max-width:640px){table.ops,table.ops tbody,table.ops tr,table.ops td{display:block;width:100%}table.ops tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}table.ops tr{padding:12px 0;border-bottom:1px solid var(--linea)}table.ops td{padding:2px 0;border:0}table.ops td:first-child{width:100%}}
