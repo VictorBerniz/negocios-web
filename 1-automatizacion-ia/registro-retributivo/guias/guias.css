@@ -95,3 +95,28 @@ table.cmp-t td:last-child b{font-weight:700}
 table.ops td:last-child{font-weight:400}
 table.ops td:first-child{font-weight:600}
 @media (max-width:640px){table.ops,table.ops tbody,table.ops tr,table.ops td{display:block;width:100%}table.ops tr:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}table.ops tr{padding:12px 0;border-bottom:1px solid var(--linea)}table.ops td{padding:2px 0;border:0}table.ops td:first-child{width:100%}}
+/* Calculadora de un grupo y bloque de herramienta gratuita */
+.gratis{border:1px solid var(--tinta);background:var(--papel2);padding:clamp(20px,3vw,28px);margin:44px 0 0;display:grid;gap:6px}
+.gratis b{font:400 clamp(22px,2.4vw,28px)/1.15 var(--serif);letter-spacing:-.01em}
+.gratis p{margin:0 0 12px;font-size:16px;color:var(--suave)}
+.gratis .btn{justify-self:start}
+.gratis+.cta{margin-top:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+fieldset.pers{border:0;border-top:1px solid var(--tinta);padding:16px 0 0;margin:24px 0 14px;min-width:0}
+fieldset.pers legend{font:600 15px var(--sans);padding:0 12px 0 0}
+.cmp #plantilla{width:160px;min-height:48px;padding:8px 12px;border:1px solid var(--tinta);border-radius:0;font:500 18px var(--mono);background:#fff;color:var(--tinta)}
+.fila-p{display:grid;grid-template-columns:28px 130px minmax(0,1fr) auto;gap:10px;align-items:center;margin:0 0 10px}
+.fila-p .num{font:500 13px var(--mono);color:var(--suave)}
+.fila-p select,.fila-p input{min-height:48px;padding:8px 12px;border:1px solid var(--tinta);border-radius:0;font:500 17px var(--sans);background:#fff;color:var(--tinta);width:100%;min-width:0}
+.fila-p input{font-family:var(--mono)}
+.fila-p .quita{min-height:44px;padding:0 10px;border:0;background:none;color:var(--acento);font:500 14px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.fila-p .quita:hover{color:var(--tinta)}
+.acciones{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.acciones .btn{cursor:pointer}.acciones .btn:disabled{opacity:.5;cursor:not-allowed}
+.cmp small+fieldset,.cmp fieldset+small{margin-top:6px}
+.nota-r{font-size:15.5px;color:var(--suave);margin:0 0 14px}
+#res-grupo{margin:0 0 28px}
+#res-grupo .resumen{font:400 clamp(24px,2.6vw,32px)/1.15 var(--serif);margin:0 0 12px}
+#res-grupo .err{color:#8a1c1c;font-weight:600}
+@media (max-width:640px){.fila-p{grid-template-columns:22px 104px minmax(0,1fr);}.fila-p .quita{grid-column:2/-1;justify-self:start;min-height:32px;padding:0}.cmp #plantilla,.gratis .btn{width:100%}.acciones .btn{width:100%}}
+@media print{.gratis{display:none}}

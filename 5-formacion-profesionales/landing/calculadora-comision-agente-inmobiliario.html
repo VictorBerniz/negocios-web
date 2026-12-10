@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de comisión neta de un agente inmobiliario</title>
+<meta name="description" content="Calcula honorarios, IVA, reparto con otra agencia y tu comisión neta por operación y cuántas ventas necesitas al mes. Gratis y sin enviar datos.">
+<meta name="theme-color" content="#f6f3ec">
+<link rel="icon" href="data:,">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/outfit-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<link rel="stylesheet" href="estilo.css">
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/calculadora-comision-agente-inmobiliario.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de comisión neta de un agente inmobiliario">
+<meta property="og:description" content="Calcula honorarios, IVA, reparto con otra agencia y tu comisión neta por operación y cuántas ventas necesitas al mes. Gratis y sin enviar datos.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/calculadora-comision-agente-inmobiliario.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Calculadora de honorarios y comisión neta de un agente inmobiliario","description":"Calcula honorarios, IVA, reparto con otra agencia y tu comisión neta por operación y cuántas ventas necesitas al mes. Gratis y sin enviar datos.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/calculadora-comision-agente-inmobiliario.html","url":"https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/calculadora-comision-agente-inmobiliario.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+<div class="wrap">
+<a class="brand" translate="no" href="index.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h24v24H4zM17 4v11M17 15h11M10 28v-8"/></svg>Ficha a Visita</a>
+<nav class="nav" aria-label="Principal">
+<a href="index.html#temario">Temario</a><a href="index.html#precio">Precio</a><a href="preguntas-frecuentes.html">Preguntas</a><a href="blog/index.html">Artículos</a><a href="index.html#gratis">Prueba gratis</a><a class="cta-mini" href="index.html#precio">Ver el curso</a>
+</nav>
+<details class="menu"><summary>Menú</summary>
+<div class="panel"><a href="index.html#temario">Temario</a><a href="index.html#precio">Precio</a><a href="preguntas-frecuentes.html">Preguntas</a><a href="blog/index.html">Artículos</a><a href="index.html#gratis">Prueba gratis</a><a href="index.html#precio">Ver el curso</a></div></details>
+</div>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="wrap">
+<header class="art-head">
+<p class="crumbs"><a href="index.html">Ficha a Visita</a> / Calculadora</p>
+<h1>Calculadora de honorarios y comisión neta de un agente inmobiliario</h1>
+<p class="lead">Del precio de venta a lo que de verdad te queda: IVA aparte, cesión a otra agencia, gastos, tu reparto y los impuestos que reservas. Gratis, en tu navegador y sin enviar ni guardar nada.</p>
+</header>
+<div class="col">
+<form id="calc" class="calc" novalidate autocomplete="off">
+<div class="cgrid"><div class="cf"><label for="precio">Precio de venta</label><div class="in"><input id="precio" type="text" inputmode="decimal" autocomplete="off" value="200.000" aria-describedby="precio-h"><span aria-hidden="true">€</span></div><small id="precio-h">Lo que paga el comprador por el inmueble.</small></div><div class="cf"><label for="honorarios">Honorarios pactados</label><div class="in"><input id="honorarios" type="text" inputmode="decimal" autocomplete="off" value="3" aria-describedby="honorarios-h"><span aria-hidden="true">%</span></div><small id="honorarios-h">Porcentaje sobre el precio, sin IVA. Ejemplo: 3 equivale a un 3 %.</small></div><div class="cf"><label for="iva">IVA sobre los honorarios</label><div class="in"><input id="iva" type="text" inputmode="decimal" autocomplete="off" value="21" aria-describedby="iva-h"><span aria-hidden="true">%</span></div><small id="iva-h">Tipo general. Cámbialo si tus honorarios llevan otro tipo.</small></div><div class="cf"><label for="cede">Parte que cedes a otra agencia o captador</label><div class="in"><input id="cede" type="text" inputmode="decimal" autocomplete="off" value="0" aria-describedby="cede-h"><span aria-hidden="true">%</span></div><small id="cede-h">Porcentaje de los honorarios sin IVA. Déjalo en 0 si no compartes.</small></div><div class="cf"><label for="gastos">Gastos de la operación</label><div class="in"><input id="gastos" type="text" inputmode="decimal" autocomplete="off" value="0" aria-describedby="gastos-h"><span aria-hidden="true">€</span></div><small id="gastos-h">Fotos, publicidad pagada, llaves y similares que asume la agencia.</small></div><div class="cf"><label for="agente">Parte que te corresponde a ti</label><div class="in"><input id="agente" type="text" inputmode="decimal" autocomplete="off" value="50" aria-describedby="agente-h"><span aria-hidden="true">%</span></div><small id="agente-h">Porcentaje de lo que queda a la agencia tras ceder y descontar gastos.</small></div><div class="cf"><label for="imp">Impuestos que reservas sobre tu parte</label><div class="in"><input id="imp" type="text" inputmode="decimal" autocomplete="off" value="0" aria-describedby="imp-h"><span aria-hidden="true">%</span></div><small id="imp-h">Tu estimación. Pregunta a tu gestoría cuánto reservar.</small></div><div class="cf"><label for="objetivo">Objetivo neto al mes</label><div class="in"><input id="objetivo" type="text" inputmode="decimal" autocomplete="off" value="2.000" aria-describedby="objetivo-h"><span aria-hidden="true">€</span></div><small id="objetivo-h">Lo que quieres ingresar limpio cada mes.</small></div></div>
+<div class="barra"><p id="aviso" role="status" aria-live="polite"></p><div class="btns"><button class="btn ghost" type="button" id="reset">Volver al ejemplo</button></div></div>
+</form>
+<section id="res" class="calc-out" aria-labelledby="rt" data-ok="si">
+<h2 id="rt">Resultado por operación</h2>
+<dl aria-live="polite"><div><dt>Honorarios sin IVA</dt><dd id="o-base">-</dd></div><div><dt>IVA repercutido<small>No es ingreso tuyo: se ingresa a Hacienda.</small></dt><dd id="o-iva">-</dd></div><div><dt>Total que paga el cliente</dt><dd id="o-total">-</dd></div><div><dt>Cedido a otra agencia o captador</dt><dd id="o-cesion">-</dd></div><div><dt>Gastos de la operación</dt><dd id="o-gastos">-</dd></div><div class="fuerte"><dt>Queda a la agencia</dt><dd id="o-agencia">-</dd></div><div><dt>Tu parte antes de impuestos</dt><dd id="o-bruto">-</dd></div><div><dt>Reserva para impuestos</dt><dd id="o-imp">-</dd></div><div class="fuerte"><dt>Tu neto por operación</dt><dd id="o-neto">-</dd></div><div class="fuerte"><dt>Para llegar a tu objetivo mensual necesitas</dt><dd id="o-ops">-</dd></div></dl>
+<p class="nota-c">Los valores iniciales son un ejemplo para que veas cómo funciona, no cifras de mercado ni recomendación de honorarios. Cada agencia pacta los suyos.</p>
+</section>
+<h2>Cómo se hace la cuenta</h2>
+<p>Honorarios sin IVA = precio x porcentaje pactado. Al cliente se le suma el IVA. A la agencia le queda esa base, menos lo que cedes a otra agencia y los gastos. Tu parte es un porcentaje de lo que queda a la agencia, y de tu parte reservas la estimación de impuestos que escribas. El objetivo mensual se divide entre tu neto por operación y se redondea hacia arriba.</p>
+<h2>Tres errores al calcular una comisión</h2>
+<ul>
+<li><b>Contar el IVA como ingreso.</b> El cliente lo paga, pero no es tuyo. El tipo general del IVA es el 21 % según el artículo 90 de la Ley 37/1992 (texto del BOE consultado el 10 de diciembre de 2026). Si tus honorarios tributan de otra forma, cambia el campo.</li>
+<li><b>Olvidar la cesión y los gastos.</b> En una operación compartida o con publicidad pagada, la comisión de cabecera engaña: lo que cuenta es lo que queda tras repartir.</li>
+<li><b>Calcular sobre el precio pedido.</b> Si cierras por menos, tus honorarios bajan igual. Prueba con el precio al que sueles cerrar, no con el del anuncio.</li>
+</ul>
+<h2>Qué hacer con el resultado</h2>
+<p>El número de operaciones al mes que sale arriba es el que manda: para cerrarlas necesitas inmuebles captados y visitas con compradores que de verdad puedan comprar. Dos lecturas para trabajar ambas cosas: <a href="blog/como-captar-propiedades-en-exclusiva.html">cómo captar propiedades en exclusiva</a> y <a href="blog/como-conseguir-visitas-cualificadas-inmobiliaria.html">cómo conseguir visitas cualificadas</a>. Para no olvidar nada al captar, la <a href="checklist-ficha-inmueble.html">checklist de captación</a> es gratuita.</p>
+<div class="cta-art"><p><b>Ficha a Visita</b>El curso incluye un argumentario para captar propietarios y un panel de métricas, para llenar la cartera que esta cuenta necesita. 47&nbsp;€, pago único.</p><div class="btns"><a class="btn primary" href="index.html#precio">Ver el curso →</a></div></div>
+<p class="fuente"><strong>Fuentes y alcance</strong>Tipo general del IVA: Ley 37/1992, art. 90, en el BOE (consultado el 10 de diciembre de 2026). El reparto, los gastos y la reserva de impuestos son los que tú escribes; la herramienta solo suma y multiplica. No es asesoramiento fiscal ni mercantil: para tu caso, consulta a tu gestoría.</p>
+</div>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<div><a class="brand" translate="no" href="index.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h24v24H4zM17 4v11M17 15h11M10 28v-8"/></svg>Ficha a Visita</a><p>Curso de IA aplicada para agencias inmobiliarias independientes, en texto y pantallas.</p></div>
+<div>
+<p>No estamos afiliados a Idealista, Fotocasa, OpenAI, Anthropic, Google ni Make. Sus nombres se citan solo para explicar herramientas y normas.</p>
+<p>Titular: Victor Berniz Mansilla. Contacto: victor.berniz+negocios@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+</div>
+</div>
+</footer>
+<script src="menu.js" defer></script>
+<script src="calculadora.js" defer></script>
+</body>
+</html>

@@ -240,6 +240,23 @@ code{font:500 13px var(--mono);background:var(--tinte);padding:1px 5px}
 #lista .le button:not([disabled]):hover{background:var(--tinta)}
 #lista .le .le-aviso,#lista .le .le-ok{border-radius:0;background:var(--tinte);border:0;border-left:4px solid var(--acento);color:var(--tinta)}
 #lista .le .le-err{color:var(--error)}
+/* banda de herramienta gratuita, notas de precios, más guías */
+.gratis-banda{padding:clamp(22px,3vw,32px) 0;background:var(--papel2)}
+.gratis-banda .w{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+.gratis-banda p{margin:0;max-width:44em;font-size:18px;line-height:1.45}
+.gratis-banda .btn{flex:0 0 auto}
+.notas-precios{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin-top:32px}
+.notas-precios>div{grid-column:1/-1;margin-bottom:20px}
+.notas-precios>div:not([hidden]){grid-column:6/13}
+.notas-precios h3{font:500 20px/1.2 var(--serif);margin:0 0 8px}
+.notas-precios p{margin:0;font-size:15px;line-height:1.6;color:var(--suave);max-width:40em}
+.mas-t{font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--suave);margin:36px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--tinta)}
+.mas-guias{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.mas-guias li{break-inside:avoid;border-bottom:1px solid var(--linea)}
+.mas-guias a{display:block;padding:12px 0;min-height:44px;text-decoration:none;color:var(--tinta);font-size:16px;line-height:1.35}
+.mas-guias a:hover{color:var(--acento);text-decoration:underline}
+@media (max-width:1000px){.notas-precios>div:not([hidden]){grid-column:1/-1}}
+@media (max-width:640px){.mas-guias{columns:1}.gratis-banda .btn{width:100%}}
 /* límites */
 .limites ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
 .limites li{padding:22px 0;border-bottom:1px solid var(--linea);font-size:17px}
@@ -338,7 +355,7 @@ footer a{color:var(--tinta)}
 <header class="top"><div class="w">
   <a class="logo" href="#contenido" aria-label="Registro Retributivo Fácil, inicio">Registro Retributivo Fácil
   </a>
-  <nav aria-label="Principal"><a href="#obligados">Quién está obligado</a><a href="#precios">Precios</a><a href="#guias">Guías</a><a class="btn" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="btn" href="#precios" data-solo-pago hidden>Comprar</a></nav>
+  <nav aria-label="Principal"><a href="#obligados">Quién está obligado</a><a href="#precios">Precios</a><a href="#guias">Guías</a><a href="calculadora-brecha-grupo.html">Calculadora gratis</a><a class="btn" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="btn" href="#precios" data-solo-pago hidden>Comprar</a></nav>
 </div></header>
 
 <main id="contenido">
@@ -346,7 +363,7 @@ footer a{color:var(--tinta)}
   <div>
     <span class="eyebrow">RDL 39/2026 · en vigor desde el 19&nbsp;nov&nbsp;2026</span>
     <h1>El registro retributivo es obligatorio. Hazlo sin que los salarios salgan de tu ordenador</h1>
-    <p class="lead">Sube tu Excel guardado como CSV y obtén medias y medianas por sexo y grupo, las diferencias que hay que justificar y borradores de los textos. Un pago al año desde 99&nbsp;€. Las consultoras empiezan en 790&nbsp;€.</p>
+    <p class="lead">Sube un CSV con los salarios y obtén medias y medianas por sexo y grupo, los grupos que superan el umbral y borradores de justificación. Un pago al año desde 99&nbsp;€, sin cuotas.</p>
     <div class="cta-fila"><a class="btn" href="#lista-espera-0" data-solo-espera>Avisarme del lanzamiento</a><a class="btn" href="#precios" data-solo-pago hidden>Ver precios y comprar</a><a class="btn sec" href="#calculadora">Probar con datos de ejemplo</a></div>
     <p class="muestra-enl"><a href="muestra/informe-ejemplo-registro-retributivo.pdf" download>Descargar informe de muestra (PDF, 4 páginas, datos ficticios)</a></p>
     <p class="pie-hero">El cálculo se hace en tu navegador y no guardamos tu archivo. Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
@@ -371,6 +388,11 @@ footer a{color:var(--tinta)}
     <figcaption class="doc-pie" id="maqueta-nota" aria-live="polite"></figcaption>
   </figure>
 </div></div>
+
+<section class="gratis-banda" aria-label="Herramienta gratuita"><div class="w">
+  <p><strong>Gratis y sin registro.</strong> Escribe de 3 a 10 salarios de un grupo y mira si la diferencia entre mujeres y hombres supera el umbral del 25&nbsp;% o del 5&nbsp;%.</p>
+  <a class="btn sec" href="calculadora-brecha-grupo.html">Probar la calculadora</a>
+</div></section>
 
 <section id="obligados" class="oblig"><div class="w">
   <div class="cab2"><h2>Quién está obligado y qué multa hay</h2>
@@ -435,16 +457,18 @@ footer a{color:var(--tinta)}
 
 <section id="precios" class="precios"><div class="w">
   <div class="cab2"><h2>Precios</h2>
-  <p class="sub">Un pago al año, por año natural de registro. Sin cuotas mensuales. El año siguiente puedes renovar con un pago nuevo al 60&nbsp;%. No hay cobro automático ni cuotas.</p></div>
+  <p class="sub">Un pago al año por el año natural del registro. Sin cuotas ni cobro automático. El año siguiente, renueva con un pago nuevo al 60&nbsp;%.</p></div>
   <div class="tarifas">
-    <div class="tarifa"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€</div><p>Registro completo, brechas y textos. Desde el segundo año, 59&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-hasta49" data-pago-texto="Comprar por 99 €">Avisarme del lanzamiento</a></div>
-    <div class="tarifa"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€</div><p>Con umbral del 25&nbsp;% y datos del artículo 11. Desde el segundo año, 119&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-50-99" data-pago-texto="Comprar por 199 €">Avisarme del lanzamiento</a></div>
-    <div class="tarifa"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€</div><p>Con umbral del 5&nbsp;% y justificación por grupo. Desde el segundo año, 209&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-100-249" data-pago-texto="Comprar por 349 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€</div><p>Registro completo, brechas y textos de justificación. Segundo año: 59&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-hasta49" data-pago-texto="Comprar por 99 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€</div><p>Añade el umbral del 25&nbsp;% y los datos del artículo 11. Segundo año: 119&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-50-99" data-pago-texto="Comprar por 199 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€</div><p>Añade el umbral del 5&nbsp;% y la justificación por grupo. Segundo año: 209&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-100-249" data-pago-texto="Comprar por 349 €">Avisarme del lanzamiento</a></div>
     <div class="tarifa suelta" data-solo-espera><h3>Respuesta suelta</h3><div class="precio">29&nbsp;€</div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
   </div>
   <p class="nota nota-precios" data-solo-espera>El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos.</p>
-  <p class="nota nota-precios" data-solo-pago hidden>Pago con tarjeta en la página segura de Stripe; verás el importe final antes de confirmar y recibirás el recibo por correo. Al pagar se abre la herramienta con el informe completo en este mismo navegador: guarda esa página en favoritos. Al comprar aceptas el acceso inmediato y que, una vez dado, no hay desistimiento (<a href="../../comun/pagos/condiciones.html">condiciones</a>). Elige el plan según el número de personas de tu plantilla: la herramienta lo comprueba al leer tu archivo.</p>
-  <p class="nota nota-precios">El registro se refiere al año natural (art. 5.4 del RD 902/2020), por eso el precio es anual y no mensual. Hay servicios de cumplimiento generales que lo incluyen por unos pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ (fuente: me4equality.com) e incluye trato personal, que aquí no hay: el servicio es automático. Existen plantillas gratuitas, incluida la del Ministerio de Trabajo (<a href="guias/registro-retributivo-excel-plantilla.html">cómo usarla</a>), pero no redactan las justificaciones.</p>
+  <div class="notas-precios">
+    <div data-solo-pago hidden><h3>Cómo se paga</h3><p>Pago con tarjeta en la página segura de Stripe. Ves el importe final antes de confirmar y recibes el recibo por correo. Al pagar se abre la herramienta con el informe completo en este navegador: guarda la página en favoritos. El acceso es inmediato y, una vez dado, no hay desistimiento (<a href="../../comun/pagos/condiciones.html">condiciones</a>). Elige el plan por el número de personas de tu plantilla; la herramienta lo comprueba al leer tu archivo.</p></div>
+    <div><h3>Cómo se compara</h3><p>El precio es anual porque el registro se refiere al año natural (art. 5.4 del RD 902/2020). Hay servicios de cumplimiento generales que lo incluyen por pocos euros al mes; en su descripción pública no citan las respuestas individuales ni los umbrales de la nueva ley, así que compara qué incluye cada uno. Una consultora cobra desde 790&nbsp;€ (fuente: me4equality.com) e incluye trato personal; aquí el servicio es automático. Las plantillas gratuitas, como la del Ministerio de Trabajo (<a href="guias/registro-retributivo-excel-plantilla.html">cómo usarla</a>), no redactan las justificaciones.</p></div>
+  </div>
 </div></section>
 
 <section id="objeciones"><div class="w dos">
@@ -492,23 +516,10 @@ footer a{color:var(--tinta)}
     <h2>Guías y herramienta gratuita</h2>
     <p class="sub">Contenido útil sin registrarte ni pagar, con la fuente oficial citada en cada página.</p>
   </div>
-  <ul class="leyes">
-    <li><div><h3><a href="guias/plantilla-registro-retributivo-2026.html">Plantilla de registro retributivo 2026</a></h3><p>Qué debe llevar una plantilla válida, columnas, conservación y por qué ya no basta con la de antes.</p></div></li>
-    <li><div><h3><a href="guias/software-registro-retributivo.html">Software de registro retributivo: qué comparar</a></h3><p>Excel, herramienta oficial, servicios de cumplimiento y consultoras, con criterios para elegir.</p></div></li>
-    <li><div><h3><a href="comprobador-obligaciones.html">Comprobador de obligaciones por tamaño</a></h3><p>Indica cuántas personas tiene tu plantilla y ve qué obligaciones te corresponden y con qué plazos. No guarda ni envía nada.</p></div></li>
-    <li><div><h3><a href="guias/registro-retributivo-excel-plantilla.html">Registro retributivo en Excel</a></h3><p>Columnas, fórmulas de media y mediana y la herramienta gratuita del Ministerio.</p></div></li>
-    <li><div><h3><a href="guias/multas-sanciones-registro-retributivo.html">Multas por no tenerlo</a></h3><p>Qué tipifica el RDL 39/2026, importes del artículo 40 de la LISOS y efectos en contratos públicos.</p></div></li>
-    <li><div><h3><a href="guias/quien-esta-obligado-registro-retributivo.html">Quién está obligado</a></h3><p>Obligaciones con 1, 50, 100, 150 y 250 personas.</p></div></li>
-    <li><div><h3><a href="guias/registro-retributivo-obligatorio.html">Registro retributivo obligatorio</a></h3><p>Qué es, qué datos lleva, cuánto se conserva y a quién se consulta.</p></div></li>
-    <li><div><h3><a href="guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%</a></h3><p>Cuándo una diferencia entre sexos hay que justificarla.</p></div></li>
-    <li><div><h3><a href="guias/plazos-informe-brecha-y-respuestas.html">Plazos e informe de brecha</a></h3><p>Fechas de 2027 y 2031 y respuesta individual en dos meses.</p></div></li>
-    <li><div><h3><a href="guias/calcular-brecha-salarial-registro-retributivo.html">Cómo calcular la brecha salarial</a></h3><p>Fórmula legal, media y mediana, cálculo por hora y diferencia con el umbral.</p></div></li>
-    <li><div><h3><a href="guias/auditoria-retributiva-pasos-plan-actuacion.html">Auditoría retributiva: pasos y plan de actuación</a></h3><p>Valoración de puestos, análisis de tres años y plan de actuación en seis meses como máximo.</p></div></li>
-    <li><div><h3><a href="guias/valoracion-puestos-trabajo-igual-valor.html">Valoración de puestos de trabajo</a></h3><p>Igual valor, factores y criterios de adecuación, totalidad y objetividad.</p></div></li>
-    <li><div><h3><a href="guias/responder-solicitud-informacion-retributiva-trabajador.html">Responder a una solicitud de información retributiva</a></h3><p>Qué entregar, quién puede pedirlo y plazos de dos meses y 15 días.</p></div></li>
-    <li><div><h3><a href="guias/registro-retributivo-convenio-colectivo.html">Registro retributivo y convenio colectivo</a></h3><p>Criterios retributivos, grupos profesionales y obligaciones de las comisiones negociadoras.</p></div></li>
-    <li><div><h3><a href="guias/acceso-registro-retributivo-representacion-legal.html">Acceso al registro y consulta a la representación</a></h3><p>Consulta previa de diez días, quién ve el registro y qué se entrega sin representación.</p></div></li>
-  </ul>
+  <div>
+  <ul class="leyes"><li><div><h3><a href="calculadora-brecha-grupo.html">Calculadora de brecha de un grupo</a></h3><p>De 3 a 10 salarios frente al umbral del 25&nbsp;% o del 5&nbsp;%. Gratis, sin registro y sin enviar datos.</p></div></li><li><div><h3><a href="guias/plantilla-registro-retributivo-2026.html">Plantilla de registro retributivo 2026</a></h3><p>Qué debe llevar una plantilla válida, columnas, conservación y por qué ya no basta con la de antes.</p></div></li><li><div><h3><a href="guias/software-registro-retributivo.html">Software de registro retributivo: qué comparar</a></h3><p>Excel, herramienta oficial, servicios de cumplimiento y consultoras, con criterios para elegir.</p></div></li><li><div><h3><a href="comprobador-obligaciones.html">Comprobador de obligaciones por tamaño</a></h3><p>Indica cuántas personas tiene tu plantilla y ve qué obligaciones te corresponden y con qué plazos. No guarda ni envía nada.</p></div></li><li><div><h3><a href="guias/calcular-brecha-salarial-registro-retributivo.html">Cómo calcular la brecha salarial</a></h3><p>Fórmula legal, media y mediana, cálculo por hora y diferencia con el umbral.</p></div></li><li><div><h3><a href="guias/multas-sanciones-registro-retributivo.html">Multas por no tenerlo</a></h3><p>Qué tipifica el RDL 39/2026, importes del artículo 40 de la LISOS y efectos en contratos públicos.</p></div></li></ul>
+  <h3 class="mas-t">Más guías</h3><ul class="mas-guias"><li><a href="guias/registro-retributivo-excel-plantilla.html">Registro retributivo en Excel</a></li><li><a href="guias/quien-esta-obligado-registro-retributivo.html">Quién está obligado</a></li><li><a href="guias/registro-retributivo-obligatorio.html">Registro retributivo obligatorio</a></li><li><a href="guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%</a></li><li><a href="guias/plazos-informe-brecha-y-respuestas.html">Plazos e informe de brecha</a></li><li><a href="guias/auditoria-retributiva-pasos-plan-actuacion.html">Auditoría retributiva: pasos y plan de actuación</a></li><li><a href="guias/valoracion-puestos-trabajo-igual-valor.html">Valoración de puestos de trabajo</a></li><li><a href="guias/responder-solicitud-informacion-retributiva-trabajador.html">Responder a una solicitud de información retributiva</a></li><li><a href="guias/registro-retributivo-convenio-colectivo.html">Registro retributivo y convenio colectivo</a></li><li><a href="guias/acceso-registro-retributivo-representacion-legal.html">Acceso al registro y consulta a la representación</a></li><li><a href="guias/conceptos-registro-retributivo-complementos-salario.html">Qué incluir en el registro retributivo</a></li><li><a href="guias/informe-brecha-retributiva-comision-articulo-11.html">Informe de brecha a la Comisión: los siete datos</a></li></ul>
+  </div>
 </div></section>
 
 <section id="faq"><div class="w dos">

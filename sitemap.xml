@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/calculadora-brecha-grupo.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/comprobador-obligaciones.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/acceso-registro-retributivo-representacion-legal.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/auditoria-retributiva-pasos-plan-actuacion.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/calcular-brecha-salarial-registro-retributivo.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/conceptos-registro-retributivo-complementos-salario.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/informe-brecha-retributiva-comision-articulo-11.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/multas-sanciones-registro-retributivo.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/plantilla-registro-retributivo-2026.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/plazos-informe-brecha-y-respuestas.html</loc></url>
@@ -19,6 +22,7 @@
   <url><loc>https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/preguntas-frecuentes.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/buscador-cpv.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/comprobador-procedimiento.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/alertas-licitaciones-empresas-de-limpieza-y-construccion.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/baja-de-adjudicacion-y-ofertas-anormalmente-bajas.html</loc></url>
@@ -28,6 +32,8 @@
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/como-recibir-alertas-de-contratos-publicos.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/contratos-menores-limites-y-requisitos.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/deuc-y-rolece-que-son-y-cuando-se-necesitan.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/plazo-minimo-presentacion-ofertas-licitacion.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/procedimiento-abierto-simplificado-requisitos-y-plazos.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/que-es-el-cpv-y-como-elegirlo.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/recurso-especial-contratacion-plazos-y-cuando-cabe.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/regulacion-armonizada-umbrales-2026-licitaciones.html</loc></url>
@@ -46,7 +52,9 @@
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/interes-de-demora-2026-ley-3-2004.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/ley-de-morosidad-crea-y-crece-plazos-de-pago.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-seguimiento-impagados.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/prescripcion-factura-impagada-plazo-para-reclamar.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/procedimiento-monitorio-factura-impagada.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/reclamar-factura-impagada-administracion-publica.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/reclamar-factura-impagada-paso-a-paso.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/reclamar-factura-vencida-a-empresa-autonomos-pymes.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/recuperar-iva-factura-impagada.html</loc></url>
@@ -74,6 +82,9 @@
   <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/19-precio-cae-que-publica-el-estado-y-que-dicen-los-blogs.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/20-quien-compra-cae-sujetos-obligados-delegados-como-encontrarlos.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/21-convenio-cae-contrato-cesion-ahorros-contenido-firma-iva.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/22-cuantos-cae-genera-bomba-de-calor-ficha-res060-formula.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/23-cuantos-cae-genera-cambiar-ventanas-ficha-res070-zona-climatica.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/checklist-cae.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/glosario-cae.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/muestra-aviso-vigia-cae.html</loc></url>
@@ -83,6 +94,7 @@
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/certificado-energetico-anuncio-inmobiliario-rd-390-2021.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/chatgpt-inmobiliaria-rgpd.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/como-captar-propiedades-en-exclusiva.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/como-conseguir-visitas-cualificadas-inmobiliaria.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/como-describir-un-inmueble-en-un-anuncio.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/como-hacer-una-ficha-de-visita-inmobiliaria.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/como-redactar-anuncio-inmobiliario-con-ia.html</loc></url>
@@ -90,10 +102,12 @@
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/descripcion-inmueble-con-ia-sin-inventar-datos.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/errores-en-la-ficha-y-el-anuncio-del-inmueble.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/fotos-para-anuncios-inmobiliarios.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/mensajes-seguimiento-tras-visita-inmobiliaria.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/nota-simple-que-es-y-que-comprobar-en-captacion.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/plantilla-ficha-captacion-inmueble.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/seis-consultas-inmobiliaria-respuestas-rapidas.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/titulo-del-anuncio-idealista-fotocasa.html</loc></url>
+  <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/calculadora-comision-agente-inmobiliario.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/checklist-ficha-inmueble.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/plantilla-ficha-captacion-gratis.html</loc></url>
   <url><loc>https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/preguntas-frecuentes.html</loc></url>

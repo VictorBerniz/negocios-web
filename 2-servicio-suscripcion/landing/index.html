@@ -88,7 +88,7 @@ main:focus{outline:none}
 .hoja-pie.suave{color:var(--suave)}
 
 /* secciones */
-section{border-bottom:1px solid var(--linea);padding:96px 0}
+section{border-bottom:1px solid var(--linea);padding:80px 0}
 .num{grid-column:1 / span 2;font-family:var(--mono);font-size:.85rem;padding-top:.6em}
 .cuerpo{grid-column:3 / span 10}
 .cuerpo>h2{max-width:14em}
@@ -97,6 +97,8 @@ section{border-bottom:1px solid var(--linea);padding:96px 0}
 .filas li{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));column-gap:24px;padding:28px 0;border-bottom:1px solid var(--linea)}
 .filas .n{grid-column:1 / span 2;font-family:var(--mono);font-size:clamp(2.4rem,5vw,4.2rem);line-height:.9;font-weight:500;letter-spacing:-.04em;color:var(--acento)}
 .filas h3{grid-column:3 / span 3}
+.filas h3 a{color:var(--tinta)}
+.filas h3 a:hover{color:var(--acento)}
 .filas p{grid-column:6 / span 5;color:var(--suave)}
 
 .oscuro{background:var(--tinta);color:#f2f3f5}
@@ -187,7 +189,8 @@ footer a{color:var(--ambar)}
 }
 @media(max-width:700px){
   .c{padding:0 18px}
-  .hero{padding:40px 0 56px}
+  h1{font-size:2.15rem;line-height:1.02}
+  .hero{padding:32px 0 48px}
   section{padding:64px 0}
   .cab-n a.en{display:none}
   .cab-n a{padding:0 16px;min-height:56px}
@@ -239,6 +242,7 @@ footer a{color:var(--ambar)}
     <a class="en" href="#ejemplo">Ejemplo</a>
     <a class="en" href="#precio">Precio</a>
     <a class="en" href="guias/index.html">Guías</a>
+    <a class="en" href="comprobador-procedimiento.html">Comprobador</a>
     <a class="cta" href="#lista-espera-0" data-solo-espera>Lista de espera</a><a class="cta" href="#precio" data-solo-pago hidden>Suscribirme</a>
   </nav>
 </div></header>
@@ -246,8 +250,8 @@ footer a{color:var(--ambar)}
 <main id="contenido" tabindex="-1">
 <div class="hero"><div class="c g">
   <div class="tx">
-    <h1>Las licitaciones de limpieza y mantenimiento de toda España, ordenadas, cada lunes en tu email.</h1>
-    <p class="lead">Un correo por semana con las licitaciones abiertas de la Plataforma de Contratación del Sector Público: nota de 1 a 5 con el motivo, plazo oficial, importe y enlace al expediente. <strong>29 €/mes más IVA, sin permanencia.</strong></p>
+    <h1>Las licitaciones de limpieza y mantenimiento de toda España, cada lunes en tu email.</h1>
+    <p class="lead">Un correo por semana con las licitaciones abiertas de la Plataforma de Contratación del Sector Público, ya ordenadas: nota de 1 a 5 con el motivo, plazo oficial, importe y enlace al expediente. <strong>29 €/mes más IVA, sin permanencia.</strong></p>
     <div class="acciones">
       <a class="boton" href="#lista-espera-0" data-solo-espera>Apuntarme a la lista <span aria-hidden="true">→</span></a><a class="boton" href="#precio" data-solo-pago hidden>Ver precio y suscribirme <span aria-hidden="true">→</span></a>
       <a class="boton sec" href="muestra-informe.html" download="muestra-informe-licitaciones.html">Descargar un informe de muestra</a>
@@ -342,9 +346,24 @@ footer a{color:var(--ambar)}
   </div>
 </section>
 
-<section id="preguntas">
+<section id="gratis">
   <div class="c g">
     <p class="num">/05</p>
+    <div class="cuerpo">
+      <h2>Antes de pagar, prueba lo gratis.</h2>
+      <p class="intro">Tres cosas útiles sin registro ni correo. Si te sirven, ya sabes cómo trabajamos.</p>
+      <ol class="filas">
+        <li><span class="n">A</span><h3><a href="comprobador-procedimiento.html">Comprobador de procedimiento</a></h3><p>Escribe el valor estimado de un contrato y te dice si es menor, armonizado o simplificado, y el plazo mínimo de ofertas.</p></li>
+        <li><span class="n">B</span><h3><a href="buscador-cpv.html">Buscador de códigos CPV</a></h3><p>Encuentra el código de tu actividad para filtrar licitaciones en cualquier buscador.</p></li>
+        <li><span class="n">C</span><h3><a href="guias/index.html">16 guías con fuentes</a></h3><p>Contratos menores, solvencia, plazos, recurso especial. Lo no verificado va marcado.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="c g">
+    <p class="num">/06</p>
     <div class="cuerpo">
       <h2>Lo que conviene saber antes de apuntarte.</h2>
       <div class="faq">
@@ -356,14 +375,14 @@ footer a{color:var(--ambar)}
         <details><summary>¿Y si hay un error en un dato?</summary><p>Cada licitación enlaza al expediente oficial: confirma siempre ahí antes de decidir.</p></details>
         <details><summary>¿Salen personas físicas?</summary><p>No mostramos nombres de autónomos en los informes.</p></details>
       </div>
-      <p class="aviso-n"><a href="preguntas-frecuentes.html">Ver todas las preguntas frecuentes</a>. Para aprender a buscar por tu cuenta: <a href="guias/index.html">guías sobre licitaciones públicas</a> (por ejemplo, <a href="guias/como-participar-en-una-licitacion-siendo-pyme.html">cómo participar siendo pyme</a>, <a href="guias/contratos-menores-limites-y-requisitos.html">contratos menores</a> y <a href="guias/deuc-y-rolece-que-son-y-cuando-se-necesitan.html">DEUC y ROLECE</a>) y <a href="buscador-cpv.html">buscador gratuito de códigos CPV</a>.</p>
+      <p class="aviso-n"><a href="preguntas-frecuentes.html">Ver todas las preguntas frecuentes</a>.</p>
     </div>
   </div>
 </section>
 
 <section id="lista-espera" style="border-bottom:0" data-solo-espera>
   <div class="c g">
-    <p class="num">/06</p>
+    <p class="num">/07</p>
     <div class="cuerpo">
       <div class="espera">
         <div class="tx">
@@ -385,7 +404,7 @@ footer a{color:var(--ambar)}
 </main>
 
 <footer><div class="c">
-  <nav aria-label="Secundaria" style="display:flex;flex-wrap:wrap;gap:6px 24px"><a href="guias/index.html">Guías</a><a href="buscador-cpv.html">Buscador de códigos CPV</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></nav>
+  <nav aria-label="Secundaria" style="display:flex;flex-wrap:wrap;gap:6px 24px"><a href="guias/index.html">Guías</a><a href="comprobador-procedimiento.html">Comprobador de procedimiento</a><a href="buscador-cpv.html">Buscador de códigos CPV</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></nav>
   <p>Informe elaborado con datos abiertos de la Plataforma de Contratación del Sector Público. Servicio independiente, sin relación con ella.</p>
   <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz+negocios@gmail.com">victor.berniz+negocios@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
 </div></footer>
@@ -396,6 +415,6 @@ footer a{color:var(--ambar)}
 <script src="../../comun/lista-espera/waitlist.js" defer></script>
 <script src="../../comun/pagos/pagos-config.js"></script>
 <script src="../../comun/pagos/pagos.js"></script>
-<aside aria-label="Más guías" style="max-width:1280px;margin:0 auto;padding:32px 20px 48px;border-top:1px solid currentColor;font:inherit;font-size:15px;line-height:1.6;color:inherit"><strong>Más guías</strong><ul style="list-style:none;margin:12px 0 0;padding:0"><li><a href="guias/alertas-licitaciones-empresas-de-limpieza-y-construccion.html">Alertas de licitaciones para empresas de limpieza y construcción</a></li><li><a href="guias/baja-de-adjudicacion-y-ofertas-anormalmente-bajas.html">Baja de adjudicación y ofertas anormalmente bajas</a></li><li><a href="guias/como-encontrar-licitaciones-publicas-de-tu-sector.html">Cómo encontrar licitaciones públicas de tu sector | Guía</a></li><li><a href="guias/como-preparar-una-oferta-a-una-licitacion-publica.html">Cómo preparar una oferta a una licitación pública paso a paso</a></li><li><a href="guias/como-recibir-alertas-de-contratos-publicos.html">Cómo recibir alertas de contratos públicos por email</a></li><li><a href="guias/que-es-el-cpv-y-como-elegirlo.html">Qué es el CPV y cómo elegir los códigos de tu actividad</a></li><li><a href="guias/recurso-especial-contratacion-plazos-y-cuando-cabe.html">Recurso especial en materia de contratación: plazos y cuándo cabe</a></li><li><a href="guias/regulacion-armonizada-umbrales-2026-licitaciones.html">Regulación armonizada: umbrales de 2026 y qué cambia para una pyme</a></li><li><a href="guias/solvencia-y-clasificacion-para-pymes.html">Solvencia y clasificación para pymes en licitaciones</a></li><li><a href="guias/subcontratacion-y-pago-a-subcontratistas-licitaciones.html">Subcontratación y pago a subcontratistas en contratos públicos</a></li><li><a href="guias/valor-estimado-presupuesto-base-y-precio.html">Valor estimado, presupuesto base y precio: diferencias</a></li></ul></aside>
+<aside aria-label="Más guías" style="max-width:1280px;margin:0 auto;padding:32px 20px 48px;border-top:1px solid currentColor;font:inherit;font-size:15px;line-height:1.6;color:inherit"><strong>Más guías</strong><ul style="list-style:none;margin:12px 0 0;padding:0"><li><a href="guias/alertas-licitaciones-empresas-de-limpieza-y-construccion.html">Alertas de licitaciones para empresas de limpieza y construcción</a></li><li><a href="guias/baja-de-adjudicacion-y-ofertas-anormalmente-bajas.html">Baja de adjudicación y ofertas anormalmente bajas</a></li><li><a href="guias/como-encontrar-licitaciones-publicas-de-tu-sector.html">Cómo encontrar licitaciones públicas de tu sector | Guía</a></li><li><a href="guias/como-participar-en-una-licitacion-siendo-pyme.html">Cómo licitar siendo pyme o autónomo: guía paso a paso</a></li><li><a href="guias/como-preparar-una-oferta-a-una-licitacion-publica.html">Cómo preparar una oferta a una licitación pública paso a paso</a></li><li><a href="guias/como-recibir-alertas-de-contratos-publicos.html">Cómo recibir alertas de contratos públicos por email</a></li><li><a href="guias/contratos-menores-limites-y-requisitos.html">Contratos menores: límites, requisitos y publicidad</a></li><li><a href="guias/deuc-y-rolece-que-son-y-cuando-se-necesitan.html">DEUC y ROLECE: qué son y cuándo los necesitas</a></li><li><a href="guias/plazo-minimo-presentacion-ofertas-licitacion.html">Plazo mínimo para presentar ofertas en una licitación</a></li><li><a href="guias/procedimiento-abierto-simplificado-requisitos-y-plazos.html">Procedimiento abierto simplificado: requisitos y plazos</a></li><li><a href="guias/que-es-el-cpv-y-como-elegirlo.html">Qué es el CPV y cómo elegir los códigos de tu actividad</a></li><li><a href="guias/recurso-especial-contratacion-plazos-y-cuando-cabe.html">Recurso especial en materia de contratación: plazos y cuándo cabe</a></li><li><a href="guias/regulacion-armonizada-umbrales-2026-licitaciones.html">Regulación armonizada: umbrales de 2026 y qué cambia para una pyme</a></li><li><a href="guias/solvencia-y-clasificacion-para-pymes.html">Solvencia y clasificación para pymes en licitaciones</a></li><li><a href="guias/subcontratacion-y-pago-a-subcontratistas-licitaciones.html">Subcontratación y pago a subcontratistas en contratos públicos</a></li><li><a href="guias/valor-estimado-presupuesto-base-y-precio.html">Valor estimado, presupuesto base y precio: diferencias</a></li></ul></aside>
 </body>
 </html>

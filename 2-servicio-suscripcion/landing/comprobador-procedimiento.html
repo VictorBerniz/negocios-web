@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f2f3f5">
+<title>Comprobador de procedimiento y plazo según el valor estimado</title>
+<meta name="description" content="Escribe el valor estimado y el tipo de contrato: te dice si es contrato menor, armonizado o apto para procedimiento simplificado, y el plazo mínimo de ofertas. Gratis, sin datos.">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<link rel="stylesheet" href="editorial.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Comprobador de procedimiento y plazo según el valor estimado", "inLanguage": "es", "description": "Herramienta gratuita que aplica los umbrales de la Ley 9/2017 de Contratos del Sector Público a un valor estimado. Se calcula en el navegador, sin enviar datos."}</script>
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/comprobador-procedimiento.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Comprobador de procedimiento y plazo según el valor estimado">
+<meta property="og:description" content="Escribe el valor estimado y el tipo de contrato: te dice si es contrato menor, armonizado o apto para procedimiento simplificado, y el plazo mínimo de ofertas. Gratis, sin datos.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/comprobador-procedimiento.html">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cab"><div class="c">
+<a class="marca" href="index.html">Informe semanal de licitaciones</a>
+<nav class="cab-n" aria-label="Principal"><a class="en" href="guias/index.html">Guías</a><a class="en" href="comprobador-procedimiento.html">Comprobador</a><a class="en" href="buscador-cpv.html">Buscador CPV</a><a class="cta" href="index.html#precio">Ver el informe</a></nav>
+</div></header>
+<nav class="migas" aria-label="Migas de pan"><div class="c"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Comprobador de procedimiento</li></ol></div></nav>
+<main id="contenido" tabindex="-1">
+<div class="cabecera-art"><div class="c g"><p class="num">Herramienta</p><div class="tx"><h1>¿Qué procedimiento y qué plazo corresponden a este contrato?</h1><p class="lead">Escribe el valor estimado sin IVA y el tipo de contrato. Aplica los umbrales de la LCSP vigentes en 2026 y te dice si es contrato menor, si es armonizado, si cabe el procedimiento simplificado y cuántos días de plazo mínimo tiene la oferta.</p><p class="meta">Se calcula en tu navegador. No se envía ni se guarda nada. Textos de la ley leídos en el BOE el 10 de diciembre de 2026.</p></div></div></div>
+<div class="art"><div class="c g"><p class="lateral">Gratis, sin registro</p><div class="cuerpo">
+<form class="forma" id="f" novalidate onsubmit="return false">
+<div><label class="et" for="valor">Valor estimado sin IVA, en euros</label><input type="text" id="valor" inputmode="decimal" autocomplete="off" placeholder="Por ejemplo: 62.500" aria-describedby="ayv err"><p class="ay" id="ayv">Incluye prórrogas y modificaciones previstas. Es el valor estimado, no el presupuesto base: <a href="guias/valor-estimado-presupuesto-base-y-precio.html">la diferencia está aquí</a>.</p><p class="er" id="err" role="alert"></p></div>
+<div><label class="et" for="tipo">Tipo de contrato</label><select id="tipo"><option value="servicios">Servicios</option><option value="suministro">Suministro</option><option value="obras">Obras</option><option value="anexoIV">Servicios sociales y otros específicos del anexo IV</option></select></div>
+<div><label class="et" for="organo">Quién adjudica</label><select id="organo"><option value="resto">Comunidad autónoma, ayuntamiento, universidad u otra entidad del sector público</option><option value="age">Administración General del Estado, organismo autónomo o entidad gestora de la Seguridad Social</option></select></div>
+<fieldset><legend>Si es suministro o servicios (opcional)</legend>
+<label class="op"><input type="checkbox" id="intel"><span>El contrato es de carácter intelectual (ingeniería, arquitectura, consultoría)</span></label>
+<label class="op"><input type="checkbox" id="corr"><span>Son compras corrientes de bienes disponibles en el mercado</span></label></fieldset>
+</form>
+<div id="out" role="status" aria-live="polite"><p class="cuenta">Escribe un importe para ver el resultado.</p></div>
+<noscript><p>Esta herramienta necesita JavaScript. Los importes están en la tabla de abajo.</p></noscript>
+
+<h2>Los importes que aplica</h2>
+<table class="tabla"><caption>Umbrales de la LCSP usados por el comprobador</caption><thead><tr><th scope="col">Qué se comprueba</th><th scope="col">Obras</th><th scope="col">Suministro y servicios</th><th scope="col">Artículo</th></tr></thead><tbody>
+<tr><th scope="row">Contrato menor</th><td data-e="Obras">Inferior a 40.000 €</td><td data-e="Suministro y servicios">Inferior a 15.000 €</td><td data-e="Artículo">118.1</td></tr>
+<tr><th scope="row">Procedimiento abierto simplificado</th><td data-e="Obras">Hasta 2.000.000 €</td><td data-e="Suministro y servicios">Inferior a 140.000 €</td><td data-e="Artículo">159.1.a</td></tr>
+<tr><th scope="row">Simplificado abreviado</th><td data-e="Obras">Inferior a 80.000 €</td><td data-e="Suministro y servicios">Inferior a 60.000 €, salvo prestaciones intelectuales</td><td data-e="Artículo">159.6</td></tr>
+<tr><th scope="row">Recurso especial</th><td data-e="Obras">Superior a 3.000.000 €</td><td data-e="Suministro y servicios">Superior a 100.000 €</td><td data-e="Artículo">44.1.a</td></tr>
+<tr><th scope="row">Regulación armonizada</th><td data-e="Obras">5.404.000 € o más</td><td data-e="Suministro y servicios">140.000 € o más (Estado), 216.000 € o más (resto); servicios del anexo IV: 750.000 € o más</td><td data-e="Artículo">20, 21 y 22</td></tr>
+</tbody></table>
+<div class="dato"><p><span class="sup">Límites</span>Es una orientación, no una resolución. No comprueba los criterios de adjudicación (el simplificado exige que los criterios de juicio de valor pesen como máximo el 25 % del total, o el 45 % en prestaciones intelectuales, art. 159.1.b), ni la urgencia (art. 119 reduce a la mitad muchos plazos), ni los contratos de entidades que no son Administración Pública, ni los procedimientos restringido o negociado. <span class="sup">No verificado</span>Los plazos de los pliegos concretos pueden ser mayores que el mínimo legal: manda el anuncio de la licitación.</p></div>
+<h2>Cómo se cuentan los días</h2>
+<p>Los plazos por días de la ley son naturales salvo que se diga expresamente que son hábiles, y si el último día es inhábil pasa al primer día hábil siguiente (disposición adicional duodécima). Por eso en el simplificado abreviado los 10 días son hábiles y en el resto naturales.</p>
+<div class="fuentes"><h2>Fuentes consultadas el 10 de diciembre de 2026</h2><ol><li><a href="https://www.boe.es/eli/es/l/2017/11/08/9" rel="noopener">Ley 9/2017 de Contratos del Sector Público, texto consolidado (BOE): arts. 20, 21, 22, 44, 118, 156 y 159 y disposición adicional duodécima</a></li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2025-26605" rel="noopener">Orden HAC/1517/2025 (BOE), que actualiza los umbrales armonizados desde el 1 de enero de 2026</a></li></ol></div>
+</div></div></div>
+<div class="banda"><div class="c g"><div class="tx"><h2>Ya sabes qué procedimiento es. ¿Y encontrar los contratos?</h2><p>El informe semanal reúne cada lunes por email las licitaciones abiertas de limpieza y mantenimiento en toda España, con nota de encaje, plazo, importe y enlace al expediente oficial. Es un servicio automático: lee datos públicos, no presenta ofertas ni asesora.</p><a class="boton" href="index.html#precio">Ver el informe y su precio</a></div></div></div>
+<div class="siguen"><div class="c g"><div class="tx"><h2>Guías relacionadas</h2><ul><li><a href="guias/procedimiento-abierto-simplificado-requisitos-y-plazos.html">Procedimiento abierto simplificado: requisitos, plazos y cómo presentarse</a></li><li><a href="guias/plazo-minimo-presentacion-ofertas-licitacion.html">Plazo mínimo para presentar ofertas en una licitación pública</a></li><li><a href="guias/contratos-menores-limites-y-requisitos.html">Contratos menores: límites, requisitos y publicidad</a></li><li><a href="guias/regulacion-armonizada-umbrales-2026-licitaciones.html">Regulación armonizada: umbrales de 2026</a></li><li><a href="guias/recurso-especial-contratacion-plazos-y-cuando-cabe.html">Recurso especial en materia de contratación</a></li></ul></div></div></div>
+</main>
+<footer><div class="c">
+<nav aria-label="Secundaria"><a href="index.html">Informe semanal</a><a href="guias/index.html">Guías</a><a href="comprobador-procedimiento.html">Comprobador</a><a href="buscador-cpv.html">Buscador de códigos CPV</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></nav>
+<p>Informe elaborado con datos abiertos de la Plataforma de Contratación del Sector Público. Servicio independiente, sin relación con ella. No es asesoría jurídica ni presentamos ofertas por el cliente.</p>
+<p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz+negocios@gmail.com">victor.berniz+negocios@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+</div></footer>
+<script src="comprobador.js"></script>
+<script>
+(function(){
+var C=window.Comprobador,$=function(i){return document.getElementById(i)};
+var f=$('f'),out=$('out'),err=$('err');
+function fila(t,ok,d,b){return '<div class="fila"><div><b>'+t+'</b><span class="d">'+d+(b?' <span class="mono">('+b+')</span>':'')+'</span></div><div class="sn'+(ok?' si':'')+'">'+(ok?'Sí':'No')+'</div></div>';}
+function pinta(){
+  var txt=$('valor').value;err.textContent='';
+  if(txt.trim()===''){out.innerHTML='<p class="cuenta">Escribe un importe para ver el resultado.</p>';return;}
+  var v=C.leerImporte(txt);
+  if(v===null||v<=0){err.textContent='No entiendo ese importe. Escribe solo números, por ejemplo 62.500 o 62500,50.';out.innerHTML='';return;}
+  var tipo=$('tipo').value,obras=tipo==='obras';
+  var intel=$('intel').checked&&!obras,corr=$('corr').checked&&!obras;
+  var r=C.evaluar({tipo:tipo,organo:$('organo').value,valor:v,intelectual:intel,compraCorriente:corr});
+  var h='<div class="rsm"><h3>Con '+C.euros(v)+' sin IVA</h3>';
+  h+=fila('Contrato menor',r.menor,r.menor?'Inferior al límite de '+(obras?'40.000 €':'15.000 €')+'. Se puede adjudicar sin licitación abierta.':'Alcanza el límite de '+(obras?'40.000 €':'15.000 €')+' (tiene que ser inferior). Hace falta un procedimiento de licitación.','art. 118.1');
+  h+=fila('Regulación armonizada',r.armonizado,r.armonizado?'Alcanza el umbral de '+C.euros(r.umbralArmonizado)+'. Se publica también en el Diario Oficial de la UE.':'Por debajo del umbral de '+C.euros(r.umbralArmonizado)+'.','arts. 20 a 22');
+  if(!r.menor){
+    h+=fila('Cabe el procedimiento abierto simplificado',r.simplificado,r.simplificado?'Por importe sí. Falta que los pliegos limiten los criterios de juicio de valor al 25 % (45 % en intelectuales).':'Supera el límite de '+(obras?'2.000.000 €':'140.000 €')+'.','art. 159.1');
+    h+=fila('Cabe el simplificado abreviado',r.superSimplificado,r.superSimplificado?'Por importe sí. Sin acreditar solvencia y con criterios solo de fórmula.':(!obras&&intel&&v<60000?'Las prestaciones intelectuales quedan excluidas.':'Supera el límite de '+(obras?'80.000 €':'60.000 €')+'.'),'art. 159.6');
+  }
+  h+=fila('Cabe recurso especial',r.recurso,r.recurso?'Supera '+(obras?'3.000.000 €':'100.000 €')+'. Los anuncios, pliegos y adjudicación se pueden recurrir por esa vía.':'No supera '+(obras?'3.000.000 €':'100.000 €')+'. Se recurre por la vía general.','art. 44.1.a');
+  if(r.plazos.length){
+    h+='<h3>Plazo mínimo para presentar ofertas, según el procedimiento que use el órgano</h3>';
+    r.plazos.forEach(function(p){h+='<div class="fila"><div><b>'+p.proc+'</b><span class="d">'+p.base+'</span></div><div class="sn si" style="text-transform:none">'+p.plazo.split(';')[0].split(' (')[0].replace(', contados desde el envío del anuncio a la Oficina de Publicaciones de la UE','')+'</div></div>';});
+    if(r.armonizado)h+='<div class="fila"><div><b>Cómputo</b><span class="d">Los 35 días se cuentan desde el envío del anuncio a la UE, no desde que aparece en la Plataforma. Reducible en los casos del art. 156.3.</span></div><div class="sn"></div></div>';
+  }
+  out.innerHTML=h+'</div>'+
+   '<div class="banda" style="border:1px solid var(--tinta);padding:24px;margin:0 0 24px"><h2 style="margin:0 0 12px;font-size:1.3rem">Las licitaciones de limpieza y mantenimiento, cada lunes</h2><p style="margin:0 0 16px">Con nota de encaje, plazo oficial e importe, para no buscar una a una.</p><a class="boton" href="index.html#precio">Ver el informe y su precio</a></div>';
+}
+f.addEventListener('input',pinta);f.addEventListener('change',pinta);
+$('tipo').addEventListener('change',function(){var o=$('tipo').value==='obras';$('intel').disabled=o;$('corr').disabled=o;if(o){$('intel').checked=false;$('corr').checked=false;}});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3eee1"><meta name="color-scheme" content="light"><link rel="icon" href="data:,">
+<title>Calculadora de CAE: kWh de ahorro por actuación | Vigía CAE</title><meta name="description" content="Calcula cuántos CAE (kWh) da una bomba de calor o un cambio de ventanas con la fórmula de las fichas oficiales RES060, RES060_FM y RES070. Gratis, sin datos.">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/newsreader-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<link rel="stylesheet" href="vigia.css">
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de CAE: kWh de ahorro por actuación | Vigía CAE">
+<meta property="og:description" content="Calcula cuántos CAE (kWh) da una bomba de calor o un cambio de ventanas con la fórmula de las fichas oficiales RES060, RES060_FM y RES070. Gratis, sin datos.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Calculadora de CAE: cuántos kWh ahorra tu actuación","description":"Calcula cuántos CAE (kWh) da una bomba de calor o un cambio de ventanas con la fórmula de las fichas oficiales RES060, RES060_FM y RES070. Gratis, sin datos.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html","url":"https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html"}]}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="cab"><div class="wrap"><a class="logo" href="index.html" translate="no">Vigía <em>CAE</em></a></div>
+<div class="wrap"><nav aria-label="Principal"><a href="index.html#recibes">Qué recibes</a><a href="index.html#muestra">Muestra</a><a href="articulos/">Artículos</a><a class="n-opc" href="calculadora-cae.html" aria-current="page">Calculadora</a><a class="nav-cta" href="index.html#planes">Planes</a></nav></div></header>
+<main id="contenido">
+<div class="art-cab"><div class="wrap">
+<nav class="migas" aria-label="Ruta de navegación"><a href="index.html">Vigía CAE</a><span aria-hidden="true">/</span><span aria-current="page">Calculadora</span></nav>
+<h1>Calculadora de CAE: cuántos kWh ahorra tu actuación</h1>
+<div class="sello-fila"><span class="sello-caja"><span>Fórmulas comprobadas el 10 de diciembre de 2026</span></span></div>
+</div></div>
+<div class="art-cuerpo sin-indice">
+<article class="art-txt">
+<p class="destacado">Un CAE equivale a 1 kWh de ahorro de energía final. Esta calculadora aplica, con tus datos, la fórmula que publica el MITECO en la ficha de cada actuación. Todo se calcula en tu navegador: no guardamos nada ni te pedimos el correo.</p>
+
+<form class="calc" id="calc" novalidate>
+<fieldset class="calc-ficha">
+<legend>1. Elige la ficha</legend>
+<label><input type="radio" name="ficha" value="res060" checked> <span><strong>RES060</strong> Caldera de combustión por bomba de calor eléctrica</span></label>
+<label><input type="radio" name="ficha" value="res060fm"> <span><strong>RES060_FM</strong> Lo mismo, con factor multiplicador</span></label>
+<label><input type="radio" name="ficha" value="res070"> <span><strong>RES070</strong> Renovación de ventanas en viviendas</span></label>
+</fieldset>
+
+<fieldset class="calc-datos" id="bloque-bdc">
+<legend>2. Tus datos</legend>
+<div class="calc-fila" id="fila-tipo" hidden>
+<label for="tipo">Tipo de edificio (factor multiplicador)</label>
+<select id="tipo"><option value="">Elige uno</option><option value="unifamiliar">Edificio unifamiliar: multiplica por 2</option><option value="individual">Piso o edificio con sistema individual: por 2,5</option><option value="centralizado">Edificio con sistema centralizado: por 3</option></select>
+</div>
+<div class="calc-fila"><label for="dcal">Demanda de calefacción (kWh/m2 y año)</label><input id="dcal" inputmode="decimal" autocomplete="off"><small>Del certificado de eficiencia energética previo a la obra (en la ficha FM, del anexo IV de esa ficha).</small></div>
+<div class="calc-fila"><label for="s">Superficie útil habitable (m2)</label><input id="s" inputmode="decimal" autocomplete="off"></div>
+<div class="calc-fila"><label for="dacs">Demanda de agua caliente (kWh/año)</label><input id="dacs" inputmode="decimal" autocomplete="off"><small>Déjala vacía si la bomba solo hace calefacción.</small></div>
+<div class="calc-fila"><label for="ni">Rendimiento de la caldera sustituida</label><input id="ni" inputmode="decimal" autocomplete="off" value="0,92"><small id="ni-ayuda">La ficha RES060 indica 0,92 sobre PCS, o el valor de la última inspección. En la ficha FM se toma de su anexo II según el combustible.</small></div>
+<div class="calc-fila"><label for="scop">SCOP de la bomba en calefacción</label><input id="scop" inputmode="decimal" autocomplete="off"><small>Dato del fabricante a la temperatura de impulsión de la instalación (anexo I de la ficha FM; anexos III y IV de RES060).</small></div>
+<div class="calc-fila"><label for="scopdhw">SCOP de la bomba en agua caliente</label><input id="scopdhw" inputmode="decimal" autocomplete="off"><small>Solo si indicas demanda de agua caliente.</small></div>
+<div class="calc-fila" id="fila-fp"><label for="fp">Factor de ponderación</label><input id="fp" inputmode="decimal" autocomplete="off" value="1"><small>La ficha RES060 indica 1. Ajusta la demanda estimada al consumo real.</small></div>
+</fieldset>
+
+<fieldset class="calc-datos" id="bloque-ven" hidden>
+<legend>2. Tus datos</legend>
+<div class="calc-fila"><label for="zona">Zona climática (CTE DB HE, anejo B)</label>
+<select id="zona"><option value="">Elige una</option></select><small>Letra de invierno y número de verano. Se obtiene por provincia y altitud. Esta ficha no cubre Canarias (ahí es la RES071).</small></div>
+<div class="calc-fila"><label for="fp2">Factor de ponderación</label><input id="fp2" inputmode="decimal" autocomplete="off" value="1"><small>Suposición nuestra: la ficha no da un valor fijo, así que ponemos 1.</small></div>
+<div class="calc-tabla" role="group" aria-label="Ventanas sustituidas">
+<div class="calc-cab" aria-hidden="true"><span>Ventana</span><span>U antes (W/m2K)</span><span>U nueva (W/m2K)</span><span>Superficie (m2)</span></div>
+<div id="filas-ven"></div>
+<button type="button" class="btn sec" id="mas-ven">Añadir otra ventana <span aria-hidden="true">+</span></button>
+</div>
+</fieldset>
+
+<div class="calc-acc"><button type="submit" class="btn">Calcular CAE <span aria-hidden="true">→</span></button><button type="reset" class="btn sec" id="borrar">Borrar</button></div>
+</form>
+
+<div class="calc-res" id="res" tabindex="-1" aria-live="polite" role="region" aria-label="Resultado"></div>
+
+<h2>De dónde sale cada dato</h2>
+<ul>
+<li><strong>Fórmula de RES060</strong> (versión 1.2): ahorro anual = Fp × [(Dcal × S) × (1/ηi − 1/SCOP) + Dacs × (1/ηi − 1/SCOPdhw)]. Fuente: <a href="https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/CAE/catalogo-vigente/fichas-autocompletables/residencial/RES060%20v1.2.pdf" rel="noopener">ficha RES060 del MITECO</a>.</li>
+<li><strong>RES060_FM</strong> (versión 1.0): la misma estructura, sin Fp y multiplicada por fM, que vale 2 en unifamiliar, 2,5 en piso o sistema individual y 3 en sistema centralizado. Fuente: <a href="https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/CAE/catalogo-vigente/fichas-autocompletables/residencial/RES060_FM%20V1.0.pdf" rel="noopener">ficha RES060_FM del MITECO</a>. El multiplicador tiene cupo y plazos: lee <a href="articulos/02-multiplicador-bomba-de-calor-cae-coeficientes-cupo-plazos.html">el artículo sobre el multiplicador</a>.</li>
+<li><strong>RES070</strong> (versión 1.1): ahorro anual = Fp × suma de (Uhi − Uhf) × S × G por ventana. G sale de la tabla del anexo II según la zona climática. Fuentes: <a href="https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/CAE/catalogo-vigente/fichas-autocompletables/residencial/Ficha%20RES070.pdf" rel="noopener">ficha RES070</a> y <a href="https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/Eficiencia/CAE/catalogo-vigente/fichas-autocompletables/residencial/Ficha%20RES070_Anexo%20II.pdf" rel="noopener">su anexo II</a>.</li>
+<li><strong>1 CAE = 1 kWh</strong> y los CAE no tienen decimales (artículo 8.2 del Real Decreto 36/2023, <a class="mono" href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-2027" rel="noopener">BOE-A-2023-2027</a>).</li>
+</ul>
+
+<h2>Qué supone la calculadora y qué no hace</h2>
+<ul>
+<li>Suposición nuestra: redondeamos hacia abajo al kWh entero. La norma dice que no hay decimales, pero no hemos comprobado cómo se redondea en la emisión.</li>
+<li>Es una estimación con tus datos. El ahorro que se certifica lo calcula la ficha con datos documentados y lo valida un verificador acreditado. Fecha de comprobación de las tres fichas: 10 de diciembre de 2026. Si una ficha cambia, el resultado puede cambiar.</li>
+<li>No comprueba requisitos de la ficha (ámbito, potencia, antigüedad de la caldera, 25 % de envolvente en ventanas, documentación, factura posterior a una fecha). Mira la ficha entera antes de planificar.</li>
+<li>No calcula la demanda de agua caliente ni el SCOP: tómalos de los anexos de la ficha. En la ficha FM la demanda de calefacción se toma de su anexo IV.</li>
+<li>No pone precio. No hay precio oficial de un CAE: mira <a href="articulos/19-precio-cae-que-publica-el-estado-y-que-dicen-los-blogs.html">qué publica el Estado</a> y quién compra: <a href="articulos/20-quien-compra-cae-sujetos-obligados-delegados-como-encontrarlos.html">sujetos obligados y delegados</a>.</li>
+<li>Las demás fichas del catálogo (más de 140) no están en esta herramienta. Para elegir ficha, mira el <a href="articulos/17-catalogo-fichas-cae-por-sector-cual-elegir.html">catálogo por sector</a>.</li>
+</ul>
+
+<div class="cta-art"><p>Las fichas cambian por resolución y el periodo transitorio dura pocos meses. Vigía CAE te escribe cuando el BOE o el MITECO publican un cambio, con el enlace a la fuente.</p><a class="btn" href="index.html#planes">Ver los planes <span aria-hidden="true">→</span></a></div>
+<p class="aviso">Información de carácter general, no es asesoramiento jurídico, fiscal ni técnico. Solo el texto publicado en el BOE tiene carácter oficial. Vigía CAE no tiene relación con el MITECO, el IDAE ni la ENAC.</p>
+</article>
+</div>
+</main>
+<footer class="pie"><div class="wrap"><div class="f-logo"><a class="logo" href="index.html" translate="no">Vigía <em>CAE</em></a></div>
+<div class="f-info"><p>Alertas sobre certificados de ahorro energético con fuente oficial.</p>
+<p><strong>Vigía CAE</strong>. Titular: Victor Berniz Mansilla. Contacto: victor.berniz+negocios@gmail.com. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+<nav aria-label="Pie"><a href="articulos/">Artículos</a><a href="glosario-cae.html">Glosario CAE</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a><a href="index.html#planes">Planes</a></nav></div></div></footer>
+<script src="calculadora-cae.js"></script>
+<script src="calculadora-cae-ui.js"></script>
+</body></html>
