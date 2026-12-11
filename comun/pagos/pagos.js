@@ -40,6 +40,8 @@
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined" && typeof document !== "undefined") {
     var run = function () { window.PAGOS_ACTIVO = aplica(document, window.PAGOS || {}); };
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
+    // Se aplica ya (el script va al final del body, antes del primer pintado: sin saltos de diseño) y otra vez al terminar de cargar.
+    run();
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
   }
 })();
