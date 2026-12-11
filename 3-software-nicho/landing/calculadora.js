@@ -59,7 +59,17 @@
     return "﻿" + l.join("\r\n") + "\r\n";
   }
 
-  var api = { TIPO_DEMORA: TIPO_DEMORA, COMPENSACION: COMPENSACION, cuotas: cuotas, demora: demora, sumaMeses: sumaMeses, euros: euros, fechaES: fechaES, iso: iso, csvCuotas: csvCuotas };
+  /* Lee un número como lo escribe una persona en España: "1.500" son mil quinientos, "1.500,25" también y "10.40" es diez con cuarenta.
+     Devuelve NaN si no es un número. */
+  function num(s) {
+    s = String(s == null ? "" : s).replace(/\s|€|%/g, "");
+    if (s.indexOf(",") >= 0) s = s.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
+    var v = parseFloat(s);
+    return isFinite(v) && /^-?[0-9.]+$/.test(s) ? v : NaN;
+  }
+
+  var api = { num: num, TIPO_DEMORA: TIPO_DEMORA, COMPENSACION: COMPENSACION, cuotas: cuotas, demora: demora, sumaMeses: sumaMeses, euros: euros, fechaES: fechaES, iso: iso, csvCuotas: csvCuotas };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined") window.CALC = api;
 })();

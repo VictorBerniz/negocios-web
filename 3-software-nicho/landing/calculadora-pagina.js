@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var K = window.CALC, $ = function (i) { return document.getElementById(i); }, ultimas = null;
-  function num(s) { s = String(s).replace(/\s|€|%/g, ""); if (s.indexOf(",") >= 0) s = s.replace(/\./g, "").replace(",", "."); var v = parseFloat(s); return isFinite(v) && /^-?[0-9.]+$/.test(s) ? v : NaN; }
+  var num = K.num;
   function fecha(v) { var r = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ""); return r ? new Date(Date.UTC(+r[1], +r[2] - 1, +r[3])) : null; }
   function hoy() { var d = new Date(); return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); }
   function e(n) { return K.euros(n) + " €"; }
