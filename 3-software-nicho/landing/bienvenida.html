@@ -4,9 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f5f9f7">
 <title>Pago recibido | Pagaplazo</title>
 <link rel="icon" href="icono/favicon.svg" type="image/svg+xml"><link rel="icon" href="icono/favicon-32.png" type="image/png" sizes="32x32"><link rel="shortcut icon" href="icono/favicon.ico"><link rel="apple-touch-icon" href="icono/apple-touch-icon.png">
 <link rel="stylesheet" href="../../comun/fonts/fonts.css">
@@ -29,31 +27,27 @@ a{color:var(--acento);text-underline-offset:3px}
 </style>
 </head>
 <body>
-<main aria-live="polite">
-  <p class="k" translate="no">Pagaplazo</p>
+<main>
+  <p class="k">Pagaplazo</p>
   <h1 id="t">Comprobando tu pago…</h1>
   <div id="c"></div>
 </main>
-<script src="acceso.js"></script>
 <script>
 (function(){
   "use strict";
-  var A=window.PP_ACCESO, q=new URLSearchParams(location.search), k=q.get('k')||'';
+  var q=new URLSearchParams(location.search), ses=q.get('session_id')||'';
   var t=document.getElementById('t'), c=document.getElementById('c');
-  function ko(txt){
-    t.textContent='No hemos podido abrir la herramienta';
-    c.innerHTML='<p class="err"></p><p>Esta página se abre sola justo después de pagar en Stripe y su dirección lleva tu clave. Si ya has pagado y has perdido la dirección, escribe desde el correo del pago al contacto de las <a href="preguntas-frecuentes.html">preguntas frecuentes</a>.</p><p><a href="index.html#precio">Ver el precio</a></p>';
-    c.querySelector('.err').textContent=txt;
-  }
-  if(!window.crypto||!crypto.subtle){ko('Este navegador no puede abrir la herramienta. Prueba con una versión actual de Chrome, Safari, Firefox o Edge.');return}
-  A.abre(k,A.carga).then(function(){
-    try{localStorage.setItem(A.ALM,k)}catch(e){}
+  if(/^cs_(live|test)_[A-Za-z0-9]{20,}$/.test(ses)){
+    try{localStorage.setItem('pp_licencia',JSON.stringify({sesion:ses,ts:Date.now()}))}catch(e){}
     t.textContent='Pago recibido. Gracias.';
     c.innerHTML='<p>Tu acceso a la herramienta está activo en este navegador. Stripe te envía el recibo por correo.</p>'
       +'<ol><li>Pulsa el botón y sube el CSV de tus facturas pendientes (o pégalo desde Excel).</li><li>Revisa los intereses, copia la carta que toca a cada deudor y descarga el calendario.</li><li>Guarda esta página en favoritos, o copia su dirección. Con ella recuperas el acceso en cualquier dispositivo.</li></ol>'
       +'<a class="btn" href="index.html#herramienta">Abrir la herramienta</a>'
-      +'<p class="nota">Tus facturas no salen de tu ordenador: el cálculo se hace en el navegador. No compartas la dirección de esta página: contiene tu clave de acceso. Los textos son borradores que debes revisar tú; no es asesoría jurídica.</p>';
-  },function(){ko(k?'La clave de esta dirección no abre la herramienta. Comprueba que has copiado la dirección entera.':'Falta la clave de acceso en la dirección.')});
+      +'<p class="nota">Tus facturas no salen de tu ordenador: el cálculo se hace en el navegador. No compartas la dirección de esta página: es tu acceso. Los textos son borradores que debes revisar tú; no es asesoría jurídica.</p>';
+  }else{
+    t.textContent='No hemos podido comprobar el pago';
+    c.innerHTML='<p class="err">Esta página se abre sola justo después de pagar en Stripe. Si has llegado aquí por otro camino, no hay nada que hacer.</p><p><a href="index.html#precio">Ver el precio</a></p>';
+  }
 })();
 </script>
 </body>
