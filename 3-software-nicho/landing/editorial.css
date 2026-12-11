@@ -9,6 +9,7 @@ a{color:var(--acento-osc);text-underline-offset:3px;text-decoration-thickness:1p
 a:hover{color:var(--tinta)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
 main:focus{outline:none}
+[id]{scroll-margin-top:84px}
 .contenedor{width:100%;max-width:1280px;margin:0 auto;padding:0 32px}
 h1,h2,h3{color:var(--tinta);margin:0 0 .5em;text-wrap:balance}
 h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1;letter-spacing:-.045em;font-weight:600}

@@ -23,8 +23,8 @@
     n++;
     var d = doc.createElement("div"); d.className = "fila-p";
     d.innerHTML = '<span class="num" aria-hidden="true"></span>' +
-      '<label class="sr" for="s' + n + '">Sexo de la persona</label><select id="s' + n + '"><option value="">Sexo</option><option value="M">Mujer</option><option value="H">Hombre</option></select>' +
-      '<label class="sr" for="e' + n + '">Retribución total anual bruta en euros</label><input id="e' + n + '" type="text" inputmode="decimal" autocomplete="off" placeholder="Euros brutos al año">' +
+      '<label class="sr" for="s' + n + '">Sexo de la persona</label><select id="s' + n + '" name="sexo-' + n + '" autocomplete="off"><option value="">Sexo</option><option value="M">Mujer</option><option value="H">Hombre</option></select>' +
+      '<label class="sr" for="e' + n + '">Retribución total anual bruta en euros</label><input id="e' + n + '" name="retribucion-' + n + '" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="Ej.: 24.000…">' +
       '<button type="button" class="quita" aria-label="Quitar esta persona">Quitar</button>';
     if (sexo) d.querySelector("select").value = sexo;
     if (sal) d.querySelector("input").value = sal;

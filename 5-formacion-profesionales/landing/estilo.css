@@ -9,7 +9,7 @@
   --m:clamp(20px,4vw,56px);
 }
 *{box-sizing:border-box}
-html{scroll-padding-top:84px;-webkit-text-size-adjust:100%;color-scheme:light}
+html{scroll-padding-top:84px;scroll-padding-bottom:88px;-webkit-text-size-adjust:100%;color-scheme:light}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;font-family:var(--f-t);color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.0625rem;-webkit-tap-highlight-color:transparent}
 h1,h2,h3{font-family:var(--f-h);font-weight:300;letter-spacing:-.02em;margin:0;text-wrap:balance}

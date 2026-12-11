@@ -91,6 +91,7 @@ footer{padding:40px 0 56px;font-size:.9rem;background:var(--tinta);color:#cfcdc5
 footer .c{display:grid;gap:10px}
 footer p{max-width:70em;margin:0}
 footer a{color:var(--ambar)}
+footer nav a{display:inline-block;padding:7px 0}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:6px}
 @media(max-width:1000px){
  .cabecera-art .num,.cabecera-art .tx,.art .cuerpo,.art .lateral,.banda .tx,.siguen .tx{grid-column:1 / -1}

@@ -1,0 +1,23 @@
+PLANTILLA GRATUITA DE PAGAPLAZO. BUROFAX DE REQUERIMIENTO DE PAGO.
+Borrador sin revisar por un abogado. Sustituye cada [HUECO] y revisa las cifras. Pide en la oficina de Correos el servicio con certificación de contenido y acuse de recibo, y comprueba precio y condiciones: no los hemos verificado.
+Úsalo solo entre empresas y profesionales.
+----------------------------------------------------------------
+REQUERIMIENTO DE PAGO
+
+[LUGAR] a [FECHA]
+
+De: [TU EMPRESA O NOMBRE], con NIF [NIF] y domicilio en [DIRECCIÓN].
+A: [CLIENTE], con NIF [NIF DEL CLIENTE] y domicilio en [DIRECCIÓN DEL CLIENTE].
+
+[TU EMPRESA O NOMBRE] le requiere el pago de [TOTAL] euros, correspondientes a:
+- Factura [NÚMERO], de [IMPORTE] euros, con vencimiento el [FECHA DE VENCIMIENTO].
+- Interés de demora devengado hasta hoy: [INTERÉS] euros (Ley 3/2004, artículos 5 y 7).
+- Costes de cobro: 40,00 euros (Ley 3/2004, artículo 8).
+
+Se concede el plazo de diez días naturales desde la recepción de este requerimiento para abonar la cantidad indicada en la cuenta [IBAN]. Transcurrido ese plazo sin pago, se reclamará judicialmente, con los intereses que se devenguen y los costes de cobro acreditados.
+
+Este escrito constituye una reclamación extrajudicial de la deuda.
+
+[FIRMA]
+----------------------------------------------------------------
+Antes de enviar: guarda una copia del texto, el resguardo y el acuse de recibo.

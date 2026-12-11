@@ -1,0 +1,29 @@
+PLANTILLA GRATUITA DE PAGAPLAZO. SEGUNDA RECLAMACIÓN DE PAGO.
+Borrador sin revisar por un abogado. Sustituye cada [HUECO], revisa las cifras y no la envíes tal cual.
+Úsala solo entre empresas y profesionales: la Ley 3/2004 no se aplica si el cliente es un consumidor.
+
+Cálculo previo (rellénalo antes de escribir la carta):
+- Principal: [IMPORTE] euros, factura [NÚMERO], vencida el [FECHA DE VENCIMIENTO]
+- Días de retraso hasta hoy: [DÍAS]
+- Interés de demora: principal x [TIPO] % x días / 365 = [INTERÉS] euros
+- Costes de cobro (artículo 8): 40,00 euros
+- Total a fecha de hoy: [TOTAL] euros
+----------------------------------------------------------------
+Asunto: Segunda reclamación de pago de la factura [NÚMERO]
+
+Hola, [NOMBRE DEL CLIENTE]:
+
+El [FECHA DEL PRIMER AVISO] te recordamos que la factura [NÚMERO], de [IMPORTE] €, venció el [FECHA DE VENCIMIENTO]. No hemos recibido el pago ni una respuesta.
+
+A fecha de hoy debes: principal [IMPORTE] €, interés de demora [INTERÉS] € y 40,00 € de costes de cobro (artículos 7 y 8 de la Ley 3/2004), en total [TOTAL] €.
+
+Si no recibimos el pago antes del [FECHA LÍMITE], enviaremos un requerimiento formal por burofax y reclamaremos además los costes de cobro que superen los 40 euros y los intereses que se sigan devengando.
+
+Puedes pagar por transferencia a [IBAN]. Si ya has pagado, envíanos el justificante.
+
+Un saludo,
+[TU NOMBRE O EMPRESA]
+[TELÉFONO O CORREO]
+----------------------------------------------------------------
+Antes de enviar: confirma que la factura está vencida según el contrato o, a falta de pacto, a los 30 días de la recepción. Guarda este texto y el justificante de envío.
+Más información: guías de Pagaplazo sobre costes de cobro y reclamación de facturas.
