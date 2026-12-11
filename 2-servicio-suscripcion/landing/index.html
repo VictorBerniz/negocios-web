@@ -63,7 +63,8 @@ main:focus{outline:none}
 .hero h1{margin:0 0 28px;text-wrap:pretty}
 .lead{font-size:1.2rem;max-width:34em;color:var(--suave)}
 .lead strong{color:var(--tinta);font-weight:600}
-.acciones{display:grid;grid-template-columns:auto auto;justify-content:start;gap:10px;margin:36px 0 0}
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin:36px 0 0}
+.acciones .ver{font-weight:600;padding:12px 0}
 .obj{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--linea);max-width:34em}
 .obj li{padding:10px 0;border-bottom:1px solid var(--linea);font-size:.95rem;color:var(--suave)}
 .obj b{color:var(--tinta);font-weight:600}
@@ -200,7 +201,8 @@ footer nav a{display:inline-block;padding:7px 0}
   .cab-n a{padding:0 16px;min-height:56px}
   .marca{font-size:1rem}
   .mx{display:none}
-  .acciones{grid-template-columns:1fr}
+  .acciones{display:grid;grid-template-columns:1fr;gap:6px}
+  .cab-n a.cta{display:none}
   .boton{width:100%}
   .estado{grid-template-columns:1fr;row-gap:8px}
   .estado span+span{padding-left:0;border-left:0}
@@ -258,11 +260,12 @@ footer nav a{display:inline-block;padding:7px 0}
     <p class="lead">Un correo por semana con hasta 10 licitaciones abiertas de la Plataforma de Contratación del Sector Público, las de mejor encaje y ya ordenadas: nota de 1 a 5 con el motivo, plazo oficial, importe y enlace al expediente. <strong>29&nbsp;€/mes más IVA, sin permanencia.</strong></p>
     <div class="acciones">
       <a class="boton" href="#lista-espera-0" data-solo-espera>Apuntarme a la lista <span aria-hidden="true">→</span></a><a class="boton" href="#precio" data-solo-pago hidden>Ver precio y suscribirme <span aria-hidden="true">→</span></a>
-      <a class="boton sec" href="muestra-informe.html" download="muestra-informe-licitaciones.html">Ver un informe real, sin dar el correo</a>
+      <a class="ver" href="muestra-informe.html" download="muestra-informe-licitaciones.html">Ver un informe real, sin dar el correo</a>
     </div>
     <ul class="obj" aria-label="Dudas habituales">
       <li><b>¿Y si no me sirve?</b> Cancelas cuando quieras, sin permanencia.</li>
       <li><b>¿Es personalizado?</b> No: limpieza y mantenimiento, toda España. Mira el informe antes de pagar.</li>
+      <li><b>¿Lo usa ya alguien?</b> Todavía no: es un servicio nuevo y no hay opiniones que enseñar. Por eso el informe de muestra es real y se ve antes de pagar.</li>
       <li><b>¿Datos fiables?</b> Salen del fichero oficial y cada fila enlaza a su expediente.</li>
     </ul>
   </div>

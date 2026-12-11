@@ -15,7 +15,7 @@
   }
 
   function parseCSV(texto) {
-    texto = limpia(texto).replace(/\r\n?/g, "\n");
+    texto = limpia(texto).replace(/\r\n?/g, "\n").replace(/^\s*sep=.\n/i, "");
     var primera = texto.split("\n")[0] || "";
     var sep = detectaSep(primera), filas = [], fila = [], cel = "", q = false, i, ch;
     for (i = 0; i < texto.length; i++) {
@@ -47,31 +47,28 @@
     return m;
   }
 
+  /* Acepta 1.234,56 / 1,234.56 / 1234.56 / 1234,5 / 1.234 (miles) / 12,50 EUR. Cualquier otra forma ("1.234.56", "1.5.") es NaN. */
+  var MAX_IMPORTE = 1e12;
   function parseImporte(s) {
     s = String(s == null ? "" : s).replace(/[€\s\u00a0]|eur/gi, "");
-    if (!/^-?[0-9.,]+$/.test(s) || !/[0-9]/.test(s)) return NaN;
     var neg = s[0] === "-"; if (neg) s = s.slice(1);
-    var pc = s.lastIndexOf("."), cm = s.lastIndexOf(","), dec = Math.max(pc, cm);
-    if (dec >= 0) {
-      var parte = s.slice(dec + 1), cuenta = (s.match(/[.,]/g) || []).length;
-      var esMiles = parte.length === 3 && (cuenta > 1 || (pc >= 0 && cm < 0 ? false : false) || false);
-      // un solo separador con 3 cifras detrás ("1.234") se toma como miles; con 1-2 cifras, como decimales
-      if (parte.length === 3 && cuenta === 1) esMiles = true;
-      if (cuenta > 1 && pc >= 0 && cm >= 0 && dec !== Math.max(pc, cm)) esMiles = false;
-      if (esMiles && cuenta >= 1 && !(pc >= 0 && cm >= 0)) s = s.replace(/[.,]/g, "");
-      else if (pc >= 0 && cm >= 0) { var mil = dec === pc ? "," : "."; s = s.split(mil).join("").replace(dec === pc ? "." : ",", "."); }
-      else if (cuenta > 1) s = s.replace(/[.,]/g, "");
-      else s = s.replace(",", ".");
-    }
-    var v = parseFloat(s);
-    return isFinite(v) ? (neg ? -v : v) : NaN;
+    var v;
+    if (/^\d{1,3}(\.\d{3})+$/.test(s)) v = s.replace(/\./g, "");
+    else if (/^\d{1,3}(,\d{3})+$/.test(s)) v = s.replace(/,/g, "");
+    else if (/^\d{1,3}(\.\d{3})*,\d+$/.test(s)) v = s.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(,\d{3})*\.\d+$/.test(s)) v = s.replace(/,/g, "");
+    else if (/^\d+([.,]\d+)?$/.test(s)) v = s.replace(",", ".");
+    else return NaN;
+    v = parseFloat(v);
+    if (!isFinite(v) || v > MAX_IMPORTE) return NaN;
+    return neg ? -v : v;
   }
 
   function utc(a, m, d) { var t = new Date(Date.UTC(a, m - 1, d)); return t.getUTCFullYear() === a && t.getUTCMonth() === m - 1 && t.getUTCDate() === d ? t : null; }
   function parseFecha(s) {
     s = String(s == null ? "" : s).trim(); var r;
     if ((r = /^(\d{4})[-\/.](\d{1,2})[-\/.](\d{1,2})/.exec(s))) return utc(+r[1], +r[2], +r[3]);
-    if ((r = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/.exec(s))) return utc(+r[3], +r[2], +r[1]);
+    if ((r = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})(?:[ T]\d{1,2}:\d{2}.*)?$/.exec(s))) return utc(+r[3], +r[2], +r[1]);
     if ((r = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{2})$/.exec(s))) return utc(2000 + +r[3], +r[2], +r[1]);
     return null;
   }

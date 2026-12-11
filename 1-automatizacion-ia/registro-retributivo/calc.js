@@ -41,7 +41,7 @@
     if (h === null || m === null) return null;
     var alto = Math.max(h, m), bajo = Math.min(h, m);
     if (bajo <= 0) return alto > 0 ? Infinity : 0;
-    return (alto / bajo - 1) * 100;
+    return Math.round((alto / bajo - 1) * 1e14) / 1e12; // redondeo para evitar 4,999999 por coma flotante
   }
   // Umbral según plantilla (art. 28.3 ET): <50 sin obligación; 50-99 un 25 %; 100 o más un 5 %.
   function umbralPorPlantilla(n) {

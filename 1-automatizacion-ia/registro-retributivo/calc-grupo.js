@@ -17,7 +17,8 @@
   //  sobreMenor = (alto - bajo) / bajo  (la lectura prudente: el sexo que cobra mas supera al otro en X %)
   function diferencias(h, m) {
     var alto = Math.max(h, m), bajo = Math.min(h, m);
-    return { sobreMayor: (alto - bajo) / alto * 100, sobreMenor: bajo > 0 ? (alto - bajo) / bajo * 100 : Infinity };
+    var r8 = function (x) { return Math.round(x * 1e12) / 1e12; }; // evita 4,999999 por coma flotante
+    return { sobreMayor: r8((alto - bajo) / alto * 100), sobreMenor: bajo > 0 ? r8((alto - bajo) / bajo * 100) : Infinity };
   }
   // personas: [{sexo:"H"|"M", salario:number}], plantilla: numero de personas de la empresa (entero >= 1)
   function analiza(personas, plantilla) {

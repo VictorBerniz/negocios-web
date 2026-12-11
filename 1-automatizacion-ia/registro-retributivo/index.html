@@ -228,6 +228,10 @@ code{font:500 13px var(--mono);background:var(--tinte);padding:1px 5px}
 .tarifa .btn{grid-column:10/13;white-space:nowrap;min-height:48px}
 .tarifa.suelta h3::after{content:" (aparte)";font:400 14px var(--sans);color:var(--suave)}
 .nota-precios{margin:28px 0 0;margin-left:calc(41.667% + 10px)}
+.enl-sec{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;color:var(--tinta);text-underline-offset:4px}
+.enl-sec:hover{color:var(--acento)}
+.estado-cobro{grid-column:1/6;margin:8px 0 0;font-size:14px;color:var(--suave);max-width:36em}
+@media (max-width:1000px){.estado-cobro{grid-column:1/-1}}
 /* espera */
 #lista{background:var(--tinta);color:var(--papel);border-top:0}
 #lista h2{color:#fff}
@@ -368,14 +372,15 @@ footer a{color:var(--tinta)}
   <div>
     <span class="eyebrow">RDL 39/2026 · en vigor desde el 19&nbsp;nov&nbsp;2026</span>
     <h1>El registro retributivo es obligatorio. Hazlo sin que los salarios salgan de tu ordenador</h1>
-    <p class="lead">Sube un CSV con los salarios y obtén medias y medianas por sexo y grupo, los grupos que superan el umbral y borradores de justificación. Un pago al año según el tamaño de tu plantilla, sin cuotas.</p>
-    <div class="cta-fila"><a class="btn" href="#lista-espera-0" data-solo-espera>Avisarme del lanzamiento</a><a class="btn" href="#precios" data-solo-pago hidden>Ver precios y comprar</a><a class="btn sec" href="#calculadora">Probar con datos de ejemplo</a></div>
+    <p class="lead">Sube un CSV con los salarios y obtén medias y medianas por sexo y grupo, los grupos que superan el umbral y borradores de justificación. Un pago al año, IVA incluido: desde 99&nbsp;€, según el tamaño de tu plantilla.</p>
+    <div class="cta-fila"><a class="btn" href="#lista-espera-0" data-solo-espera>Avisarme del lanzamiento</a><a class="btn" href="#precios" data-solo-pago hidden>Ver precios y comprar</a><a class="enl-sec" href="#calculadora">o prueba ya con datos de ejemplo</a></div>
+    <p class="estado-cobro" data-solo-espera>El cobro aún no está abierto: la lista de espera avisa del lanzamiento y no compromete a nada. El informe de ejemplo ya se puede probar entero.</p>
     <ul class="antes" aria-label="Antes de pagar">
       <li><b>Ves el informe completo</b> con 60 personas ficticias, sin registrarte. <a href="muestra/informe-ejemplo-registro-retributivo.pdf" download>Muestra en PDF</a></li>
       <li><b>Tu archivo no sale del navegador.</b> Se lee en tu ordenador y no se envía a ningún servidor.</li>
       <li><b>Un solo pago al año, IVA incluido: 99&nbsp;€ hasta 49 personas, 199&nbsp;€ de 50 a 99, 349&nbsp;€ de 100 a 249.</b> Sin cuotas ni cobro automático. <a href="comprobador-obligaciones.html">Comprueba qué te corresponde por tamaño</a>.</li>
     </ul>
-    <p class="pie-hero">Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
+    <p class="pie-hero">Herramienta de cálculo y plantillas, no asesoría jurídica. Cada dato legal cita su artículo y enlaza al <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121">texto del BOE</a>.</p>
   </div>
 
   <figure class="doc" id="maqueta" data-u="25" aria-label="Maqueta del informe de ejemplo con datos inventados">
@@ -400,7 +405,7 @@ footer a{color:var(--tinta)}
 
 <section class="gratis-banda" aria-label="Herramienta gratuita"><div class="w">
   <p><strong>Gratis y sin registro.</strong> Escribe de 3 a 10 salarios de un grupo y mira si la diferencia entre mujeres y hombres supera el umbral del 25&nbsp;% o del 5&nbsp;%.</p>
-  <a class="btn sec" href="calculadora-brecha-grupo.html">Probar la calculadora</a>
+  <a class="enl-sec" href="calculadora-brecha-grupo.html">Probar la calculadora gratis</a>
 </div></section>
 
 <section id="obligados" class="oblig"><div class="w">
@@ -466,12 +471,11 @@ footer a{color:var(--tinta)}
 
 <section id="precios" class="precios"><div class="w">
   <div class="cab2"><h2>Precios</h2>
-  <p class="sub">Un pago al año por el año natural del registro. Sin cuotas ni cobro automático. El año siguiente, renueva con un pago nuevo al 60&nbsp;%.</p></div>
+  <p class="sub">Un pago único al año por el año natural del registro, con IVA incluido. Sin cuotas ni cobro automático. El año siguiente, renueva con un pago nuevo al 60&nbsp;%.</p></div>
   <div class="tarifas">
-    <div class="tarifa"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€</div><p>Registro completo, brechas y textos de justificación. Segundo año: 59&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-hasta49" data-pago-texto="Comprar por 99 €">Avisarme del lanzamiento</a></div>
-    <div class="tarifa"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€</div><p>Añade el umbral del 25&nbsp;% y los datos del artículo 11. Segundo año: 119&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-50-99" data-pago-texto="Comprar por 199 €">Avisarme del lanzamiento</a></div>
-    <div class="tarifa"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€</div><p>Añade el umbral del 5&nbsp;% y la justificación por grupo. Segundo año: 209&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-100-249" data-pago-texto="Comprar por 349 €">Avisarme del lanzamiento</a></div>
-    <div class="tarifa suelta" data-solo-espera><h3>Respuesta suelta</h3><div class="precio">29&nbsp;€</div><p>Carta de respuesta a una solicitud individual, con los datos ya calculados.</p><a class="btn sec" href="#lista-espera-0">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>Hasta 49 personas</h3><div class="precio">99&nbsp;€ <small>IVA incl.</small></div><p>Registro completo, brechas y textos de justificación. Segundo año: 59&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-hasta49" data-pago-texto="Comprar por 99 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>50 a 99 personas</h3><div class="precio">199&nbsp;€ <small>IVA incl.</small></div><p>Añade el umbral del 25&nbsp;% y los datos del artículo 11. Segundo año: 119&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-50-99" data-pago-texto="Comprar por 199 €">Avisarme del lanzamiento</a></div>
+    <div class="tarifa"><h3>100 a 249 personas</h3><div class="precio">349&nbsp;€ <small>IVA incl.</small></div><p>Añade el umbral del 5&nbsp;% y la justificación por grupo. Segundo año: 209&nbsp;€.</p><a class="btn sec" href="#lista-espera-0" data-pago="registro-100-249" data-pago-texto="Comprar por 349 €">Avisarme del lanzamiento</a></div>
   </div>
   <p class="nota nota-precios" data-solo-espera>El cobro todavía no está abierto: <a href="#lista-espera-0">apúntate a la lista de espera</a> y te avisamos.</p>
   <div class="notas-precios">
@@ -611,7 +615,7 @@ footer a{color:var(--tinta)}
     return 'En el grupo "'+g.grupo+'" ('+g.nHombres+' hombres y '+g.nMujeres+' mujeres), la retribución media anual es de '+fmt(a)+' € en hombres y '+fmt(b)+' € en mujeres, y la mediana de '+fmt(t.hombres.medianaAnual)+' € y '+fmt(t.mujeres.medianaAnual)+' €. La diferencia a favor de '+mas+' es del '+pct(g.diferenciaMedia)+' (umbral aplicable: '+umbral+' %).\n\nMotivos no relacionados con el sexo que explican la diferencia (a completar por la empresa, con criterios objetivos y neutros): [antigüedad / experiencia / jornada y horas / responsabilidad dentro del grupo / complementos de puesto / otros].\n\nDocumentación que lo acredita: [convenio, contratos, nóminas, criterios de progresión].';
   }
   function carta(r){
-    return 'Asunto: Respuesta a su solicitud de información retributiva\n\nEstimada/o [NOMBRE]:\n\nEn respuesta a su solicitud recibida el [FECHA] (plazo máximo de respuesta: dos meses desde esa fecha, art. 10 del RD 902/2020), le facilitamos:\n\n1. Su retribución individual anual y por hora, con el salario base y cada complemento por separado: [DATOS DE SU NÓMINA].\n2. Las retribuciones medias anuales y por hora, desglosadas por sexo, de su grupo, categoría o nivel ([GRUPO]), que realizan el mismo trabajo o uno de igual valor al suyo: [INSERTAR MEDIAS DEL INFORME PARA ESE GRUPO].\n\nEsta información debe utilizarse solo para ejercer su derecho a la igualdad retributiva. Si considera que está incompleta o inexacta, puede pedir aclaraciones y recibirá respuesta motivada en quince días.\n\nAtentamente,\n[EMPRESA]';
+    return 'Asunto: Respuesta a su solicitud de información retributiva\n\nEstimada/o [NOMBRE]:\n\nEn respuesta a su solicitud recibida el [FECHA] (plazo máximo de respuesta: dos meses desde esa fecha, art. 10 del RD 902/2020), le facilitamos:\n\n1. Su retribución individual anual y por hora, con el salario base y cada complemento por separado: [DATOS DE SU NÓMINA].\n2. Las retribuciones medias anuales y por hora, desglosadas por sexo, de su grupo, categoría o nivel ([GRUPO]), que realizan el mismo trabajo o uno de igual valor al suyo: [INSERTAR MEDIAS DEL INFORME PARA ESE GRUPO].\n\nEsta información debe utilizarse solo para ejercer su derecho a la igualdad retributiva. Si considera que está incompleta o inexacta, puede pedir aclaraciones por escrito.\n\nAtentamente,\n[EMPRESA]';
   }
 
   function tablaRegistro(r){
@@ -656,7 +660,7 @@ footer a{color:var(--tinta)}
     var h='<div class="informe"><div class="inf-cab"><h3>Registro retributivo'+(esEjemplo?': informe de ejemplo':'')+'</h3><p>'+(esEjemplo?'Datos inventados, sin valor legal. ':'')+'Generado el '+hoy()+' en el navegador, sin enviar datos.</p></div>';
     h+='<div class="kpis"><div class="kpi"><b>'+e.personas+'</b><span>personas ('+e.mujeres+' mujeres, '+e.hombres+' hombres)</span></div><div class="kpi"><b>'+pct(e.brechaMedia)+'</b><span>brecha media anual</span></div><div class="kpi"><b>'+pct(e.brechaMediana)+'</b><span>brecha mediana anual</span></div><div class="kpi"><b>'+pct(e.brechaMediaHora)+'</b><span>brecha media por hora</span></div><div class="kpi"><b>'+(e.umbral===null?'Sin umbral':e.umbral+' %')+'</b><span>umbral de justificación</span></div></div>';
     if(r.avisos.length) h+='<div class="msg info"><strong>Avisos</strong><ul>'+r.avisos.map(function(a){return '<li>'+esc(a)+'</li>'}).join('')+'</ul></div>';
-    h+=e.requiereJustificacion?'<div class="msg mal">El total de la empresa supera el umbral: hay que incluir justificación en el registro.</div>':'';
+    h+=e.requiereJustificacion?'<div class="msg mal">El total de la empresa supera el umbral: hay que incluir justificación en el registro. La diferencia se mide sobre el sexo que cobra menos ('+pct(e.diferenciaMedia)+' en la media y '+pct(e.diferenciaMediana)+' en la mediana), por eso no coincide con la brecha de arriba, que se calcula sobre el sexo que cobra más.</div>':'';
     h+='<p><strong>'+marcados.length+'</strong> '+(marcados.length===1?'grupo supera':'grupos superan')+' el umbral'+(marcados.length?': '+marcados.map(function(g){return esc(g.grupo)+' ('+pct(g.diferenciaMedia)+')'}).join(', '):'')+'.</p>';
     h+='<h4>Indicadores del artículo 11 (empresas de 50 o más)</h4><div class="tabla" tabindex="0" role="region" aria-label="Indicadores del artículo 11"><table class="ind"><thead><tr><th scope="col">Indicador</th><th scope="col">Valor</th></tr></thead><tbody>'
       +'<tr><td>Brecha media</td><td>'+pct(e.brechaMedia)+'</td></tr><tr><td>Brecha mediana</td><td>'+pct(e.brechaMediana)+'</td></tr>'
@@ -668,10 +672,11 @@ footer a{color:var(--tinta)}
     if(marcados.length){h+='<h4>Borradores de justificación</h4>';marcados.forEach(function(g,i){h+=borrador('Grupo: '+g.grupo,'just'+i,justificacion(g,e.umbral,r))})}
     h+='<h4>Plantilla de respuesta a una solicitud individual</h4>'+borrador('Carta de respuesta','carta',carta(r));
     h+='<div class="fila no-imprimir"><button class="btn" id="btnCsv" type="button">Descargar registro en CSV</button><button class="btn sec" id="btnImp" type="button">Imprimir o guardar en PDF</button></div>';
-    h+='<p class="nota" style="margin-bottom:0">Cálculo hecho en tu navegador. Los textos son borradores y debe revisarlos la empresa. Qué puestos son de igual valor y los motivos de cada diferencia los decide la empresa. Supuestos de la herramienta: umbral medido sobre el sexo que cobra menos, 1.800 horas de jornada completa si no hay horas, cuartiles por retribución horaria total; conviene validarlos con tu asesoría.</p></div>';
+    h+='<p class="nota" style="margin-bottom:0">Cálculo hecho en tu navegador. Los textos son borradores y debe revisarlos la empresa. Qué puestos son de igual valor y los motivos de cada diferencia los decide la empresa. Supuestos de la herramienta: umbral medido sobre el sexo que cobra menos, '+fmt(r.horasCompleta,0)+' horas de jornada completa si no hay horas, cuartiles por retribución horaria total; conviene validarlos con tu asesoría.</p></div>';
     $('resultado').innerHTML=h;$('resultado').hidden=false;
     $('btnCsv').onclick=function(){descarga('registro-retributivo.csv',csvRegistro(r))};
     $('btnImp').onclick=function(){window.print()};
+    window.onbeforeprint=function(){Array.prototype.forEach.call(document.querySelectorAll('#resultado textarea'),function(t){t.style.height='auto';t.style.height=(t.scrollHeight+4)+'px'})};
     Array.prototype.forEach.call($('resultado').querySelectorAll('[data-copia]'),function(b){
       b.onclick=function(){
         var t=$(b.getAttribute('data-copia')); t.select();
