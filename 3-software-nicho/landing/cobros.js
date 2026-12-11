@@ -121,55 +121,7 @@
     return res;
   }
 
-  var ASUNTO = {
-    previo: "Recordatorio: la factura {f} vence el {v}",
-    vence: "La factura {f} vence hoy",
-    amistoso: "Factura {f} pendiente de pago",
-    firme: "Segundo aviso: factura {f} vencida el {v}",
-    formal: "Reclamación de pago de la factura {f}"
-  };
-  /* remitente: {nombre, enlace}. Devuelve {asunto, cuerpo}. Texto base, para que lo revise y adapte quien lo envía. */
-  function carta(f, remitente, tipo) {
-    remitente = remitente || {}; tipo = isFinite(tipo) ? tipo : TIPO_DEFECTO;
-    var quien = remitente.nombre || "[tu empresa]", pago = remitente.enlace ? "Puedes pagar aquí: " + remitente.enlace : "Puedes pagar por transferencia a nuestro IBAN habitual o responder a este correo si necesitas otro medio.";
-    var imp = euros(f.importe) + " €", v = fechaES(f.vencimiento), e = f.etapa === "futura" ? "previo" : f.etapa;
-    var c = "Hola, " + f.cliente + ":\n\n", p = "\n\n" + pago + "\nSi ya lo has pagado, ignora este mensaje y disculpa las molestias.\n\nUn saludo,\n" + quien;
-    if (e === "previo") c += "Te recordamos que la factura " + f.factura + ", por importe de " + imp + ", vence el " + v + "." + p;
-    else if (e === "vence") c += "La factura " + f.factura + ", por importe de " + imp + ", vence hoy (" + v + ")." + p;
-    else if (e === "amistoso") c += "Según nuestros registros, la factura " + f.factura + " (" + imp + ") venció el " + v + " y sigue pendiente. Puede ser un despiste." + p;
-    else if (e === "firme") c += "La factura " + f.factura + " (" + imp + ") venció el " + v + ", hace " + f.dias + " días, y no consta el pago. Te pedimos que la abones esta semana o nos indiques cuándo lo harás." + p;
-    else c += "La factura " + f.factura + " (" + imp + ") venció el " + v + ", hace " + f.dias + " días, y sigue sin pagarse pese a nuestros avisos.\n\nLa Ley 3/2004 por la que se establecen medidas contra la morosidad en las operaciones comerciales prevé el devengo de intereses de demora (a hoy, " + euros(f.interes) + " €) y una indemnización de 40 € por los costes de cobro. Preferimos resolverlo sin llegar ahí: si abonas el principal en los próximos 7 días, lo hablamos." + p;
-    return { asunto: ASUNTO[e].replace("{f}", f.factura).replace("{v}", v), cuerpo: c };
-  }
-
-  function esc(s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\;").replace(/,/g, "\\,").replace(/\n/g, "\\n"); }
-  var HITOS = [[-3, "Recordar vencimiento próximo"], [0, "Vence hoy"], [7, "Primer aviso de impago"], [15, "Segundo aviso"], [30, "Aviso formal"]];
-  /* Calendario .ics de all-day con los hitos de cada factura pendiente que aún no han pasado. */
-  function ics(facturas, hoy) {
-    hoy = hoy || hoyUTC();
-    var l = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Pagaplazo//ES", "CALSCALE:GREGORIAN"], n = 0;
-    facturas.forEach(function (f, i) {
-      HITOS.forEach(function (h) {
-        var d = new Date(f.vencimiento.getTime() + h[0] * DIA);
-        if (d < hoy) return;
-        var s = iso(d).replace(/-/g, ""), e = iso(new Date(d.getTime() + DIA)).replace(/-/g, "");
-        n++;
-        l.push("BEGIN:VEVENT", "UID:pp-" + i + "-" + h[0] + "-" + esc(f.factura).replace(/[^A-Za-z0-9]/g, "") + "@pagaplazo", "DTSTAMP:" + iso(hoy).replace(/-/g, "") + "T000000Z",
-          "DTSTART;VALUE=DATE:" + s, "DTEND;VALUE=DATE:" + e, "SUMMARY:" + esc(h[1] + ": " + f.cliente + ", factura " + f.factura + " (" + euros(f.importe) + " €)"), "END:VEVENT");
-      });
-    });
-    l.push("END:VCALENDAR");
-    return { texto: l.join("\r\n") + "\r\n", eventos: n };
-  }
-
-  function celdaCSV(s) { s = String(s); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return /[";\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
-  function csv(facturas) {
-    var l = ["cliente;factura;importe;vencimiento;dias_vencida;etapa;interes_demora;compensacion_40"];
-    facturas.forEach(function (f) { l.push([f.cliente, f.factura, f.importe.toFixed(2).replace(".", ","), iso(f.vencimiento), f.vencida ? f.dias : 0, f.etapa, f.interes.toFixed(2).replace(".", ","), f.compensacion].map(celdaCSV).join(";")); });
-    return "\uFEFF" + l.join("\r\n") + "\r\n";
-  }
-
-  var api = { TIPO_DEFECTO: TIPO_DEFECTO, COMPENSACION: COMPENSACION, parseCSV: parseCSV, parseImporte: parseImporte, parseFecha: parseFecha, analizar: analizar, carta: carta, ics: ics, csv: csv, euros: euros, fechaES: fechaES, hoyUTC: hoyUTC, etapaDe: etapaDe };
+  var api = { TIPO_DEFECTO: TIPO_DEFECTO, COMPENSACION: COMPENSACION, parseCSV: parseCSV, parseImporte: parseImporte, parseFecha: parseFecha, analizar: analizar, euros: euros, fechaES: fechaES, hoyUTC: hoyUTC, etapaDe: etapaDe, iso: iso, DIA: DIA };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined") window.COBROS = api;
 })();
