@@ -150,3 +150,10 @@ details p{padding-right:48px;margin:0 0 20px;max-width:64ch}
   .tabla.cards td[data-t]::before{content:attr(data-t) ": ";color:var(--suave)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* objeciones (calculadora): lista de definiciones con reglas, sin tarjetas */
+.obj{padding:56px 0 8px}
+.obj h2{margin:8px 0 24px;font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.obj dl{margin:0;border-top:1px solid var(--tinta);max-width:70ch}
+.obj dl>div{padding:16px 0;border-bottom:1px solid var(--linea)}
+.obj dt{font-weight:700}
+.obj dd{margin:4px 0 0}

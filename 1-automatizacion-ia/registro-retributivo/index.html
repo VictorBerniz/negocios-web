@@ -67,6 +67,10 @@ header.top nav a.btn:hover{color:var(--acento)}
 .pie-hero{margin:24px 0 0;font-size:14px;color:var(--suave);max-width:36em}
 .muestra-enl{grid-column:1/6;margin:16px 0 0;font-size:15px}
 .hero .muestra-enl{grid-column:1/6}
+.hero .antes{grid-column:1/6;list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--tinta);max-width:36em}
+.antes li{padding:12px 0;border-bottom:1px solid var(--linea);font-size:15px;line-height:1.45;color:var(--suave)}
+.antes b{color:var(--tinta);font-weight:700}
+.antes a{color:var(--acento)}
 /* obligados */
 .oblig{border-top:1px solid var(--tinta);border-bottom:0}
 .oblig .cuatro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px;margin-top:8px}
@@ -273,7 +277,7 @@ footer a{color:var(--tinta)}
   .dos>.lado{position:static;margin-bottom:32px;padding:0}
   .cab2 h2,.cab2 .sub{grid-column:1/-1}.cab2 .sub{margin-top:16px}
   .tarifa h3{grid-column:1/-1}.precio{grid-column:1/-1;margin-top:6px}.tarifa p{grid-column:1/-1;margin-top:10px}.tarifa .btn{grid-column:1/-1;margin-top:16px}
-  .hero .eyebrow,.hero h1,.hero p.lead,.hero .cta-fila,.hero .pie-hero,.hero .muestra-enl{grid-column:1/-1}
+  .hero .eyebrow,.hero h1,.hero p.lead,.hero .cta-fila,.hero .pie-hero,.hero .muestra-enl,.hero .antes{grid-column:1/-1}
   .oblig .cuatro{grid-template-columns:1fr 1fr;row-gap:24px}
   .hero h1{margin-bottom:28px}
   .hero .w>figure{grid-row:auto;grid-column:1/-1}
@@ -283,6 +287,7 @@ footer a{color:var(--tinta)}
   .leyes li{grid-template-columns:1fr;gap:8px}
 }
 @media (max-width:640px){
+  .cta-fila{display:grid;width:100%}
   .w{padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
   .hero h1{font-size:clamp(31px,9vw,38px);margin-bottom:20px}
   .eyebrow{margin-bottom:18px}
@@ -365,8 +370,12 @@ footer a{color:var(--tinta)}
     <h1>El registro retributivo es obligatorio. Hazlo sin que los salarios salgan de tu ordenador</h1>
     <p class="lead">Sube un CSV con los salarios y obtén medias y medianas por sexo y grupo, los grupos que superan el umbral y borradores de justificación. Un pago al año desde 99&nbsp;€, sin cuotas.</p>
     <div class="cta-fila"><a class="btn" href="#lista-espera-0" data-solo-espera>Avisarme del lanzamiento</a><a class="btn" href="#precios" data-solo-pago hidden>Ver precios y comprar</a><a class="btn sec" href="#calculadora">Probar con datos de ejemplo</a></div>
-    <p class="muestra-enl"><a href="muestra/informe-ejemplo-registro-retributivo.pdf" download>Descargar informe de muestra (PDF, 4 páginas, datos ficticios)</a></p>
-    <p class="pie-hero">El cálculo se hace en tu navegador y no guardamos tu archivo. Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
+    <ul class="antes" aria-label="Antes de pagar">
+      <li><b>Ves el informe completo</b> con 60 personas ficticias, sin registrarte. <a href="muestra/informe-ejemplo-registro-retributivo.pdf" download>Muestra en PDF</a></li>
+      <li><b>Tu archivo no sale del navegador.</b> Se lee en tu ordenador y no se envía a ningún servidor.</li>
+      <li><b>99&nbsp;€ con IVA, un solo pago al año.</b> Sin cuotas ni cobro automático.</li>
+    </ul>
+    <p class="pie-hero">Herramienta de cálculo y plantillas, no asesoría jurídica.</p>
   </div>
 
   <figure class="doc" id="maqueta" data-u="25" aria-label="Maqueta del informe de ejemplo con datos inventados">
@@ -518,7 +527,7 @@ footer a{color:var(--tinta)}
   </div>
   <div>
   <ul class="leyes"><li><div><h3><a href="calculadora-brecha-grupo.html">Calculadora de brecha de un grupo</a></h3><p>De 3 a 10 salarios frente al umbral del 25&nbsp;% o del 5&nbsp;%. Gratis, sin registro y sin enviar datos.</p></div></li><li><div><h3><a href="guias/plantilla-registro-retributivo-2026.html">Plantilla de registro retributivo 2026</a></h3><p>Qué debe llevar una plantilla válida, columnas, conservación y por qué ya no basta con la de antes.</p></div></li><li><div><h3><a href="guias/software-registro-retributivo.html">Software de registro retributivo: qué comparar</a></h3><p>Excel, herramienta oficial, servicios de cumplimiento y consultoras, con criterios para elegir.</p></div></li><li><div><h3><a href="comprobador-obligaciones.html">Comprobador de obligaciones por tamaño</a></h3><p>Indica cuántas personas tiene tu plantilla y ve qué obligaciones te corresponden y con qué plazos. No guarda ni envía nada.</p></div></li><li><div><h3><a href="guias/calcular-brecha-salarial-registro-retributivo.html">Cómo calcular la brecha salarial</a></h3><p>Fórmula legal, media y mediana, cálculo por hora y diferencia con el umbral.</p></div></li><li><div><h3><a href="guias/multas-sanciones-registro-retributivo.html">Multas por no tenerlo</a></h3><p>Qué tipifica el RDL 39/2026, importes del artículo 40 de la LISOS y efectos en contratos públicos.</p></div></li></ul>
-  <h3 class="mas-t">Más guías</h3><ul class="mas-guias"><li><a href="guias/registro-retributivo-excel-plantilla.html">Registro retributivo en Excel</a></li><li><a href="guias/quien-esta-obligado-registro-retributivo.html">Quién está obligado</a></li><li><a href="guias/registro-retributivo-obligatorio.html">Registro retributivo obligatorio</a></li><li><a href="guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%</a></li><li><a href="guias/plazos-informe-brecha-y-respuestas.html">Plazos e informe de brecha</a></li><li><a href="guias/auditoria-retributiva-pasos-plan-actuacion.html">Auditoría retributiva: pasos y plan de actuación</a></li><li><a href="guias/valoracion-puestos-trabajo-igual-valor.html">Valoración de puestos de trabajo</a></li><li><a href="guias/responder-solicitud-informacion-retributiva-trabajador.html">Responder a una solicitud de información retributiva</a></li><li><a href="guias/registro-retributivo-convenio-colectivo.html">Registro retributivo y convenio colectivo</a></li><li><a href="guias/acceso-registro-retributivo-representacion-legal.html">Acceso al registro y consulta a la representación</a></li><li><a href="guias/conceptos-registro-retributivo-complementos-salario.html">Qué incluir en el registro retributivo</a></li><li><a href="guias/informe-brecha-retributiva-comision-articulo-11.html">Informe de brecha a la Comisión: los siete datos</a></li><li><a href="guias/registro-retributivo-pymes-sin-recursos-humanos.html">Registro retributivo en una pyme sin RR. HH.</a></li><li><a href="guias/diferencia-registro-retributivo-auditoria-retributiva.html">Registro y auditoría retributiva: diferencias</a></li></ul>
+  <h3 class="mas-t">Más guías</h3><ul class="mas-guias"><li><a href="guias/cuanto-cuesta-registro-retributivo.html">Cuánto cuesta el registro retributivo</a></li><li><a href="guias/registro-retributivo-excel-plantilla.html">Registro retributivo en Excel</a></li><li><a href="guias/quien-esta-obligado-registro-retributivo.html">Quién está obligado</a></li><li><a href="guias/registro-retributivo-obligatorio.html">Registro retributivo obligatorio</a></li><li><a href="guias/umbral-25-5-diferencia-retributiva.html">Umbral del 25&nbsp;% y del 5&nbsp;%</a></li><li><a href="guias/plazos-informe-brecha-y-respuestas.html">Plazos e informe de brecha</a></li><li><a href="guias/auditoria-retributiva-pasos-plan-actuacion.html">Auditoría retributiva: pasos y plan de actuación</a></li><li><a href="guias/valoracion-puestos-trabajo-igual-valor.html">Valoración de puestos de trabajo</a></li><li><a href="guias/responder-solicitud-informacion-retributiva-trabajador.html">Responder a una solicitud de información retributiva</a></li><li><a href="guias/registro-retributivo-convenio-colectivo.html">Registro retributivo y convenio colectivo</a></li><li><a href="guias/acceso-registro-retributivo-representacion-legal.html">Acceso al registro y consulta a la representación</a></li><li><a href="guias/conceptos-registro-retributivo-complementos-salario.html">Qué incluir en el registro retributivo</a></li><li><a href="guias/informe-brecha-retributiva-comision-articulo-11.html">Informe de brecha a la Comisión: los siete datos</a></li><li><a href="guias/registro-retributivo-pymes-sin-recursos-humanos.html">Registro retributivo en una pyme sin RR. HH.</a></li><li><a href="guias/diferencia-registro-retributivo-auditoria-retributiva.html">Registro y auditoría retributiva: diferencias</a></li></ul>
   </div>
 </div></section>
 

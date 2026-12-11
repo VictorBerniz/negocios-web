@@ -455,3 +455,6 @@ footer.pie :focus-visible{outline-color:var(--papel)}
 }
 .gratis-nota{margin:18px 0 0;font:400 15px/1.5 var(--ui);color:var(--tinta-2);max-width:52ch}
 .gratis-nota a{color:var(--tinta)}
+
+.objecion{margin:14px 0 0;font:400 14.5px/1.5 var(--ui);color:var(--tinta-2);max-width:52ch}
+.objecion a{color:var(--tinta)}

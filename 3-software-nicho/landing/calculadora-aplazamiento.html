@@ -29,7 +29,7 @@
       <a class="enlace" href="guias/index.html">Guías</a>
       <a class="enlace" href="calculadora-aplazamiento.html" aria-current="page">Calculadora gratis</a>
       <a class="enlace" href="preguntas-frecuentes.html">Preguntas</a>
-      <a class="boton peq" href="index.html#precio">Ver la herramienta</a>
+      <a class="boton peq" href="index.html#precio">Ver Pagaplazo</a>
     </nav>
   </div>
 </header>
@@ -39,12 +39,12 @@
 <p>Cuota constante: todas iguales salvo ajuste de céntimos en la última. Con interés 0 se reparte el importe a partes iguales.</p>
 <form class="calc" id="f-cuotas" novalidate aria-labelledby="h-cuotas">
 <div class="calc-g">
-<div class="campo"><label for="c-imp">Importe a fraccionar (€)</label><input id="c-imp" type="text" inputmode="decimal" autocomplete="off" value="6000"></div>
-<div class="campo"><label for="c-n">Número de cuotas</label><input id="c-n" type="number" inputmode="numeric" min="1" max="120" step="1" value="6"></div>
+<div class="campo"><label for="c-imp">Importe a fraccionar (€)</label><input id="c-imp" name="c-imp" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="6000"></div>
+<div class="campo"><label for="c-n">Número de cuotas</label><input id="c-n" name="c-n" type="number" inputmode="numeric" min="1" max="120" step="1" value="6"></div>
 <div class="campo"><label for="c-per">Periodicidad</label><select id="c-per"><option value="1" selected>Mensual</option><option value="2">Bimestral</option><option value="3">Trimestral</option><option value="6">Semestral</option></select></div>
-<div class="campo"><label for="c-int">Interés anual nominal (%)</label><input id="c-int" type="text" inputmode="decimal" autocomplete="off" value="0"><p class="ayuda">0 si no cobras interés por fraccionar.</p></div>
-<div class="campo"><label for="c-fecha">Fecha de la primera cuota</label><input id="c-fecha" type="date"></div>
-<div class="campo"><label for="c-cli">Nombre del cliente (solo para el CSV)</label><input id="c-cli" type="text" autocomplete="off" placeholder="Taller Dos SL"></div>
+<div class="campo"><label for="c-int">Interés anual nominal (%)</label><input id="c-int" name="c-int" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="0"><p class="ayuda">0 si no cobras interés por fraccionar.</p></div>
+<div class="campo"><label for="c-fecha">Fecha de la primera cuota</label><input id="c-fecha" name="c-fecha" type="date"></div>
+<div class="campo"><label for="c-cli">Nombre del cliente (solo para el CSV)</label><input id="c-cli" name="c-cli" type="text" autocomplete="off" placeholder="Taller Dos SL"></div>
 </div>
 <div class="acciones"><button class="boton" type="submit">Calcular cuotas</button></div>
 <p class="msg" id="m-cuotas" role="status" aria-live="polite"></p>
@@ -60,11 +60,11 @@
 <p>Interés de la Ley 3/2004 sobre una factura vencida, más los 40&nbsp;€ de compensación si quieres incluirlos.</p>
 <form class="calc" id="f-demora" novalidate aria-labelledby="h-demora">
 <div class="calc-g">
-<div class="campo"><label for="d-imp">Importe de la factura (€)</label><input id="d-imp" type="text" inputmode="decimal" autocomplete="off" value="5120"></div>
-<div class="campo"><label for="d-ven">Fecha de vencimiento</label><input id="d-ven" type="date"></div>
-<div class="campo"><label for="d-hoy">Calcular hasta</label><input id="d-hoy" type="date"></div>
-<div class="campo"><label for="d-tipo">Tipo de interés de demora anual (%)</label><input id="d-tipo" type="text" inputmode="decimal" autocomplete="off" value="10,40"><p class="ayuda">10,40 % en el segundo semestre de 2026 (BOE-A-2026-14327).</p></div>
-<div class="campo marca-chk"><input id="d-comp" type="checkbox" checked><label for="d-comp">Añadir los 40 € de compensación por costes de cobro</label></div>
+<div class="campo"><label for="d-imp">Importe de la factura (€)</label><input id="d-imp" name="d-imp" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="5120"></div>
+<div class="campo"><label for="d-ven">Fecha de vencimiento</label><input id="d-ven" name="d-ven" type="date"></div>
+<div class="campo"><label for="d-hoy">Calcular hasta</label><input id="d-hoy" name="d-hoy" type="date"></div>
+<div class="campo"><label for="d-tipo">Tipo de interés de demora anual (%)</label><input id="d-tipo" name="d-tipo" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="10,40"><p class="ayuda">10,40 % en el segundo semestre de 2026 (BOE-A-2026-14327).</p></div>
+<div class="campo marca-chk"><input id="d-comp" name="d-comp" type="checkbox" checked><label for="d-comp">Añadir los 40 € de compensación por costes de cobro</label></div>
 </div>
 <div class="acciones"><button class="boton" type="submit">Calcular interés</button></div>
 <p class="msg" id="m-demora" role="status" aria-live="polite"></p>
@@ -85,7 +85,12 @@
 <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos de pago: cómo acordarlos y seguirlos</a></li>
 <li><a href="guias/controlar-cobros-pendientes-despacho.html">Cómo controlar los cobros pendientes de tus clientes</a></li>
 <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento de impagados con fórmulas</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026: tipo vigente, fórmula y ejemplo con cifras</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada a una empresa, paso a paso</a></li><li><a href="guias/carta-reclamacion-factura-impagada-modelos.html">Carta de reclamación de factura impagada: tres modelos listos para adaptar</a></li></ul></aside>
-</div></div><section class="cierre-pag"><div class="contenedor g"><h2>Si son muchas facturas</h2><p>Pagaplazo hace este cálculo con todo tu CSV de golpe, redacta la carta de cada cliente y genera un calendario de avisos. 39 € una vez.</p><div class="acciones"><a class="boton" href="index.html#precio">Ver Pagaplazo <span aria-hidden="true">→</span></a></div></div></section>
+</div></div><section class="obj" aria-labelledby="h-obj"><div class="contenedor"><span class="micro">Antes de pasar de una factura a muchas</span><h2 id="h-obj">Lo que Pagaplazo hace y lo que no</h2><dl>
+<div><dt>¿Envía los correos por mí?</dt><dd>No. Redacta la carta de cada cliente en cuatro tonos y tú la envías desde tu correo. Así sale a tu nombre y no tocamos tus datos.</dd></div>
+<div><dt>¿Qué pasa con los datos de mis clientes?</dt><dd>El CSV se lee en tu navegador y no se sube a ningún servidor. Es la misma garantía que tiene esta calculadora.</dd></div>
+<div><dt>¿Gestiona los aplazamientos?</dt><dd>No. Cada cuota entra como una fila de tu CSV con su vencimiento. Para una o dos facturas, esta calculadora gratis es suficiente.</dd></div>
+<div><dt>¿Cuánto cuesta?</dt><dd>39 € una sola vez, sin cuota mensual. Si tienes menos de cinco facturas vencidas, probablemente no te compensa.</dd></div>
+</dl></div></section><section class="cierre-pag"><div class="contenedor g"><h2>Si son muchas facturas</h2><p>Pagaplazo hace este cálculo con todo tu CSV de golpe, redacta la carta de cada cliente y genera un calendario de avisos. 39 € una vez.</p><div class="acciones"><a class="boton" href="index.html#prueba">Probar el cálculo con tus facturas <span aria-hidden="true">→</span></a><a class="boton sec" href="index.html#precio">Ver Pagaplazo, 39 €</a></div></div></section>
 </main>
 <footer>
   <div class="contenedor">
@@ -100,7 +105,7 @@
         <ul>
           <li><a href="guias/controlar-cobros-pendientes-despacho.html">Controlar cobros pendientes</a></li>
           <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos</a></li>
-          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/index.html">Todas las guías</a></li>
+          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/costes-de-cobro-40-euros-ley-3-2004.html">Costes de cobro: 40 euros</a></li><li><a href="guias/plantilla-segunda-reclamacion-y-burofax.html">Plantilla de burofax</a></li><li><a href="guias/plazo-maximo-de-pago-60-dias-y-pacto.html">Plazo máximo de pago</a></li><li><a href="guias/index.html">Todas las guías</a></li>
         </ul>
       </div>
       <div>
