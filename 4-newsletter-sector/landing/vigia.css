@@ -458,3 +458,7 @@ footer.pie :focus-visible{outline-color:var(--papel)}
 
 .objecion{margin:14px 0 0;font:400 14.5px/1.5 var(--ui);color:var(--tinta-2);max-width:52ch}
 .objecion a{color:var(--tinta)}
+
+.mini-aviso{margin:18px 0 0;padding:2px 0 2px 14px;border-left:3px solid var(--tinta);font:400 14.5px/1.5 var(--ui);color:var(--tinta-2);max-width:52ch}
+.mini-aviso span{display:block;font:700 12px/1.4 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--tinta);margin-bottom:2px}
+.mini-aviso a{color:var(--tinta);overflow-wrap:anywhere}

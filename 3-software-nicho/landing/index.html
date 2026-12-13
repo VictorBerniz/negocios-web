@@ -111,6 +111,10 @@ nav.menu a.enlace:hover{text-decoration:underline;text-underline-offset:5px}
 .avisos .k.on{color:var(--acento)}
 .avisos b{display:block;color:var(--tinta);font-weight:600}
 .avisos small{display:block;color:var(--suave);font-size:.88rem}
+.muestra{margin-top:40px;padding:4px 0 4px 18px;border-left:3px solid var(--acento);max-width:68ch}
+.muestra .micro{display:block;margin-bottom:8px}
+.muestra p{margin:0 0 10px;overflow-wrap:anywhere}
+.muestra .letra-pequena{margin:12px 0 0}
 .nunca{margin-top:48px;padding-top:24px;border-top:1px solid var(--tinta)}
 .nunca h3{font-size:1.5rem;letter-spacing:-.025em}
 .dos-col{margin-bottom:72px}
@@ -492,6 +496,12 @@ footer li{margin-bottom:8px}
       <li class="paso"><span class="n">2</span><h3>Pagaplazo lo analiza aquí mismo</h3><p>Calcula días de retraso, el interés de demora al tipo vigente (10,40&nbsp;% en el segundo semestre de 2026, que puedes cambiar) y los 40&nbsp;€ por factura vencida. Ordena de más a menos urgente.</p></li>
       <li class="paso"><span class="n">3</span><h3>Copias la carta y marcas el calendario</h3><p>Cada factura trae su texto según el retraso: recordatorio, aviso amistoso, aviso firme o reclamación formal. Descargas el calendario (.ics) para Google, Outlook o Apple y el resumen en CSV.</p></li>
     </ol>
+    <div class="sb muestra">
+      <span class="micro">Así sale una carta (ejemplo con datos inventados)</span>
+      <p><b>Asunto: Reclamación de pago de la factura F-0412</b></p>
+      <p>La factura F-0412 (5.120,00&nbsp;€) venció el 8/10/2026, hace 62 días, y sigue sin pagarse pese a nuestros avisos. A hoy, el interés de demora es de 90,45&nbsp;€ y la Ley 3/2004 prevé 40&nbsp;€ por costes de cobro. Si abonas el principal en los próximos 7 días, lo hablamos.</p>
+      <p class="letra-pequena">Extracto: la herramienta rellena importe, fechas y cifras de cada factura. <a href="guias/carta-reclamacion-ejemplo.txt" download>Descarga la carta entera (.txt)</a>.</p>
+    </div>
     <div class="sb nunca">
       <h3>Lo que Pagaplazo no hace</h3>
       <p class="sub">No envía correos por ti: tú copias el texto y lo mandas desde tu cuenta, con tu nombre. No cobra, no toca dinero y no es una agencia de recobro. No lee tu banco, así que lo que ya te han pagado lo quitas tú del CSV. Tampoco es un panel multiempresa: no hay cuentas por cliente. Si eres autónomo o pyme cargas tus facturas; si eres un despacho, el CSV de un cliente cada vez. No se guarda nada entre cargas.</p>
@@ -632,7 +642,7 @@ footer li{margin-bottom:8px}
         <ul>
           <li><a href="guias/controlar-cobros-pendientes-despacho.html">Controlar cobros pendientes</a></li>
           <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos</a></li>
-          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/reclamar-factura-vencida-a-empresa-autonomos-pymes.html">Reclamar una factura vencida (autónomos)</a></li><li><a href="guias/ejemplo-carta-reclamacion-factura-impagada.html">Ejemplo de carta de reclamación</a></li><li><a href="guias/prescripcion-factura-impagada-plazo-para-reclamar.html">Prescripción de impagados</a></li><li><a href="guias/reclamar-factura-impagada-administracion-publica.html">Reclamar a la Administración</a></li><li><a href="guias/costes-de-cobro-40-euros-ley-3-2004.html">Costes de cobro: 40 euros</a></li><li><a href="guias/plazo-maximo-de-pago-60-dias-y-pacto.html">Plazo máximo de pago</a></li><li><a href="guias/factura-electronica-obligatoria-morosidad-fechas.html">Factura electrónica y morosidad</a></li><li><a href="guias/plantilla-segunda-reclamacion-y-burofax.html">Plantilla de burofax</a></li><li><a href="guias/index.html">Todas las guías</a></li>
+          <li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/interes-de-demora-cruza-de-semestre-como-calcular.html">Interés al cruzar de semestre</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/reclamar-factura-vencida-a-empresa-autonomos-pymes.html">Reclamar una factura vencida (autónomos)</a></li><li><a href="guias/ejemplo-carta-reclamacion-factura-impagada.html">Ejemplo de carta de reclamación</a></li><li><a href="guias/prescripcion-factura-impagada-plazo-para-reclamar.html">Prescripción de impagados</a></li><li><a href="guias/reclamar-factura-impagada-administracion-publica.html">Reclamar a la Administración</a></li><li><a href="guias/costes-de-cobro-40-euros-ley-3-2004.html">Costes de cobro: 40 euros</a></li><li><a href="guias/plazo-maximo-de-pago-60-dias-y-pacto.html">Plazo máximo de pago</a></li><li><a href="guias/factura-electronica-obligatoria-morosidad-fechas.html">Factura electrónica y morosidad</a></li><li><a href="guias/plantilla-segunda-reclamacion-y-burofax.html">Plantilla de burofax</a></li><li><a href="guias/index.html">Todas las guías</a></li>
         </ul>
       </div>
     </div>
