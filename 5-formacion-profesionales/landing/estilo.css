@@ -359,7 +359,7 @@ footer p{max-width:62ch}
   footer{padding-bottom:96px}
 }
 @media(prefers-reduced-motion:reduce){.cta-fija{transition:none}}
-@media(max-width:600px){.hero h1{font-size:clamp(2.3rem,11vw,2.8rem);max-width:none}.lead{font-size:1.0625rem}}
+@media(max-width:600px){.solo-pc{display:none}.hero h1{font-size:clamp(2.3rem,11vw,2.8rem);max-width:none}.lead{font-size:1.0625rem}}
 
 /* Calculadora */
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
