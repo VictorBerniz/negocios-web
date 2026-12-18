@@ -120,3 +120,5 @@ fieldset.pers legend{font:600 15px var(--sans);padding:0 12px 0 0}
 #res-grupo .err{color:#8a1c1c;font-weight:600}
 @media (max-width:640px){.fila-p{grid-template-columns:22px 104px minmax(0,1fr);}.fila-p .quita{grid-column:2/-1;justify-self:start;min-height:32px;padding:0}.cmp #plantilla,.gratis .btn{width:100%}.acciones .btn{width:100%}}
 @media print{.gratis{display:none}}
+
+.modelo{margin:0 0 24px;padding:4px 0 4px 20px;border-left:2px solid var(--tinta);font-size:16px}.modelo p{margin:0 0 12px}
