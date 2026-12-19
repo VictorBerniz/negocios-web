@@ -29,19 +29,19 @@
 
 <form class="calc" id="calc" novalidate>
 <fieldset class="calc-datos">
-<legend>1. Tus datos</legend>
-<div class="calc-fila"><label for="ventas">Ventas anuales de energía (o consumo directo en mercado)</label><input id="ventas" name="ventas" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="Por ejemplo, 100"><small>Es tu base de cálculo. Qué ventas cuentan exactamente para tu actividad lo fija la orden: compruébalo en el texto oficial.</small></div>
+<legend>Tus datos</legend>
+<div class="calc-fila"><label for="ventas">Ventas anuales de energía (o consumo directo en mercado)</label><input id="ventas" name="ventas" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="ayuda-ventas" required placeholder="Por ejemplo, 100"><small id="ayuda-ventas">Es tu base de cálculo. Qué ventas cuentan exactamente para tu actividad lo fija la orden: compruébalo en el texto oficial.</small></div>
 <div class="calc-fila"><label for="unidad">Unidad</label><select id="unidad" name="unidad"><option value="GWh" selected>GWh</option><option value="MWh">MWh</option><option value="kWh">kWh</option></select></div>
-<div class="calc-fila"><label for="precio">Precio al que te ofrecen un CAE, en €/kWh (opcional)</label><input id="precio" name="precio" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="Por ejemplo, 0,15"><small>Es un dato tuyo: no existe un precio oficial. Sirve para comparar con pagar todo al FNEE.</small></div>
+<div class="calc-fila"><label for="precio">Precio al que te ofrecen un CAE, en €/kWh (opcional)</label><input id="precio" name="precio" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="ayuda-precio" placeholder="Por ejemplo, 0,15"><small id="ayuda-precio">Es un dato tuyo: no existe un precio oficial. Sirve para comparar con pagar todo al FNEE.</small></div>
 </fieldset>
 <div class="calc-acc"><button type="submit" class="btn">Calcular obligación <span aria-hidden="true">→</span></button><button type="reset" class="btn sec" id="borrar">Borrar</button></div>
 </form>
 
-<div class="calc-res" id="res" tabindex="-1" aria-live="polite" role="region" aria-label="Resultado"></div>
+<div class="calc-res" id="res" tabindex="-1" role="region" aria-label="Resultado"></div>
 
 <h2>De dónde sale cada cifra</h2>
 <ul>
-<li><strong>Tasa de ahorro 1,118 %</strong>, <strong>equivalencia financiera 200.343,94 €/GWh</strong> y <strong>mínimo del 5 % al FNEE</strong>: Orden TED/1358/2026, de 26 de noviembre, resuelves primero y tercero. Fuente: <a class="mono" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26255" rel="noopener">BOE-A-2026-26255</a>, leída el 19 de diciembre de 2026.</li>
+<li><strong>Tasa de ahorro 1,118 %</strong>, <strong>equivalencia financiera 200.343,94 €/GWh</strong> y <strong>mínimo del 5 % al FNEE</strong>: Orden TED/1358/2026, de 26 de noviembre, apartados primero y tercero. Fuente: <a class="mono" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26255" rel="noopener">BOE-A-2026-26255</a>, leída el 19 de diciembre de 2026.</li>
 <li><strong>1 CAE = 1 kWh</strong> y no tiene decimales (artículo 8.2 del Real Decreto 36/2023, <a class="mono" href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-2027" rel="noopener">BOE-A-2023-2027</a>).</li>
 <li>Fórmulas: obligación = ventas × 0,01118; valor = obligación × 200.343,94 €/GWh; mínimo al FNEE = 5 % de ese valor; máximo en CAE = 95 % de la obligación, redondeado hacia abajo. Ejemplo y explicación: <a href="articulos/37-comercializadora-calcular-obligacion-cae-2027-tasa-1118-ejemplo.html">artículo 37</a>.</li>
 </ul>

@@ -84,7 +84,7 @@ function pinta(){
   var k=sel.value,p=P.PLAZOS[k],pers=k==='personalizado';
   $('pers').hidden=!pers;
   $('ayp').textContent=p.base+'. Corre desde '+p.desde+'.';
-  $('linicio').textContent=pers?'Fecha desde la que corre el plazo':'Fecha de '+p.desde.replace(/^la /,'la ');
+  $('linicio').textContent=pers?'Fecha desde la que corre el plazo':'Fecha de '+p.desde;
   err.textContent='';$('imp').hidden=true;
   var txt=$('inicio').value;
   if(txt===''){out.innerHTML='<p class="cuenta">Elige una fecha para ver el resultado.</p>';return;}
@@ -99,7 +99,7 @@ function pinta(){
   var r=P.sumar(ini,n,tipo,fest);
   var hoy=new Date();hoy=new Date(Date.UTC(hoy.getFullYear(),hoy.getMonth(),hoy.getDate()));
   var q2=P.diasEntre(hoy,r.limite);
-  var h='<div class="rsm"><h3>Fecha límite</h3><div class="fila limite"><div><b>'+P.texto(r.limite)+'</b><span class="d">'+n+' días '+(tipo==='habiles'?'hábiles':'naturales')+' desde '+esc(P.texto(ini))+'. '+(q2>0?'Desde hoy faltan '+q2+' días naturales.':q2===0?'Es hoy.':'Esa fecha ya pasó.')+'</span></div><div></div></div>';
+  var h='<div class="rsm"><h3>Fecha límite</h3><div class="fila limite"><div><b>'+P.texto(r.limite)+'</b><span class="d">'+n+(n===1?' día ':' días ')+(tipo==='habiles'?'hábiles':'naturales')+' desde '+esc(P.texto(ini))+'. '+(q2>0?(q2===1?'Desde hoy falta 1 día natural.':'Desde hoy faltan '+q2+' días naturales.'):q2===0?'Es hoy.':'Esa fecha ya pasó.')+'</span></div><div></div></div>';
   h+='<h3>Cómo sale</h3>';
   h+='<div class="fila"><div><b>Primer día que cuenta</b><span class="d">'+P.texto(r.primero)+'</span></div><div></div></div>';
   if(tipo==='habiles'){h+='<div class="fila"><div><b>Cómputo</b><span class="d">Hábiles: no se cuentan sábados, domingos ni festivos. Último día: '+P.texto(r.limite)+'.</span></div><div></div></div>';}

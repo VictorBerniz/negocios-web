@@ -4,12 +4,15 @@
   var form = $("calc"), res = $("res");
   var fmt = function (n, d) { return n.toLocaleString("es-ES", { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: "always" }); };
   function el(t, txt, c) { var e = document.createElement(t); if (txt) e.textContent = txt; if (c) e.className = c; return e; }
-  form.addEventListener("reset", function () { setTimeout(function () { res.innerHTML = ""; }, 0); });
+  form.addEventListener("reset", function () { setTimeout(function () { res.innerHTML = ""; $("ventas").removeAttribute("aria-invalid"); $("precio").removeAttribute("aria-invalid"); }, 0); });
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var r = O.obligacion({ ventas: $("ventas").value, unidad: $("unidad").value, precio: $("precio").value });
     res.innerHTML = "";
+    $("ventas").removeAttribute("aria-invalid"); $("precio").removeAttribute("aria-invalid");
     if (r.errores.length) {
+      if (!(O.num($("ventas").value) > 0)) $("ventas").setAttribute("aria-invalid", "true");
+      else $("precio").setAttribute("aria-invalid", "true");
       res.appendChild(el("h2", "Falta algo"));
       var ul = el("ul"); r.errores.forEach(function (m) { ul.appendChild(el("li", m)); }); res.appendChild(ul);
     } else {

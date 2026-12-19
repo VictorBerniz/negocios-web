@@ -4,7 +4,7 @@
   'use strict';
   var DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
   var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-  // Festivos nacionales de fecha fija (SUPOSICION: sin traslados al lunes ni festivos autonómicos o locales; Viernes Santo no se incluye).
+  // Festivos nacionales de fecha fija (SUPOSICIÓN: sin traslados al lunes ni festivos autonómicos o locales; Viernes Santo no se incluye).
   var FIJOS = [[1, 1], [1, 6], [5, 1], [8, 15], [10, 12], [11, 1], [12, 6], [12, 8], [12, 25]];
 
   // Plazos. dias: número; tipo: 'naturales' | 'habiles'; desde: texto del día de inicio.
@@ -16,7 +16,7 @@
     abreviado: { nombre: 'Presentar oferta, simplificado abreviado', dias: 10, tipo: 'habiles', desde: 'la publicación del anuncio en el perfil de contratante', base: 'Art. 159.6.a LCSP (mínimo)' },
     abreviadoCorriente: { nombre: 'Presentar oferta, simplificado abreviado, compras corrientes', dias: 5, tipo: 'habiles', desde: 'la publicación del anuncio en el perfil de contratante', base: 'Art. 159.6.a LCSP (mínimo)' },
     armonizado: { nombre: 'Presentar oferta, abierto armonizado', dias: 35, tipo: 'naturales', desde: 'el envío del anuncio a la Oficina de Publicaciones de la UE', base: 'Art. 156.2 LCSP (mínimo; reducible en los casos del 156.3)' },
-    subsanacion: { nombre: 'Subsanar un defecto de la documentación', dias: 3, tipo: 'naturales', desde: 'la comunicación del defecto', base: 'Art. 141.2 LCSP: dice «tres días» sin precisar hábiles; por la DA 12.ª se cuenta como naturales (lectura propia, SUPOSICION)' },
+    subsanacion: { nombre: 'Subsanar un defecto de la documentación', dias: 3, tipo: 'naturales', desde: 'la comunicación del defecto', base: 'Art. 141.2 LCSP: dice «tres días» sin precisar hábiles; por la DA 12.ª se cuenta como naturales (lectura propia, SUPOSICIÓN)' },
     requerimiento: { nombre: 'Aportar la documentación que te requieren tras ser la mejor oferta', dias: 10, tipo: 'habiles', desde: 'la recepción del requerimiento', base: 'Art. 150.2 LCSP' },
     adjudicacion: { nombre: 'El órgano adjudica tras recibir tu documentación', dias: 5, tipo: 'habiles', desde: 'la recepción de la documentación', base: 'Art. 150.3 LCSP' },
     formalizacion: { nombre: 'Formalizar el contrato (cuando no cabe recurso especial: tope; si cabe: no antes de esa fecha)', dias: 15, tipo: 'habiles', desde: 'la notificación de la adjudicación', base: 'Art. 153.3 LCSP' },
