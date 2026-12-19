@@ -26,8 +26,13 @@ jobs:
           urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
           body = json.dumps({"host": "victorberniz.github.io", "key": key, "keyLocation": base + key + ".txt", "urlList": urls[:10000]}).encode()
           req = urllib.request.Request("https://api.indexnow.org/IndexNow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
-          try:
-              r = urllib.request.urlopen(req, timeout=60); print("IndexNow", r.status, len(urls), "URLs")
-          except urllib.error.HTTPError as e:
-              print("IndexNow error", e.code, e.read()[:300]); raise SystemExit(0 if e.code in (200, 202) else 1)
+          import time
+          for intento in range(1, 5):
+              try:
+                  r = urllib.request.urlopen(req, timeout=60); print("IndexNow", r.status, len(urls), "URLs"); raise SystemExit(0)
+              except urllib.error.HTTPError as e:
+                  print("IndexNow intento", intento, "error", e.code, e.read()[:200])
+                  if e.code == 403 and intento < 4: time.sleep(300); continue  # verificacion de clave nueva aun en curso
+                  break
+          print("::warning::IndexNow no confirmado; se reintenta en la proxima publicacion")
           PY
