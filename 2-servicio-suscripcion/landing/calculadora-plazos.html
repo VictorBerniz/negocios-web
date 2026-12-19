@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f2f3f5">
+<title>Calculadora de plazos de una licitación: ofertas, subsanación y requerimiento</title>
+<meta name="description" content="Escribe la fecha de publicación y elige el plazo: te da la fecha límite con días naturales o hábiles, festivos y prórroga por fin de semana. Gratis.">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<link rel="stylesheet" href="editorial.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Calculadora de plazos de una licitación", "inLanguage": "es", "description": "Herramienta gratuita que calcula la fecha límite de un plazo de la Ley 9/2017 de Contratos del Sector Público (presentación de ofertas, subsanación, requerimiento, formalización), con días naturales o hábiles. Se calcula en el navegador, sin enviar datos."}</script>
+<link rel="icon" href="icono/favicon.svg" type="image/svg+xml"><link rel="icon" href="icono/favicon-32.png" type="image/png" sizes="32x32"><link rel="shortcut icon" href="icono/favicon.ico"><link rel="apple-touch-icon" href="icono/apple-touch-icon.png"><link rel="canonical" href="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/calculadora-plazos.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Calculadora de plazos de una licitación: ofertas, subsanación y requerimiento">
+<meta property="og:description" content="Escribe la fecha de publicación y elige el plazo: te da la fecha límite con días naturales o hábiles, festivos y prórroga por fin de semana. Gratis.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/calculadora-plazos.html">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cab"><div class="c">
+<a class="marca" href="index.html">Informe semanal de licitaciones</a>
+<nav class="cab-n" aria-label="Principal"><a class="en" href="guias/index.html">Guías</a><a class="en" href="calculadora-plazos.html">Plazos</a><a class="en" href="comprobador-procedimiento.html">Comprobador</a><a class="en" href="buscador-cpv.html">Buscador CPV</a><a class="cta" href="index.html#precio">Ver el informe</a></nav>
+</div></header>
+<nav class="migas" aria-label="Migas de pan"><div class="c"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Calculadora de plazos</li></ol></div></nav>
+<main id="contenido" tabindex="-1">
+<div class="cabecera-art"><div class="c g"><p class="num">Herramienta</p><div class="tx"><h1>¿Hasta qué día tienes para presentar la oferta o subsanar?</h1><p class="lead">Elige el plazo, escribe desde cuándo corre y te damos la fecha límite contando días naturales o hábiles, con los festivos que indiques y con la prórroga si el último día cae en sábado, domingo o festivo.</p><p class="meta">Se calcula en tu navegador. No se envía ni se guarda nada. Textos leídos en el BOE el 19 de diciembre de 2026.</p></div></div></div>
+<div class="art"><div class="c g"><p class="lateral">Gratis, sin registro</p><div class="cuerpo">
+<form class="forma" id="f" novalidate onsubmit="return false">
+<div><label class="et" for="plazo">Qué plazo</label><select id="plazo"></select><p class="ay" id="ayp"></p></div>
+<div><label class="et" for="inicio" id="linicio">Fecha desde la que corre el plazo</label><input type="date" id="inicio" aria-describedby="ayi err"><p class="ay" id="ayi">Día de la publicación o de la recepción. El primer día que cuenta es el siguiente.</p><p class="er" id="err" role="alert"></p></div>
+<fieldset id="pers" hidden><legend>Plazo propio</legend>
+<div><label class="et" for="n">Número de días</label><input type="number" id="n" min="1" max="400" inputmode="numeric" value="10"></div>
+<div><label class="et" for="tipo">Tipo de días</label><select id="tipo"><option value="naturales">Naturales</option><option value="habiles">Hábiles</option></select></div></fieldset>
+<fieldset><legend>Festivos</legend>
+<label class="op"><input type="checkbox" id="fijos" checked><span>Contar como inhábiles los festivos nacionales de fecha fija (1 y 6 de enero, 1 de mayo, 15 de agosto, 12 de octubre, 1 de noviembre, 6 y 8 de diciembre, 25 de diciembre)</span></label>
+<div><label class="et" for="extra">Otros festivos (autonómicos, locales, Viernes Santo)</label><textarea id="extra" rows="3" placeholder="Uno por línea o separados por comas. Ejemplo: 03/04/2026, 02/05/2026" aria-describedby="aye"></textarea><p class="ay" id="aye">Pon los de la sede del órgano de contratación y los de tu localidad: si un día es inhábil en cualquiera de las dos, se considera inhábil (art. 30.6 de la Ley 39/2015).</p></div></fieldset>
+</form>
+<div id="out" role="status" aria-live="polite"><p class="cuenta">Elige una fecha para ver el resultado.</p></div>
+<p class="imp"><button type="button" id="imp" hidden>Imprimir o guardar como PDF</button></p>
+<noscript><p>Esta herramienta necesita JavaScript. Las reglas de cómputo están más abajo.</p></noscript>
+
+<h2>Las reglas que aplica</h2>
+<table class="tabla"><caption>Plazos que incluye la calculadora</caption><thead><tr><th scope="col">Plazo</th><th scope="col">Días</th><th scope="col">Cómputo</th><th scope="col">Artículo</th></tr></thead><tbody>
+<tr><th scope="row">Oferta, abierto en suministros y servicios</th><td data-e="Días">15</td><td data-e="Cómputo">Naturales, mínimo legal</td><td data-e="Artículo">156.6</td></tr>
+<tr><th scope="row">Oferta, abierto en obras</th><td data-e="Días">26</td><td data-e="Cómputo">Naturales, mínimo legal</td><td data-e="Artículo">156.6</td></tr>
+<tr><th scope="row">Oferta, simplificado</th><td data-e="Días">15 (obras: 20)</td><td data-e="Cómputo">Naturales, mínimo legal</td><td data-e="Artículo">159.3</td></tr>
+<tr><th scope="row">Oferta, simplificado abreviado</th><td data-e="Días">10 (compras corrientes: 5)</td><td data-e="Cómputo">Hábiles, mínimo legal</td><td data-e="Artículo">159.6.a</td></tr>
+<tr><th scope="row">Oferta, abierto armonizado</th><td data-e="Días">35</td><td data-e="Cómputo">Desde el envío del anuncio a la UE</td><td data-e="Artículo">156.2</td></tr>
+<tr><th scope="row">Subsanar un defecto</th><td data-e="Días">3</td><td data-e="Cómputo">La ley no dice «hábiles»</td><td data-e="Artículo">141.2</td></tr>
+<tr><th scope="row">Documentación tras ser la mejor oferta</th><td data-e="Días">10</td><td data-e="Cómputo">Hábiles, desde el día siguiente a la recepción</td><td data-e="Artículo">150.2</td></tr>
+<tr><th scope="row">Adjudicación tras recibir la documentación</th><td data-e="Días">5</td><td data-e="Cómputo">Hábiles</td><td data-e="Artículo">150.3</td></tr>
+<tr><th scope="row">Formalización del contrato</th><td data-e="Días">15</td><td data-e="Cómputo">Hábiles, desde la notificación</td><td data-e="Artículo">153.3</td></tr>
+</tbody></table>
+<h2>Cómo cuenta</h2>
+<ul>
+<li>El día de la publicación o de la recepción no cuenta: el primer día es el siguiente (art. 30.3 Ley 39/2015).</li>
+<li>Con días <strong>naturales</strong> se cuentan todos. Si el último cae en sábado, domingo o festivo, el plazo pasa al primer día hábil siguiente (disposición adicional duodécima de la LCSP).</li>
+<li>Con días <strong>hábiles</strong> no se cuentan sábados, domingos ni festivos (art. 30.2 Ley 39/2015).</li>
+</ul>
+<div class="dato"><p><span class="sup">Límites</span>Es una orientación, no una resolución. Los plazos legales son mínimos: el anuncio o el pliego pueden dar más y manda lo que diga el anuncio, con su hora de cierre. No sabe de urgencias (art. 119), ni de suspensiones o ampliaciones del plazo, ni de plazos del reglamento. <span class="sup">Suposición</span>Que los plazos hábiles de la LCSP se cuenten sin sábados, domingos ni festivos viene de la Ley 39/2015 (art. 30.2); la LCSP no define «hábil» en los preceptos leídos. Los festivos nacionales son los de fecha fija sin traslados; los autonómicos y locales los pones tú. <span class="sup">No verificado</span>Si los 3 días de subsanación del art. 141.2 son naturales o hábiles: la ley dice «tres días» y por la DA 12.ª se cuentan naturales, pero consulta cómo lo computa el órgano que te lo comunica.</p></div>
+<div class="fuentes"><h2>Fuentes consultadas el 19 de diciembre de 2026</h2><ol><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902" rel="noopener">Ley 9/2017 de Contratos del Sector Público, texto consolidado (BOE): arts. 141, 150, 153, 156 y 159 y disposición adicional duodécima</a></li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565" rel="noopener">Ley 39/2015 del Procedimiento Administrativo Común (BOE): art. 30, cómputo de plazos</a></li></ol></div>
+</div></div></div>
+<div class="banda"><div class="c g"><div class="tx"><h2>Sabes cuándo vence. ¿Y cuáles abren esta semana?</h2><p>El informe semanal reúne cada lunes por email hasta 10 licitaciones abiertas de limpieza y mantenimiento en toda España, con nota de encaje, plazo, importe y enlace al expediente oficial. Es un servicio automático: lee datos públicos, no presenta ofertas ni asesora.</p><a class="boton" href="index.html#precio">Ver el informe y su precio</a></div></div></div>
+<div class="siguen"><div class="c g"><div class="tx"><h2>Guías relacionadas</h2><ul><li><a href="guias/como-se-cuentan-los-plazos-de-una-licitacion-dias-habiles-y-naturales.html">Cómo se cuentan los plazos de una licitación: días hábiles y naturales</a></li><li><a href="guias/plazo-minimo-presentacion-ofertas-licitacion.html">Plazo mínimo para presentar ofertas en una licitación pública</a></li><li><a href="guias/despues-de-ofertar-requerimiento-de-documentacion-y-subsanacion.html">Después de ofertar: requerimiento y subsanación</a></li><li><a href="guias/formalizacion-del-contrato-plazo-y-penalidad-del-3-por-ciento.html">Formalización del contrato: plazo y penalidad</a></li><li><a href="comprobador-procedimiento.html">Comprobador de procedimiento y plazo</a></li></ul></div></div></div>
+</main>
+<footer><div class="c">
+<nav aria-label="Secundaria"><a href="index.html">Informe semanal</a><a href="guias/index.html">Guías</a><a href="calculadora-plazos.html">Calculadora de plazos</a><a href="comprobador-procedimiento.html">Comprobador</a><a href="buscador-cpv.html">Buscador de códigos CPV</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></nav>
+<p>Informe elaborado con datos abiertos de la Plataforma de Contratación del Sector Público. Servicio independiente, sin relación con ella. No es asesoría jurídica ni presentamos ofertas por el cliente.</p>
+<p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz+negocios@gmail.com">victor.berniz+negocios@gmail.com</a>. <a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a>.</p>
+</div></footer>
+<script src="plazos.js"></script>
+<script>
+(function(){
+var P=window.Plazos,$=function(i){return document.getElementById(i)};
+var sel=$('plazo'),out=$('out'),err=$('err');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var orden=['ordinario','ordinarioObras','simplificado','simplificadoObras','abreviado','abreviadoCorriente','armonizado','subsanacion','requerimiento','adjudicacion','formalizacion','personalizado'];
+orden.forEach(function(k){var o=document.createElement('option');o.value=k;var p=P.PLAZOS[k];o.textContent=p.dias?p.nombre+' ('+p.dias+' días '+(p.tipo==='habiles'?'hábiles':'naturales')+')':p.nombre;sel.appendChild(o);});
+function pinta(){
+  var k=sel.value,p=P.PLAZOS[k],pers=k==='personalizado';
+  $('pers').hidden=!pers;
+  $('ayp').textContent=p.base+'. Corre desde '+p.desde+'.';
+  $('linicio').textContent=pers?'Fecha desde la que corre el plazo':'Fecha de '+p.desde.replace(/^la /,'la ');
+  err.textContent='';$('imp').hidden=true;
+  var txt=$('inicio').value;
+  if(txt===''){out.innerHTML='<p class="cuenta">Elige una fecha para ver el resultado.</p>';return;}
+  var ini=P.leerFecha(txt);
+  if(!ini){err.textContent='No entiendo esa fecha.';out.innerHTML='';return;}
+  var n=p.dias,tipo=p.tipo;
+  if(pers){n=parseInt($('n').value,10);tipo=$('tipo').value;if(!(n>=1&&n<=400)){err.textContent='El número de días debe estar entre 1 y 400.';out.innerHTML='';return;}}
+  var fest=$('fijos').checked?P.festivosFijos(ini.getUTCFullYear()):{};
+  if($('fijos').checked){var f2=P.festivosFijos(ini.getUTCFullYear()+1);for(var q in f2)fest[q]=true;}
+  var ex=P.leerFestivos($('extra').value);
+  for(var z in ex.set)fest[z]=true;
+  var r=P.sumar(ini,n,tipo,fest);
+  var hoy=new Date();hoy=new Date(Date.UTC(hoy.getFullYear(),hoy.getMonth(),hoy.getDate()));
+  var q2=P.diasEntre(hoy,r.limite);
+  var h='<div class="rsm"><h3>Fecha límite</h3><div class="fila limite"><div><b>'+P.texto(r.limite)+'</b><span class="d">'+n+' días '+(tipo==='habiles'?'hábiles':'naturales')+' desde '+esc(P.texto(ini))+'. '+(q2>0?'Desde hoy faltan '+q2+' días naturales.':q2===0?'Es hoy.':'Esa fecha ya pasó.')+'</span></div><div></div></div>';
+  h+='<h3>Cómo sale</h3>';
+  h+='<div class="fila"><div><b>Primer día que cuenta</b><span class="d">'+P.texto(r.primero)+'</span></div><div></div></div>';
+  if(tipo==='habiles'){h+='<div class="fila"><div><b>Cómputo</b><span class="d">Hábiles: no se cuentan sábados, domingos ni festivos. Último día: '+P.texto(r.limite)+'.</span></div><div></div></div>';}
+  else{h+='<div class="fila"><div><b>Cómputo</b><span class="d">Naturales: se cuentan todos. Día en que acaba la cuenta: '+P.texto(r.ultimoCalculado)+'.'+(r.prorrogado?' Es '+esc(r.motivo)+': el plazo pasa al primer día hábil siguiente (DA 12.ª LCSP).':' Es un día hábil: sin prórroga.')+'</span></div><div class="sn'+(r.prorrogado?' si':'')+'">'+(r.prorrogado?'Prorrogado':'Sin prórroga')+'</div></div>';}
+  h+='<div class="fila"><div><b>Base</b><span class="d">'+esc(p.base)+'</span></div><div></div></div>';
+  if(ex.malas.length)h+='<div class="fila"><div><b>Festivos que no se entienden</b><span class="d">'+esc(ex.malas.join(', '))+'. Escribe cada fecha como 03/04/2026.</span></div><div></div></div>';
+  if(k==='armonizado')h+='<div class="fila"><div><b>Aviso</b><span class="d">Los 35 días se cuentan desde el envío del anuncio a la UE, no desde que aparece en la Plataforma. Reducible en los casos del art. 156.3.</span></div><div></div></div>';
+  if(k==='formalizacion')h+='<div class="fila"><div><b>Aviso</b><span class="d">Si el contrato admite recurso especial, la formalización no puede hacerse antes de esa fecha; después te requieren para firmar en 5 días como máximo (art. 153.3). Si no admite recurso, es el tope.</span></div><div></div></div>';
+  if(k==='subsanacion')h+='<div class="fila"><div><b>Aviso</b><span class="d">La ley dice «tres días» sin decir hábiles. Si el órgano los cuenta como hábiles, cambia la fecha: mira la comunicación y, si dudas, cumple antes.</span></div><div></div></div>';
+  out.innerHTML=h+'</div>';
+  $('imp').hidden=false;
+}
+$('f').addEventListener('input',pinta);$('f').addEventListener('change',pinta);
+$('imp').addEventListener('click',function(){window.print();});
+pinta();
+})();
+</script>
+</body>
+</html>

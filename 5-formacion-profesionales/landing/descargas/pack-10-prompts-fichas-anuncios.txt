@@ -1,0 +1,247 @@
+10 PROMPTS PARA FICHAS Y ANUNCIOS, CON EJEMPLOS ANTES/DESPUÉS
+Ficha a Visita · pack gratuito · sin registro
+
+Los textos «después» están escritos a mano sobre una ficha inventada, para mostrar el formato que buscas. No son respuestas de ningún modelo de IA y no hemos medido en esta versión cuánto tiempo ahorran ni qué resultados dan. Cada herramienta contestará de forma distinta: pruébalos con uno de tus inmuebles y corrige las reglas.
+
+ANTES DE PEGAR NADA
+- No pegues nombre, DNI, teléfono, correo ni dirección exacta de nadie. Usa marcadores como [NOMBRE] y rellénalos tú después, fuera de la IA.
+- Pega solo la ficha del inmueble y tus notas. Antes de usar una herramienta con datos reales de clientes, revisa sus condiciones de uso y si guarda o reutiliza lo que escribes.
+- Lo que devuelva la IA es un borrador. Contrasta cada dato con la ficha y con el documento que lo prueba antes de publicarlo o enviarlo.
+
+FICHA DE EJEMPLO (inventada)
+Tipo: piso, 4.ª planta con ascensor. Zona para el anuncio: barrio de Ejemplo.
+Superficie útil: 78 m² (origen: escritura). Superficie construida: 90 m² (origen: escritura).
+Dormitorios: 3. Baños: 2. Trastero: 4 m² (según el propietario).
+Reformas: cocina en 2019 (según el propietario). Ventanas: originales, de aluminio, sin cambiar.
+Calefacción: gas individual. Orientación: sur (según el propietario, sin comprobar).
+Calificación energética: E (certificado registrado).
+Comunidad: 95 € al mes. IBI: 410 € al año. Derramas: no consta ninguna.
+Situación: libre. Precio: 235.000 €.
+
+============================================================
+1. DESCRIPCIÓN PARA EL PORTAL, SOLO CON DATOS DE LA FICHA
+Cuándo: Cuando tienes la ficha rellenada y necesitas el texto principal del anuncio.
+
+PROMPT:
+Eres redactor de anuncios inmobiliarios en España. Con la ficha que te pego, escribe la descripción para un portal inmobiliario.
+Reglas:
+- Entre 100 y 140 palabras, en párrafos cortos.
+- Usa solo datos de la ficha. Si un dato no está, no lo menciones ni lo supongas.
+- Los datos marcados «según el propietario» los escribes como tales.
+- Distingue metros útiles y construidos y di de dónde salen.
+- Sin superlativos, sin «oportunidad» y sin signos de exclamación.
+- Incluye la calificación energética si consta en la ficha.
+Después de la descripción, lista en viñetas los datos de la ficha que has usado y los que faltan.
+
+FICHA:
+[pega aquí la ficha, sin datos personales]
+
+ANTES (ejemplo típico):
+¡OPORTUNIDAD ÚNICA! Magnífico piso muy luminoso y totalmente reformado en inmejorable zona, con todos los servicios al lado. Ideal para familias. Muy tranquilo y con vistas. ¡No te lo pierdas, llama ya!
+
+DESPUÉS (escrito a mano, ficha inventada):
+Piso de 3 dormitorios y 2 baños en una cuarta planta con ascensor, en el barrio de Ejemplo. Según la escritura, tiene 78 m² útiles y 90 m² construidos.
+La cocina se reformó en 2019, según el propietario. Las ventanas son las originales, de aluminio, y la calefacción es de gas individual. La orientación es sur, según el propietario, y está sin comprobar. Incluye un trastero de 4 m² (según el propietario).
+Gastos: comunidad de 95 € al mes e IBI de 410 € al año. El piso está libre. Calificación energética: E.
+Precio: 235.000 €. Visitas con cita previa.
+
+QUÉ COMPRUEBAS TÚ: Que cada frase salga de la ficha. Si el texto menciona luz, ruido o vistas y la ficha no lo dice, bórralo.
+
+============================================================
+2. TRES TÍTULOS DE ANUNCIO SIN MAYÚSCULAS NI ADJETIVOS VACÍOS
+Cuándo: Cuando el portal te deja un título corto y te sale siempre «Piso céntrico».
+
+PROMPT:
+Con la ficha que te pego, propón 3 títulos para el anuncio en un portal. Cada título: tipo de inmueble, zona y dos datos de la ficha. Máximo [N] caracteres. Sin mayúsculas sostenidas, sin signos de exclamación y sin adjetivos que no estén en la ficha.
+
+FICHA:
+[pega aquí la ficha]
+
+ANTES (ejemplo típico):
+¡¡OPORTUNIDAD!! PISO CÉNTRICO IMPRESIONANTE
+
+DESPUÉS (escrito a mano, ficha inventada):
+1. Piso de 3 dormitorios y 2 baños en el barrio de Ejemplo
+2. Piso con ascensor, 78 m² útiles y trastero en Ejemplo
+3. Piso de 78 m² útiles, 3 dormitorios y ascensor, barrio de Ejemplo
+
+QUÉ COMPRUEBAS TÚ: El límite de caracteres de tu portal: no lo hemos verificado aquí, por eso va como [N]. Comprueba también que el título no contradice la descripción.
+
+============================================================
+3. SUPERFICIES: ÚTIL Y CONSTRUIDA SIN MEZCLAR
+Cuándo: Cuando el anuncio da una sola cifra de metros y no dice cuál es.
+
+PROMPT:
+Revisa el texto del anuncio y la ficha. Localiza todas las cifras de superficie del texto. Para cada una dime: si es útil, construida o no se sabe; de dónde sale en la ficha (escritura, catastro, medición propia, según el propietario); y si el texto la confunde con otra. Propón una frase corregida que muestre las dos cifras y su origen.
+
+FICHA:
+[ficha]
+TEXTO DEL ANUNCIO:
+[texto]
+
+ANTES (ejemplo típico):
+Piso de 90 m² en el barrio de Ejemplo.
+
+DESPUÉS (escrito a mano, ficha inventada):
+Cifra encontrada: 90 m². Tipo: construida (según la ficha); el texto no lo dice. Origen: escritura.
+Frase propuesta: «Piso de 78 m² útiles y 90 m² construidos (según escritura) en el barrio de Ejemplo.»
+
+QUÉ COMPRUEBAS TÚ: Qué documento respalda cada cifra. Para más contexto, mira el artículo sobre cómo describir un inmueble en un anuncio.
+
+============================================================
+4. QUÉ FALTA EN LA FICHA: PREGUNTAS PARA EL PROPIETARIO
+Cuándo: Antes de publicar, cuando la ficha tiene huecos o datos «según el propietario».
+
+PROMPT:
+Con esta ficha, haz una lista de las 8 preguntas más útiles que debo hacer al propietario antes de publicar. Solo sobre datos que faltan o que están marcados «según el propietario» y se pueden comprobar con un documento. Para cada pregunta, indica qué documento lo prueba (escritura, nota simple, recibo del IBI, certificado, factura). No añadas preguntas sobre datos personales que no necesito.
+
+FICHA:
+[ficha]
+
+ANTES (ejemplo típico):
+Ficha con huecos: orientación sin comprobar, trastero «creo que sí», fecha del certificado energético vacía y sin factura de la reforma.
+
+DESPUÉS (escrito a mano, ficha inventada):
+1. ¿El trastero consta en la escritura o en la nota simple? (escritura, nota simple)
+2. ¿Qué superficie tiene el trastero y a qué planta está? (escritura)
+3. ¿Cuál es la fecha de registro del certificado de eficiencia energética? (certificado)
+4. ¿Hay factura de la reforma de la cocina de 2019? (factura)
+5. ¿Hay derramas aprobadas o previstas? (acta de la junta, certificado de la comunidad)
+6. ¿Está al corriente de los pagos de la comunidad? (certificado de deudas)
+
+QUÉ COMPRUEBAS TÚ: Que las preguntas pidan documentos, no opiniones. Si la IA pregunta por datos personales que no necesitas, descarta esas preguntas.
+
+============================================================
+5. CLASIFICAR LAS AFIRMACIONES DE UN ANUNCIO ANTIGUO
+Cuándo: Cuando heredas un anuncio ya publicado y no sabes qué parte está respaldada.
+
+PROMPT:
+Te pego un anuncio antiguo y la ficha. Haz una tabla con cada afirmación del anuncio y clasifícala en: «está en la ficha», «según el propietario» o «sin respaldo en la ficha». No corrijas todavía el texto. Al final, cuéntame cuántas afirmaciones caen en cada grupo.
+
+FICHA:
+[ficha]
+ANUNCIO ANTIGUO:
+[texto]
+
+ANTES (ejemplo típico):
+Muy luminoso, silencioso, con vistas, totalmente reformado, orientación sur, trastero incluido.
+
+DESPUÉS (escrito a mano, ficha inventada):
+muy luminoso: sin respaldo en la ficha
+silencioso: sin respaldo en la ficha
+con vistas: sin respaldo en la ficha
+totalmente reformado: sin respaldo (en la ficha solo consta la cocina, según el propietario)
+orientación sur: según el propietario
+trastero incluido: según el propietario
+Resultado: 0 en la ficha, 2 según el propietario, 4 sin respaldo.
+
+QUÉ COMPRUEBAS TÚ: Que cada «sin respaldo» lo sea de verdad. Si el dato existe y estaba fuera de la ficha, añádelo a la ficha antes de publicarlo.
+
+============================================================
+6. TEXTO CORTO PARA REDES
+Cuándo: Cuando necesitas una publicación breve a partir de la misma ficha.
+
+PROMPT:
+Con la ficha que te pego, escribe un texto para Instagram de máximo 60 palabras, con un titular de una línea. Sin emojis, sin hashtags, sin «oportunidad» y sin hablar de rebajas. Usa solo datos de la ficha. Termina invitando a pedir visita.
+
+FICHA:
+[ficha]
+
+ANTES (ejemplo típico):
+🔥 OPORTUNIDAD 🔥 Piso increíble, ¡no dejes pasar esta joya! #inmobiliaria #piso #oportunidad #casa
+
+DESPUÉS (escrito a mano, ficha inventada):
+Piso de 3 dormitorios con ascensor en el barrio de Ejemplo
+78 m² útiles, 2 baños, trastero (según el propietario) y cocina reformada en 2019. Calificación energética E. Precio: 235.000 €. Si quieres verlo, escríbenos y buscamos un hueco.
+
+QUÉ COMPRUEBAS TÚ: Que las cifras coinciden con la ficha y que el texto incluye lo que la normativa o tu portal exijan en un anuncio.
+
+============================================================
+7. CORREO A COMPRADORES DE TU CARTERA
+Cuándo: Cuando entra un inmueble y quieres avisar a quien ya te pidió algo parecido.
+
+PROMPT:
+Escribe un correo de máximo 120 palabras para compradores de mi cartera. Asunto de máximo 8 palabras. Incluye zona, precio, metros útiles, dos puntos fuertes de la ficha y una propuesta de visita. Deja [NOMBRE] como marcador. No inventes nada que no esté en la ficha y no incluyas la dirección exacta.
+
+FICHA:
+[ficha]
+
+ANTES (ejemplo típico):
+Hola a todos, os mando un piso que creo que os puede interesar. Llamadme.
+
+DESPUÉS (escrito a mano, ficha inventada):
+Asunto: Piso de 3 dormitorios en Ejemplo, 235.000 €
+
+Hola, [NOMBRE]:
+Ha entrado un piso de 3 dormitorios y 2 baños en el barrio de Ejemplo, de 78 m² útiles y en una cuarta planta con ascensor. Tiene trastero (según el propietario) y la cocina se reformó en 2019. El precio es de 235.000 €.
+Si quieres verlo, dime qué día y franja te vienen mejor y lo organizo.
+Un saludo,
+[TU NOMBRE]
+
+QUÉ COMPRUEBAS TÚ: Que tengas base para escribir a ese contacto antes de enviar. El artículo sobre mensajes de seguimiento explica lo que dice la Ley 34/2002 y marca lo que es lectura nuestra.
+
+============================================================
+8. MENSAJE DE SEGUIMIENTO TRAS LA VISITA
+Cuándo: El día siguiente a una visita, cuando quieres un siguiente paso concreto.
+
+PROMPT:
+Escribe un mensaje de WhatsApp de máximo 50 palabras para quien visitó el piso ayer. Incluye: agradecimiento, [LO QUE COMENTÓ QUE LE GUSTÓ], una duda que dejó abierta ([DUDA]) y una propuesta de siguiente paso con fecha. Tono cercano, sin presión y sin «última oportunidad». Deja entre corchetes todo lo que no esté en mis notas.
+
+NOTAS DE LA VISITA (sin nombre ni teléfono):
+[notas]
+
+ANTES (ejemplo típico):
+Hola, ¿qué te pareció? Hay más gente interesada, decídete pronto.
+
+DESPUÉS (escrito a mano, ficha inventada):
+Hola, [NOMBRE]. Gracias por venir ayer a ver el piso. Me quedé con lo que comentaste de [LO QUE LE GUSTÓ]. Sobre [DUDA], te envío [DOCUMENTO O DATO] el [DÍA]. ¿Te llamo el [DÍA] a las [HORA] y vemos si quieres una segunda visita?
+
+QUÉ COMPRUEBAS TÚ: Que nunca afirmes que hay otros interesados si no es cierto y puedes demostrarlo. El ejemplo «antes» lo hace sin respaldo.
+
+============================================================
+9. GUION DE LLAMADA: EL PROPIETARIO QUIERE UN PRECIO MÁS ALTO
+Cuándo: Cuando el precio que pide el propietario está por encima de lo que muestran los comparables.
+
+PROMPT:
+Un propietario quiere publicar a [PRECIO DEL PROPIETARIO] y yo propongo [PRECIO PROPUESTO]. Escribe un guion de llamada de 2 minutos: saludo, la comparación con los [N] inmuebles comparables que te doy abajo, qué opciones tiene (mantener, ajustar en fases o revisar a las [N] semanas) y qué propongo yo. No inventes cifras ni prometas plazos o resultados de venta: usa solo los datos que te pego. No uses su nombre.
+
+COMPARABLES:
+[tabla: zona, m² útiles, precio, estado (anunciado o vendido según tu fuente)]
+
+ANTES (ejemplo típico):
+Mira, el mercado está así y a ese precio no lo vendemos.
+
+DESPUÉS (escrito a mano, ficha inventada):
+Hola, [NOMBRE]. Te llamo para comentar cómo va la publicación. En [PERIODO] hemos tenido [N] consultas y [N] visitas.
+He comparado con [N] inmuebles de la zona, que te enseño en la hoja: sus precios por m² útil van de [X] a [Y] y el tuyo está en [Z].
+Tienes tres opciones: mantener el precio y revisarlo en [N] semanas, ajustarlo ahora o hacerlo en dos fases. Yo propondría [OPCIÓN] porque [MOTIVO CON DATO].
+No puedo asegurarte cuánto tardará en venderse. ¿Qué prefieres?
+
+QUÉ COMPRUEBAS TÚ: Que los comparables sean de una fuente que puedas citar y que no digas «vendido» de lo que solo está anunciado.
+
+============================================================
+10. REVISIÓN FINAL DEL ANUNCIO CONTRA LA FICHA
+Cuándo: Justo antes de publicar, como último filtro.
+
+PROMPT:
+Revisa este anuncio contra la ficha. Dime, en una lista corta: 1) cualquier cosa que aparezca en el anuncio y no esté en la ficha; 2) cualquier dato de la ficha que sea incoherente con el anuncio; 3) cualquier expresión que pueda excluir o discriminar a alguien; 4) si falta la calificación energética; 5) si las superficies no dicen si son útiles o construidas. No reescribas el anuncio.
+
+FICHA:
+[ficha]
+ANUNCIO:
+[anuncio]
+
+ANTES (ejemplo típico):
+Ideal para familias españolas sin mascotas. Muy luminoso. 90 m².
+
+DESPUÉS (escrito a mano, ficha inventada):
+1. «Muy luminoso»: no está en la ficha.
+2. «Familias españolas sin mascotas»: puede excluir o discriminar; conviene quitarlo.
+3. Falta la calificación energética (en la ficha consta E).
+4. «90 m²»: no dice si son útiles o construidos (en la ficha, 78 útiles y 90 construidos).
+
+QUÉ COMPRUEBAS TÚ: Esta revisión no sustituye la tuya. Revisa tú el anuncio entero, y la normativa de tu comunidad y de tu portal.
+
+============================================================
+Más: https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/pack-prompts-fichas-anuncios-gratis.html
+Guía de trabajo, no asesoramiento jurídico. Conflicto de interés: vendemos un curso (Ficha a Visita, 47 €, pago único).

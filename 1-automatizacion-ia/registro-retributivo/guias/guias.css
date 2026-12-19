@@ -122,3 +122,9 @@ fieldset.pers legend{font:600 15px var(--sans);padding:0 12px 0 0}
 @media print{.gratis{display:none}}
 
 .modelo{margin:0 0 24px;padding:4px 0 4px 20px;border-left:2px solid var(--tinta);font-size:16px}.modelo p{margin:0 0 12px}
+/* Descargas gratuitas: lista con filetes, sin cajas */
+.desc{list-style:none;margin:0 0 8px;padding:0;border-top:1px solid var(--tinta)}
+.desc li{display:flex;gap:12px 24px;align-items:center;padding:18px 0;border-bottom:1px solid var(--linea)}
+.desc .btn{flex:0 0 auto;min-width:15em}
+.desc p{margin:0;font-size:16px;line-height:1.5;color:var(--suave)}
+@media (max-width:640px){.desc li{flex-direction:column;align-items:stretch}.desc .btn{width:100%;min-width:0}}

@@ -135,3 +135,14 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:6px}
 .rsm .sn.si{color:var(--acento)}
 .rsm h3{margin:0;padding:12px 18px;background:var(--papel2);font-size:.8rem;font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--tinta)}
 @media(max-width:700px){.rsm .fila{grid-template-columns:1fr;row-gap:6px}.rsm .sn{text-align:left}.forma{padding:18px}}
+/* calculadora de plazos */
+.forma input[type=date],.forma input[type=number],.forma textarea{font:inherit;font-size:1.1rem;padding:14px 16px;border:1px solid var(--tinta);border-radius:0;background:#fff;color:var(--tinta);width:100%;min-height:52px;box-sizing:border-box}
+.forma textarea{min-height:84px;resize:vertical;font-size:1rem}
+.rsm .limite{padding:20px 18px;border-top:0}
+.rsm .limite b{font-size:1.45rem;line-height:1.25;display:block}
+.rsm .limite span.d{margin-top:8px}
+.pasos{margin:0 0 28px;padding:0;list-style:none}
+.pasos li{padding:12px 0;border-top:1px solid var(--fina)}
+.imp{margin:0 0 24px}
+.imp button{font:inherit;padding:12px 18px;min-height:48px;border:1px solid var(--tinta);border-radius:0;background:#fff;color:var(--tinta);cursor:pointer}
+@media print{.cab,.migas,.banda,.siguen,footer,.forma,.imp,.salto{display:none!important}}

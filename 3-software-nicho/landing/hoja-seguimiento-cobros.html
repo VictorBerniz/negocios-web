@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoja de Excel gratis para seguir cobros e interés de demora</title>
+<meta name="description" content="Hoja de Excel gratuita con fórmulas: días de retraso, interés de demora de la Ley 3/2004, 40 euros y qué carta toca. Con pruebas incluidas.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f9f7">
+<link rel="icon" href="icono/favicon.svg" type="image/svg+xml"><link rel="icon" href="icono/favicon-32.png" type="image/png" sizes="32x32"><link rel="shortcut icon" href="icono/favicon.ico"><link rel="apple-touch-icon" href="icono/apple-touch-icon.png">
+<link rel="stylesheet" href="../../comun/fonts/fonts.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../comun/fonts/geist-latin-wght-normal.woff2">
+<link rel="stylesheet" href="editorial.css">
+<link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Hoja de Excel gratis para seguir cobros e interés de demora">
+<meta property="og:description" content="Hoja de Excel gratuita con fórmulas: días de retraso, interés de demora de la Ley 3/2004, 40 euros y qué carta toca. Con pruebas incluidas.">
+<meta property="og:url" content="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Hoja de Excel para seguir tus cobros y calcular el interés de demora","description":"Hoja de Excel gratuita con fórmulas: días de retraso, interés de demora de la Ley 3/2004, 40 euros y qué carta toca. Con pruebas incluidas.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html"}]}</script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="index.html" aria-label="Pagaplazo, inicio"><i aria-hidden="true"></i><span translate="no">Pagaplazo</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a class="enlace" href="guias/index.html">Guías</a>
+      <a class="enlace" href="calculadora-aplazamiento.html">Calculadora gratis</a>
+      <a class="enlace" href="preguntas-frecuentes.html" >Preguntas</a>
+      <a class="boton peq" href="index.html#precio">Ver Pagaplazo</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="cab-pag"><div class="contenedor"><nav class="migas" aria-label="Migas de pan"><ol><li><a href="index.html">Pagaplazo</a></li><li aria-current="page">Hoja de Excel de cobros</li></ol></nav><span class="micro">Recurso gratuito · Excel</span><h1>Hoja de Excel para seguir tus cobros y calcular el interés de demora</h1><p class="ent">Un libro con tus facturas pendientes, los días de retraso, el interés de la Ley 3/2004, los 40 euros y qué carta toca cada día. Sin macros, sin registro y sin pedirte el correo.</p><div class="acciones"><a class="boton" href="recursos/hoja-seguimiento-cobros-pagaplazo.xlsx" download>Descargar la hoja (.xlsx) <span aria-hidden="true">↓</span></a><a class="boton sec" href="calculadora-aplazamiento.html">Prefiero la calculadora en la web</a></div><p class="meta">Versión del 19 de diciembre de 2026 · Archivo de unos 39 KB</p></div></div>
+<div class="contenedor cuerpo"><div class="texto">
+<div class="resumen"><span class="micro">En breve</span><ul><li>Cinco hojas: Léeme, Cobros (hasta 200 facturas), Cobradas con retraso, Ajustes y Pruebas.</li><li>Escribes cliente, factura, importe, lo cobrado, vencimiento y estado. El resto se calcula solo.</li><li>El tipo de demora (10,40 % en el segundo semestre de 2026) está en una sola celda, para cambiarlo en enero.</li><li>Funciona en Excel, LibreOffice y Google Sheets. Tus datos no salen de tu ordenador: nada se envía.</li></ul></div>
+
+<h2>Qué hay dentro</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Hojas del libro"><table class="tabla"><thead><tr><th scope="col">Hoja</th><th scope="col">Para qué sirve</th></tr></thead><tbody>
+<tr><td><strong>Léeme</strong></td><td>Cómo se usa, qué calcula y qué no.</td></tr>
+<tr><td><strong>Cobradas con retraso</strong></td><td>Para facturas que el cliente ya pagó, pero tarde: días entre vencimiento y pago, interés y 40 euros que puedes reclamar.</td></tr>
+<tr><td><strong>Ajustes</strong></td><td>Fecha de cálculo (hoy por defecto), tipo anual de demora y compensación de 40 euros.</td></tr>
+<tr><td><strong>Cobros</strong></td><td>Una fila por factura. Calcula pendiente, días de retraso, interés, compensación, total a reclamar y la carta que toca. Lista desplegable de estado y resaltado de las facturas con 45 días o más.</td></tr>
+<tr><td><strong>Pruebas</strong></td><td>Nueve casos con el resultado calculado aparte y una marca OK o REVISAR por cada uno.</td></tr>
+</tbody></table></div>
+
+<h2>La fórmula, sin letra pequeña</h2>
+<p>El interés de cada factura es el importe pendiente por el tipo anual, dividido entre 100, por los días de retraso y dividido entre 365, redondeado a céntimos. Los días son los reales desde el vencimiento hasta la fecha de cálculo: el día siguiente al vencimiento cuenta como el día 1. La mora nace por el mero incumplimiento del plazo, sin necesidad de aviso (artículo 5 de la Ley 3/2004), y el tipo legal, si el contrato no fija otro, es el del BCE más ocho puntos (artículo 7). La compensación es una cantidad fija de 40 euros por la mora (artículo 8.1).</p>
+<p>Un caso para comprobarlo con calculadora: 5.120 euros con 62 días de retraso al 10,40 % dan 90,45 euros de interés. Está en la hoja Pruebas, junto a otros ocho casos.</p>
+
+<h2>Qué carta toca</h2>
+<p>La columna «Carta que toca» usa los mismos tramos que la herramienta de pago de Pagaplazo: hasta 7 días antes del vencimiento no hace falta nada; en la última semana, aviso previo; el día del vencimiento, aviso de vencimiento; de 1 a 14 días de retraso, recordatorio; de 15 a 44, aviso firme; desde 45, requerimiento formal. Para redactar el texto tienes <a href="guias/carta-reclamacion-factura-impagada-modelos.html">tres modelos de carta</a> y un <a href="guias/ejemplo-carta-reclamacion-factura-impagada.html">ejemplo con cifras</a>.</p>
+
+<div class="sup"><span class="micro">Sin verificar</span><p>Lo que la hoja no hace y lo que no hemos comprobado. Un solo tipo para toda la hoja: si el retraso cruza de semestre hay que calcular por tramos (<a href="guias/interes-de-demora-cruza-de-semestre-como-calcular.html">cómo se hace</a>). Si los 40 euros se reclaman por factura o por deuda total cuando hay varias facturas del mismo cliente: SUPOSICION, la hoja aplica 40 euros por factura vencida y puedes cambiarlo en Ajustes. Las pruebas comparan la fórmula con cálculos hechos fuera de la hoja; no hemos probado el archivo en todas las versiones de Excel, solo en LibreOffice. Con cuantías altas, consulta a un abogado.</p></div>
+
+<h2>Cómo empezar en cinco minutos</h2>
+<ol>
+<li>Descarga el archivo y ábrelo. Si tu programa pregunta por contenido bloqueado, esta hoja no lleva macros.</li>
+<li>En Ajustes comprueba el tipo. Si el contrato fija otro, escríbelo ahí.</li>
+<li>En Cobros, borra las cuatro filas de ejemplo (llevan «ejemplo inventado») y pega tus facturas en las celdas amarillas.</li>
+<li>Cuando te paguen una parte, escríbela en «Cobrado a cuenta»; si pagan todo, pon el estado «Pagada». Mira la <a href="guias/cliente-paga-solo-una-parte-de-la-factura-reclamar-el-resto.html">guía del pago parcial</a>.</li>
+<li>Una vez a la semana, ordena por «Días de retraso» y envía la carta que toca a cada una.</li>
+</ol>
+
+<h2>Cuando la hoja se queda corta</h2>
+<p>Con pocas facturas, la hoja basta. Si manejas muchas, o quieres que te escriba la carta de cada tramo con los importes y fechas ya puestos y el calendario de avisos, <a href="index.html#precio">Pagaplazo</a> hace eso mismo en tu navegador desde un CSV, por 39 euros una sola vez. La hoja sigue siendo gratis aunque no compres nada.</p>
+
+<aside class="fuentes"><h2>Fuentes</h2><ul><li>Ley 3/2004, de 29 de diciembre, de medidas de lucha contra la morosidad en las operaciones comerciales (BOE-A-2004-21830), texto consolidado, artículos 3, 4, 5, 6, 7 y 8: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830">boe.es/buscar/act.php?id=BOE-A-2004-21830</a>. Consultado el 19 de diciembre de 2026.</li><li>Tipo de demora del segundo semestre de 2026 (10,40 %): BOE-A-2026-14327, publicado el 1 de julio de 2026.</li></ul></aside>
+<aside class="rel"><h2>Sigue leyendo</h2><ul><li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento de impagados con fórmulas (CSV)</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026: tipo vigente, fórmula y ejemplo</a></li><li><a href="guias/controlar-cobros-pendientes-despacho.html">Cómo controlar los cobros pendientes de tus clientes</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada a una empresa, paso a paso</a></li><li><a href="guias/index.html">Todas las guías</a></li></ul></aside>
+</div></div>
+<section class="cierre-pag"><div class="contenedor g"><h2>¿Prefieres que calcule y redacte por ti?</h2><p>Pagaplazo lee tu CSV de facturas pendientes, calcula intereses y 40 € de cada una y escribe la carta de su tramo. En tu navegador, 39 € una vez.</p><div class="acciones"><a class="boton" href="calculadora-aplazamiento.html">Probar la calculadora gratis <span aria-hidden="true">→</span></a><a class="boton sec" href="index.html#precio">Ver Pagaplazo, 39 €</a></div></div></section>
+</main>
+<footer>
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <strong translate="no" style="color:#fff;font-size:1.1rem">Pagaplazo</strong>
+        <p style="margin-top:8px">Intereses de demora, cartas de cobro y calendario de avisos en tu navegador. 39&nbsp;€ una sola vez.</p>
+        <p>Titular: Victor Berniz Mansilla. Contacto: <a href="mailto:victor.berniz+negocios@gmail.com">victor.berniz+negocios@gmail.com</a>.</p>
+      </div>
+      <div>
+        <h2>Guías</h2>
+        <ul>
+          <li><a href="guias/controlar-cobros-pendientes-despacho.html">Controlar cobros pendientes</a></li>
+          <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos</a></li>
+          <li><a href="hoja-seguimiento-cobros.html">Hoja de Excel de cobros (gratis)</a></li><li><a href="guias/plantilla-seguimiento-impagados.html">Plantilla de seguimiento</a></li><li><a href="guias/reclamar-factura-impagada-paso-a-paso.html">Reclamar una factura impagada</a></li><li><a href="guias/interes-de-demora-2026-ley-3-2004.html">Interés de demora 2026</a></li><li><a href="guias/procedimiento-monitorio-factura-impagada.html">Procedimiento monitorio</a></li><li><a href="guias/costes-de-cobro-40-euros-ley-3-2004.html">Costes de cobro: 40 euros</a></li><li><a href="guias/plantilla-segunda-reclamacion-y-burofax.html">Plantilla de burofax</a></li><li><a href="guias/plazo-maximo-de-pago-60-dias-y-pacto.html">Plazo máximo de pago</a></li><li><a href="guias/index.html">Todas las guías</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="index.html">Pagaplazo</a></li>
+          <li><a href="calculadora-aplazamiento.html">Calculadora gratis</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="../../comun/lista-espera/privacidad.html">Privacidad de la lista de espera</a></li>
+          <li><a href="../../comun/pagos/condiciones.html">Condiciones de compra</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie">Herramienta de apoyo: no es asesoramiento jurídico ni una agencia de recobro.</div>
+  </div>
+</footer>
+</body>
+</html>
