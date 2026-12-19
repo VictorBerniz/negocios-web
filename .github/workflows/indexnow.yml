@@ -1,0 +1,33 @@
+# Copia de .github/workflows/indexnow.yml del repo negocios-web.
+# Avisa a Bing y demas buscadores IndexNow de las URLs del sitemap tras cada publicacion. 0 EUR, sin cuentas.
+# Solo envia URLs publicas (nada personal). La clave es el nombre del archivo .txt de la raiz de la web.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['.github/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar a que Pages publique y enviar
+        run: |
+          sleep 150
+          python3 - <<'PY'
+          import glob, json, re, urllib.request, urllib.error, os
+          base = "https://victorberniz.github.io/negocios-web/"
+          keyfile = [f for f in glob.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}\.txt", f)]
+          if not keyfile: raise SystemExit("Sin archivo de clave IndexNow")
+          key = keyfile[0][:-4]
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          body = json.dumps({"host": "victorberniz.github.io", "key": key, "keyLocation": base + key + ".txt", "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/IndexNow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              r = urllib.request.urlopen(req, timeout=60); print("IndexNow", r.status, len(urls), "URLs")
+          except urllib.error.HTTPError as e:
+              print("IndexNow error", e.code, e.read()[:300]); raise SystemExit(0 if e.code in (200, 202) else 1)
+          PY
