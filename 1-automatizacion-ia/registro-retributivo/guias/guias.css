@@ -128,3 +128,4 @@ fieldset.pers legend{font:600 15px var(--sans);padding:0 12px 0 0}
 .desc .btn{flex:0 0 auto;min-width:15em}
 .desc p{margin:0;font-size:16px;line-height:1.5;color:var(--suave)}
 @media (max-width:640px){.desc li{flex-direction:column;align-items:stretch}.desc .btn{width:100%;min-width:0}}
+article h3{font:600 18px/1.35 var(--sans);margin:26px 0 8px}

@@ -145,6 +145,7 @@ details p{padding-right:48px;margin:0 0 20px;max-width:64ch}
   summary{padding-right:36px}details p{padding-right:0}
   .tabla.cards,.tabla.cards tbody,.tabla.cards tr,.tabla.cards td{display:block}
   .tabla.cards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tabla.cards thead th{white-space:normal;padding:0;width:1px}
   .tabla.cards tr{padding:10px 0;border-bottom:1px solid var(--linea)}
   .tabla.cards td{border:0;padding:2px 0;text-align:left!important;white-space:normal}
   .tabla.cards td[data-t]::before{content:attr(data-t) ": ";color:var(--suave)}
