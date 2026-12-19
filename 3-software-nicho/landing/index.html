@@ -117,6 +117,13 @@ nav.menu a.enlace:hover{text-decoration:underline;text-underline-offset:5px}
 .muestra .micro{display:block;margin-bottom:8px}
 .muestra p{margin:0 0 10px;overflow-wrap:anywhere}
 .muestra .letra-pequena{margin:12px 0 0}
+.tonos{margin-top:40px;max-width:68ch}
+.tonos .micro{display:block;margin-bottom:8px}
+.tonos ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
+.tonos li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--linea)}
+.tonos li b{color:var(--tinta)}
+.tonos .letra-pequena{margin:12px 0 0}
+@media (max-width:767px){.tonos li{grid-template-columns:minmax(0,1fr);gap:2px}}
 .nunca{margin-top:48px;padding-top:24px;border-top:1px solid var(--tinta)}
 .nunca h3{font-size:1.5rem;letter-spacing:-.025em}
 .dos-col{margin-bottom:72px}
@@ -509,6 +516,16 @@ footer li{margin-bottom:8px}
       <p>La factura F-0412 (5.120,00&nbsp;€) venció el 8/10/2026, hace 62 días, y sigue sin pagarse pese a nuestros avisos. A hoy, el interés de demora es de 90,45&nbsp;€ y la Ley 3/2004 prevé 40&nbsp;€ por costes de cobro. Si abonas el principal en los próximos 7 días, lo hablamos.</p>
       <p class="letra-pequena">Extracto: la herramienta rellena importe, fechas y cifras de cada factura. <a href="guias/carta-reclamacion-ejemplo.txt" download>Descarga la carta entera (.txt)</a>.</p>
     </div>
+    <div class="sb tonos">
+      <span class="micro">Qué carta toca cada día</span>
+      <ol>
+        <li><b>Hasta el día del vencimiento</b><span>Recordatorio de que la factura vence, sin tono de reclamación.</span></li>
+        <li><b>1 a 14 días de retraso</b><span>Aviso amistoso: da por hecho que fue un descuido.</span></li>
+        <li><b>15 a 44 días</b><span>Segundo aviso: pide pagar esta semana o decir cuándo.</span></li>
+        <li><b>45 días o más</b><span>Reclamación formal: cita la Ley 3/2004, el interés y los 40&nbsp;€, y da 7 días para pagar.</span></li>
+      </ol>
+      <p class="letra-pequena">Cada factura recibe la carta de su tramo, con sus importes y fechas. <a href="#prueba">Calcula una factura tuya gratis</a> y mira cuántos días lleva.</p>
+    </div>
     <div class="sb nunca">
       <h3>Lo que Pagaplazo no hace</h3>
       <p class="sub">No envía correos por ti: tú copias el texto y lo mandas desde tu cuenta, con tu nombre. No cobra, no toca dinero y no es una agencia de recobro. No lee tu banco, así que lo que ya te han pagado lo quitas tú del CSV. Tampoco es un panel multiempresa: no hay cuentas por cliente. Si eres autónomo o pyme cargas tus facturas; si eres un despacho, el CSV de un cliente cada vez. No se guarda nada entre cargas.</p>
@@ -579,6 +596,7 @@ footer li{margin-bottom:8px}
       <div><dt>No quiero subir mis facturas a ningún sitio</dt><dd>No se suben. El archivo se lee y se calcula en tu navegador, sin servidor ni cuenta.</dd></div>
       <div><dt>No quiero otra cuota mensual</dt><dd>Son 39&nbsp;€ una sola vez. A cambio, no envía los correos por ti: copias la carta y la mandas tú con tu nombre.</dd></div>
       <div><dt>¿Es asesoramiento jurídico? ¿Me da la razón ante un juez?</dt><dd>No. Calcula con la Ley 3/2004 y redacta cartas de reclamación; no sustituye a un abogado ni es una agencia de recobro. Si el cliente discute la deuda o llegas a juicio, las <a href="guias/procedimiento-monitorio-factura-impagada.html">guías</a> explican el siguiente paso y marcan lo que no hemos podido verificar.</dd></div>
+      <div><dt>Mi cliente discute la factura o solo paga una parte</dt><dd>Pagaplazo calcula sobre el importe que tú pongas en el CSV: resta lo que ya te han pagado y deja la cifra pendiente, con sus intereses y la carta que toca. Lo que se discute de verdad (trabajo mal hecho, factura rechazada) lo resuelves tú con tus pruebas; las guías explican <a href="guias/cliente-discute-la-factura-dice-que-el-trabajo-esta-mal-reclamar.html">cómo reclamar si discute el trabajo</a>, <a href="guias/cliente-paga-solo-una-parte-de-la-factura-reclamar-el-resto.html">el resto tras un pago parcial</a> y <a href="guias/cliente-pide-quitar-intereses-y-40-euros-para-pagar-que-aceptar.html">qué hacer si pide quitar intereses y 40&nbsp;€</a>.</dd></div>
       <div><dt>¿Qué pasa cuando cambie el tipo de demora?</dt><dd>Se fija cada semestre en el BOE. Ahora es el 10,40&nbsp;% del segundo semestre de 2026 (BOE-A-2026-14327). Cuando salga el de enero de 2027 actualizaremos la herramienta y la calculadora; tú puedes comprobar la cifra en el BOE antes de enviar una carta.</dd></div>
       <div><dt>¿Y si no me sirve?</dt><dd>Prueba antes el cálculo gratis de arriba. Es un producto digital que se entrega al pagar, así que no hay desistimiento de 14 días, pero si falla por un error nuestro puedes pedir la devolución (ver las condiciones).</dd></div>
     </dl>

@@ -387,3 +387,6 @@ footer p{max-width:62ch}
 .free.cuatro li:nth-child(2n){padding-left:28px;border-left:1px solid var(--rule)}
 .free.cuatro li:nth-child(n+3){border-top:1px solid var(--rule)}
 @media(max-width:959px){.free.cuatro{grid-template-columns:1fr}.free.cuatro li:nth-child(2n){padding-left:0;border-left:0}.free.cuatro li+li{border-top:1px solid var(--rule)}}
+
+.tras-temario{margin:32px 0 0;padding-top:20px;border-top:1px solid var(--ink)}
+.tras-temario p{margin:0 0 16px;max-width:52ch}
