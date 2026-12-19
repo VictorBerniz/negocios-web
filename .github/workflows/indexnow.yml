@@ -30,9 +30,10 @@ jobs:
           for intento in range(1, 5):
               try:
                   r = urllib.request.urlopen(req, timeout=60); print("IndexNow", r.status, len(urls), "URLs"); raise SystemExit(0)
-              except urllib.error.HTTPError as e:
-                  print("IndexNow intento", intento, "error", e.code, e.read()[:200])
-                  if e.code == 403 and intento < 4: time.sleep(300); continue  # verificacion de clave nueva aun en curso
+              except Exception as e:
+                  code = getattr(e, "code", None)
+                  print("IndexNow intento", intento, "error", code or e)
+                  if code == 403 and intento < 4: time.sleep(300); continue  # verificacion de clave nueva aun en curso
                   break
           print("::warning::IndexNow no confirmado; se reintenta en la proxima publicacion")
           PY
