@@ -20,7 +20,7 @@
       return new TextDecoder("utf-8").decode(b64(f.b));
     });
   }
-  function carga() { return fetch(ARCH, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("archivo"); return r.json(); }); }
+  function carga() { return fetch(ARCH, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("archivo"); return r.json(); }).catch(function () { throw new Error("archivo"); }); } // "archivo" = sin red o archivo ausente: no implica clave mala
   var api = { ALM: ALM, ARCH: ARCH, RE_CLAVE: RE_CLAVE, abre: abre, carga: carga };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined") window.PP_ACCESO = api;

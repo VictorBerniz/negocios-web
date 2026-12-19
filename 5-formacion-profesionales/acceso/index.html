@@ -54,8 +54,8 @@ button{display:block;width:100%;min-height:52px;margin-top:12px;padding:12px 18p
   }
 
   async function descifra(clave) {
-    var r = await fetch(ARCH, { cache: "no-cache" }); if (!r.ok) throw new Error("archivo");
-    var o = await r.json();
+    var o;
+    try { var r = await fetch(ARCH, { cache: "no-cache" }); if (!r.ok) throw new Error("archivo"); o = await r.json(); } catch (e) { throw new Error("archivo"); }
     var base = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), "PBKDF2", false, ["deriveKey"]);
     var k = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(o.salt), iterations: o.vueltas, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
     var claro = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(o.iv) }, k, b64(o.d)); // falla si la clave es otra
@@ -89,13 +89,17 @@ button{display:block;width:100%;min-height:52px;margin-top:12px;padding:12px 18p
     window.scrollTo(0, 0);
   }
 
+  function guardada() { try { return localStorage.getItem(ALM); } catch (e) { return null; } }
   async function arranca(clave) {
     try {
       archivos = await descifra(clave);
       try { localStorage.setItem(ALM, clave); } catch (e) {}
       alHash();
     } catch (e) {
-      try { localStorage.removeItem(ALM); } catch (x) {}
+      if (e && e.message === "archivo") { pidePuerta("No hemos podido cargar el curso. Comprueba tu conexión y recarga la página."); return; } // sin red no se borra la clave guardada
+      var g = guardada();
+      if (g && g !== clave) return arranca(g); // un ?k= mal copiado no debe tirar el acceso ya guardado
+      if (g === clave) { try { localStorage.removeItem(ALM); } catch (x) {} }
       pidePuerta("Ese código no abre el curso. Revisa que lo has copiado entero.");
     }
   }

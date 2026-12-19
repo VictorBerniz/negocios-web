@@ -32,7 +32,7 @@ a{color:var(--acento);text-underline-offset:3px}
 <main aria-live="polite">
   <p class="k" translate="no">Pagaplazo</p>
   <h1 id="t">Comprobando tu pago…</h1>
-  <div id="c"></div>
+  <div id="c"><noscript><p>Para abrir la herramienta hace falta activar JavaScript en el navegador.</p></noscript></div>
 </main>
 <script src="acceso.js"></script>
 <script>
@@ -53,7 +53,7 @@ a{color:var(--acento);text-underline-offset:3px}
       +'<ol><li>Pulsa el botón y sube el CSV de tus facturas pendientes (o pégalo desde Excel).</li><li>Revisa los intereses, copia la carta que toca a cada deudor y descarga el calendario.</li><li>Guarda esta página en favoritos, o copia su dirección. Con ella recuperas el acceso en cualquier dispositivo.</li></ol>'
       +'<a class="btn" href="index.html#herramienta">Abrir la herramienta</a>'
       +'<p class="nota">Tus facturas no salen de tu ordenador: el cálculo se hace en el navegador. No compartas la dirección de esta página: contiene tu clave de acceso. Los textos son borradores que debes revisar tú; no es asesoría jurídica.</p>';
-  },function(){ko(k?'La clave de esta dirección no abre la herramienta. Comprueba que has copiado la dirección entera.':'Falta la clave de acceso en la dirección.')});
+  },function(err){if(err&&err.message==='archivo'){ko('No hemos podido cargar la herramienta. Comprueba tu conexión y recarga esta página.');return}ko(k?'La clave de esta dirección no abre la herramienta. Comprueba que has copiado la dirección entera.':'Falta la clave de acceso en la dirección.')});
 })();
 </script>
 </body>

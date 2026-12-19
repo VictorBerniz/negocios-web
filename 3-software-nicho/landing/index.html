@@ -702,7 +702,8 @@ footer li{margin-bottom:8px}
       /* Quien ya pagó no ve "Comprar": los botones pasan a abrir la herramienta (después de que pagos.js los muestre). */
       var yaPago=function(){var b=document.querySelectorAll('[data-pago]');for(var i=0;i<b.length;i++){b[i].textContent='Abrir mi herramienta';b[i].href='#herramienta';b[i].removeAttribute('rel');b[i].hidden=false}};
       if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',yaPago);else yaPago();
-    },function(){try{localStorage.removeItem(A.ALM)}catch(x){} $('herr-bloqueo').querySelector('p').textContent='Esta clave ya no abre la herramienta. Abre otra vez la página que se mostró tras el pago, o escribe al contacto de las preguntas frecuentes.';});
+    },function(err){ if(err&&err.message==='archivo'){$('herr-bloqueo').querySelector('p').textContent='No hemos podido cargar la herramienta. Comprueba tu conexión y recarga la página: tu acceso sigue guardado.';return}
+      try{localStorage.removeItem(A.ALM)}catch(x){} $('herr-bloqueo').querySelector('p').textContent='Esta clave ya no abre la herramienta. Abre otra vez la página que se mostró tras el pago, o escribe al contacto de las preguntas frecuentes.';});
   })();
 
   /* Prueba gratuita: mismo cálculo que la herramienta, con una factura y datos de ejemplo. */

@@ -58,7 +58,7 @@
   }
   function num(v) {
     if (v === undefined || v === null) return NaN;
-    var s = String(v).trim().replace(/\s|€/g, '');
+    var s = String(v).trim().replace(/\s|€|%/g, '');
     if (s === '') return 0; // celda vacía en un complemento = no lo cobra
     // formato español 1.234,56 o inglés 1234.56
     if (/,/.test(s) && /\./.test(s)) s = s.replace(/\./g, '').replace(',', '.');
@@ -98,7 +98,8 @@
       var imp = {}, total = 0;
       conceptos.forEach(function (c) {
         var v = num(f[c.clave]);
-        if (isNaN(v) || v < 0) { errores.push('Fila ' + linea + ': importe no válido en "' + c.clave + '".'); bad = true; v = 0; }
+        if (c.clave === 'salario_base' && String(f[c.clave] == null ? '' : f[c.clave]).trim() === '') { errores.push('Fila ' + linea + ': falta el salario_base (vacío).'); bad = true; }
+        else if (isNaN(v) || v < 0) { errores.push('Fila ' + linea + ': importe no válido en "' + c.clave + '".'); bad = true; v = 0; }
         imp[c.clave] = v; total += v;
       });
       if (!bad) personas.push({ sexo: sexo, grupo: grupo, horas: horas, imp: imp, total: total });
