@@ -56,14 +56,58 @@
     if (['h', 'hombre', 'varon', 'varón', 'male', 'masculino'].indexOf(s) >= 0) return 'H';
     return null;
   }
+  /* parseNumeroES(texto) -> { ok:true, valor } | { ok:false, error }. Nunca devuelve 0 ni NaN por error.
+     REGLA (única, igual en todo el repo): 
+     1. La coma es siempre el separador decimal ("1,234" = 1,234; "12,5" = 12,5).
+     2. Si hay punto y coma a la vez, el ÚLTIMO separador es el decimal y el otro es de millares
+        ("1.234,56" y "1,234.56" = 1234,56); los millares deben ir en grupos de 3 ("1.23,4" es error).
+     3. Solo puntos: varios puntos = millares en grupos de 3 ("1.234.567"); un punto seguido de exactamente
+        3 dígitos (y 1-3 dígitos delante, sin 0 inicial) = millares ("1.234" = 1234, "28.000" = 28000);
+        un punto con 1-2 decimales = decimal ("1.5" = 1,5; "1234.56" = 1234,56).
+     4. Ambiguo o inválido ("1.2345", "0.123", "1.234.56", "1,2,3", "12abc", "1e5") = error, nunca 0.
+     Admite signo, espacios, €, % y "EUR". */
+  function parseNumeroES(texto) {
+    function mal(m) { return { ok: false, error: m + ": «" + String(texto) + "»." }; }
+    if (typeof texto === "number") return isFinite(texto) ? { ok: true, valor: texto } : mal("Número no válido");
+    var s = String(texto == null ? "" : texto).replace(/[\s\u00a0€%]|eur(os)?/gi, "");
+    if (s === "") return mal("Número vacío");
+    var neg = false;
+    if (/^[-+]/.test(s)) { neg = s[0] === "-"; s = s.slice(1); }
+    if (!/^[\d.,]+$/.test(s) || !/\d/.test(s)) return mal("Número no válido");
+    var c = s.split(",").length - 1, d = s.split(".").length - 1, ent, dec = "", p;
+    if (c > 0 && d > 0) {
+      var sd = s.lastIndexOf(",") > s.lastIndexOf(".") ? "," : ".", sm = sd === "," ? "." : ",";
+      if (s.split(sd).length !== 2) return mal("Número ambiguo (varios separadores decimales)");
+      p = s.split(sd); ent = p[0]; dec = p[1];
+      if (!/^\d{1,3}(?:[.,]\d{3})+$/.test(ent) || ent.indexOf(sd) >= 0) return mal("Millares mal agrupados");
+      ent = ent.split(sm).join("");
+    } else if (c > 0) {
+      if (c > 1) return mal("Número ambiguo (varias comas)");
+      p = s.split(","); ent = p[0]; dec = p[1];
+      if (!/^\d+$/.test(ent) || !/^\d+$/.test(dec)) return mal("Número no válido");
+    } else if (d > 0) {
+      if (d > 1) {
+        if (!/^\d{1,3}(\.\d{3})+$/.test(s)) return mal("Millares mal agrupados");
+        ent = s.split(".").join("");
+      } else {
+        p = s.split("."); ent = p[0]; dec = p[1];
+        if (!/^\d+$/.test(ent) || !/^\d+$/.test(dec)) return mal("Número no válido");
+        if (dec.length === 3) {
+          if (ent.length > 3 || ent === "0") return mal("Número ambiguo");
+          ent = ent + dec; dec = "";
+        } else if (dec.length > 3) return mal("Número ambiguo (demasiados decimales)");
+      }
+    } else ent = s;
+    var v = Number(ent + (dec ? "." + dec : ""));
+    if (!isFinite(v) || v > 1e15) return mal("Número demasiado grande");
+    return { ok: true, valor: neg ? -v : v };
+  }
+  // celda vacía en un complemento = no lo cobra (0); undefined/null = NaN; el resto, por parseNumeroES.
   function num(v) {
     if (v === undefined || v === null) return NaN;
-    var s = String(v).trim().replace(/\s|€|%/g, '');
-    if (s === '') return 0; // celda vacía en un complemento = no lo cobra
-    // formato español 1.234,56 o inglés 1234.56
-    if (/,/.test(s) && /\./.test(s)) s = s.replace(/\./g, '').replace(',', '.');
-    else if (/,/.test(s)) s = s.replace(',', '.');
-    return /^-?\d+(\.\d+)?$/.test(s) ? parseFloat(s) : NaN;
+    if (String(v).trim() === '') return 0;
+    var r = parseNumeroES(v);
+    return r.ok ? r.valor : NaN;
   }
 
   // filas: array de objetos con claves = cabeceras. Columnas esperadas:
@@ -208,7 +252,7 @@
     return filas.slice(1).map(function (f) { var o = {}; cab.forEach(function (c, i) { o[c] = f[i] === undefined ? '' : f[i]; }); return o; });
   }
 
-  return { calcula: calcula, parseCSV: parseCSV, umbralPorPlantilla: umbralPorPlantilla, brecha: brecha,
+  return { parseNumeroES: parseNumeroES, calcula: calcula, parseCSV: parseCSV, umbralPorPlantilla: umbralPorPlantilla, brecha: brecha,
            diferenciaUmbral: diferenciaUmbral, mediana: mediana, media: media, percentil: percentil, redondea: redondea,
            HORAS_COMPLETA_POR_DEFECTO: HORAS_COMPLETA_POR_DEFECTO };
 });

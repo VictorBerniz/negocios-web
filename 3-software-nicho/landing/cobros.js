@@ -47,21 +47,57 @@
     return m;
   }
 
-  /* Acepta 1.234,56 / 1,234.56 / 1234.56 / 1234,5 / 1.234 (miles) / 12,50 EUR. Cualquier otra forma ("1.234.56", "1.5.") es NaN. */
+  /* parseNumeroES(texto) -> { ok:true, valor } | { ok:false, error }. Nunca devuelve 0 ni NaN por error.
+     REGLA (única, igual en todo el repo): 
+     1. La coma es siempre el separador decimal ("1,234" = 1,234; "12,5" = 12,5).
+     2. Si hay punto y coma a la vez, el ÚLTIMO separador es el decimal y el otro es de millares
+        ("1.234,56" y "1,234.56" = 1234,56); los millares deben ir en grupos de 3 ("1.23,4" es error).
+     3. Solo puntos: varios puntos = millares en grupos de 3 ("1.234.567"); un punto seguido de exactamente
+        3 dígitos (y 1-3 dígitos delante, sin 0 inicial) = millares ("1.234" = 1234, "28.000" = 28000);
+        un punto con 1-2 decimales = decimal ("1.5" = 1,5; "1234.56" = 1234,56).
+     4. Ambiguo o inválido ("1.2345", "0.123", "1.234.56", "1,2,3", "12abc", "1e5") = error, nunca 0.
+     Admite signo, espacios, €, % y "EUR". */
+  function parseNumeroES(texto) {
+    function mal(m) { return { ok: false, error: m + ": «" + String(texto) + "»." }; }
+    if (typeof texto === "number") return isFinite(texto) ? { ok: true, valor: texto } : mal("Número no válido");
+    var s = String(texto == null ? "" : texto).replace(/[\s\u00a0€%]|eur(os)?/gi, "");
+    if (s === "") return mal("Número vacío");
+    var neg = false;
+    if (/^[-+]/.test(s)) { neg = s[0] === "-"; s = s.slice(1); }
+    if (!/^[\d.,]+$/.test(s) || !/\d/.test(s)) return mal("Número no válido");
+    var c = s.split(",").length - 1, d = s.split(".").length - 1, ent, dec = "", p;
+    if (c > 0 && d > 0) {
+      var sd = s.lastIndexOf(",") > s.lastIndexOf(".") ? "," : ".", sm = sd === "," ? "." : ",";
+      if (s.split(sd).length !== 2) return mal("Número ambiguo (varios separadores decimales)");
+      p = s.split(sd); ent = p[0]; dec = p[1];
+      if (!/^\d{1,3}(?:[.,]\d{3})+$/.test(ent) || ent.indexOf(sd) >= 0) return mal("Millares mal agrupados");
+      ent = ent.split(sm).join("");
+    } else if (c > 0) {
+      if (c > 1) return mal("Número ambiguo (varias comas)");
+      p = s.split(","); ent = p[0]; dec = p[1];
+      if (!/^\d+$/.test(ent) || !/^\d+$/.test(dec)) return mal("Número no válido");
+    } else if (d > 0) {
+      if (d > 1) {
+        if (!/^\d{1,3}(\.\d{3})+$/.test(s)) return mal("Millares mal agrupados");
+        ent = s.split(".").join("");
+      } else {
+        p = s.split("."); ent = p[0]; dec = p[1];
+        if (!/^\d+$/.test(ent) || !/^\d+$/.test(dec)) return mal("Número no válido");
+        if (dec.length === 3) {
+          if (ent.length > 3 || ent === "0") return mal("Número ambiguo");
+          ent = ent + dec; dec = "";
+        } else if (dec.length > 3) return mal("Número ambiguo (demasiados decimales)");
+      }
+    } else ent = s;
+    var v = Number(ent + (dec ? "." + dec : ""));
+    if (!isFinite(v) || v > 1e15) return mal("Número demasiado grande");
+    return { ok: true, valor: neg ? -v : v };
+  }
+  /* Importe de una celda del CSV: regla de parseNumeroES. NaN si es ambiguo o inválido (la fila se reporta como error). */
   var MAX_IMPORTE = 1e12;
   function parseImporte(s) {
-    s = String(s == null ? "" : s).replace(/[€\s\u00a0]|eur/gi, "");
-    var neg = s[0] === "-"; if (neg) s = s.slice(1);
-    var v;
-    if (/^\d{1,3}(\.\d{3})+$/.test(s)) v = s.replace(/\./g, "");
-    else if (/^\d{1,3}(,\d{3})+$/.test(s)) v = s.replace(/,/g, "");
-    else if (/^\d{1,3}(\.\d{3})*,\d+$/.test(s)) v = s.replace(/\./g, "").replace(",", ".");
-    else if (/^\d{1,3}(,\d{3})*\.\d+$/.test(s)) v = s.replace(/,/g, "");
-    else if (/^\d+([.,]\d+)?$/.test(s)) v = s.replace(",", ".");
-    else return NaN;
-    v = parseFloat(v);
-    if (!isFinite(v) || v > MAX_IMPORTE) return NaN;
-    return neg ? -v : v;
+    var r = parseNumeroES(s);
+    return r.ok && r.valor <= MAX_IMPORTE ? r.valor : NaN;
   }
 
   function utc(a, m, d) { var t = new Date(Date.UTC(a, m - 1, d)); return t.getUTCFullYear() === a && t.getUTCMonth() === m - 1 && t.getUTCDate() === d ? t : null; }
@@ -69,7 +105,8 @@
     s = String(s == null ? "" : s).trim(); var r;
     if ((r = /^(\d{4})[-\/.](\d{1,2})[-\/.](\d{1,2})/.exec(s))) return utc(+r[1], +r[2], +r[3]);
     if ((r = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})(?:[ T]\d{1,2}:\d{2}.*)?$/.exec(s))) return utc(+r[3], +r[2], +r[1]);
-    if ((r = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{2})$/.exec(s))) return utc(2000 + +r[3], +r[2], +r[1]);
+    /* Año de 2 dígitos (facturas): 00-69 -> 2000-2069 y 70-99 -> 1970-1999. Nunca "99" = 2099: una factura no es del futuro lejano. */
+    if ((r = /^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{2})$/.exec(s))) return utc((+r[3] >= 70 ? 1900 : 2000) + +r[3], +r[2], +r[1]);
     return null;
   }
   function hoyUTC(d) { d = d || new Date(); return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); }
@@ -118,7 +155,7 @@
     return res;
   }
 
-  var api = { TIPO_DEFECTO: TIPO_DEFECTO, COMPENSACION: COMPENSACION, parseCSV: parseCSV, parseImporte: parseImporte, parseFecha: parseFecha, analizar: analizar, euros: euros, fechaES: fechaES, hoyUTC: hoyUTC, etapaDe: etapaDe, iso: iso, DIA: DIA };
+  var api = { TIPO_DEFECTO: TIPO_DEFECTO, COMPENSACION: COMPENSACION, parseCSV: parseCSV, parseImporte: parseImporte, parseNumeroES: parseNumeroES, parseFecha: parseFecha, analizar: analizar, euros: euros, fechaES: fechaES, hoyUTC: hoyUTC, etapaDe: etapaDe, iso: iso, DIA: DIA };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined") window.COBROS = api;
 })();

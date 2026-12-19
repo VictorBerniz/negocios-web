@@ -9,14 +9,7 @@
   var pct = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   function eur(x) { return fmt.format(Math.round(x)) + " €"; }
   function p(x) { return pct.format(Math.round(x * 10) / 10) + " %"; }
-  function num(v) {
-    var s = String(v).trim().replace(/[\s€]/g, "");
-    if (s === "") return NaN;
-    if (/,/.test(s) && /\./.test(s)) s = s.replace(/\./g, "").replace(",", ".");
-    else if (/,/.test(s)) s = s.replace(",", ".");
-    else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, ""); // 28.000 = veintiocho mil
-    return /^\d+(\.\d+)?$/.test(s) ? parseFloat(s) : NaN;
-  }
+  function num(v) { var r = C.parseNumeroES(v); return r.ok && r.valor >= 0 ? r.valor : NaN; } // regla única en calc-grupo.js
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   var n = 0;
   function nueva(sexo, sal) {
