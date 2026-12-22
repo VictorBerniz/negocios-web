@@ -65,6 +65,7 @@ section{padding:0;border-top:1px solid var(--tinta)}
 .hero{padding:56px 0 72px;border-top:0}
 .hero .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px var(--col);align-items:start}
 .hero .col-i{grid-column:1/7}
+.hero .para{font:600 13.5px/1.35 var(--ui);letter-spacing:.02em;color:var(--acento-osc);margin:0 0 14px}
 .hero h1{font-size:clamp(38px,4.6vw,60px);line-height:1.02;font-weight:800;margin:0 0 28px;letter-spacing:-.025em}
 .hero h1 em{font-weight:500}
 .hero .lead{font-size:20px;line-height:1.5;color:var(--tinta-2);margin:0 0 32px;max-width:52ch;border-top:1px solid var(--tinta);padding-top:18px}
