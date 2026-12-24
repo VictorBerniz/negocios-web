@@ -336,7 +336,10 @@ footer p{max-width:62ch}
 /* Gratis, hero y barra de compra */
 .hero-pie{margin:20px 0 0;max-width:52ch;font-size:.97rem;color:var(--muted)}
 .hero-pie b{color:var(--ink);font-weight:600}
-.hero-pie2{margin-top:8px}
+.hero-pie2{margin-top:16px}
+.pie-btn{flex-basis:100%;order:3;margin:2px 0 0;font-size:.97rem;color:var(--muted)}
+.pie-btn b{color:var(--ink);font-weight:600}
+@media(max-width:600px){.pie-btn{order:0;margin:0;text-align:center}}
 .hero-pie a{color:var(--ink);text-underline-offset:3px}
 .free{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .free li{padding:28px 28px 32px 0;display:flex;flex-direction:column;align-items:flex-start}
