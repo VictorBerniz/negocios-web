@@ -8,11 +8,14 @@ https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retribu
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/autonomo-con-empleados-registro-retributivo.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/calcular-brecha-salarial-registro-retributivo.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/clausula-confidencialidad-salarial-contrato-articulo-28-4.html
+https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/compra-fusion-subrogacion-de-empresa-registro-retributivo-articulo-44-et.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/conceptos-registro-retributivo-complementos-salario.html
+https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/criterios-retributivos-poner-a-disposicion-del-personal-articulo-3-4-modelo.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/cuanto-cuesta-registro-retributivo.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/cuanto-tiempo-guardar-registro-retributivo-conservacion-prescripcion.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/diferencia-registro-retributivo-auditoria-retributiva.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/directivos-y-altos-cargos-en-el-registro-retributivo.html
+https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/donde-se-presenta-el-registro-retributivo-hay-que-registrarlo-o-enviarlo.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/empresa-sin-registro-retributivo-ponerse-al-dia-en-15-dias.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/errores-frecuentes-registro-retributivo.html
 https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/guias/excedencias-bajas-medicas-permisos-nacimiento-registro-retributivo.html
@@ -100,6 +103,9 @@ https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias
 https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-jardineria-y-zonas-verdes-abiertas-que-mirar.html
 https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-limpieza-que-te-exigen-y-si-te-compensa.html
 https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-mantenimiento-abiertas-que-mirar.html
+https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-mobiliario-y-equipamiento-abiertas-que-mirar.html
+https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-residuos-abiertas-que-mirar.html
+https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-transporte-abiertas-que-mirar.html
 https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-de-vigilancia-y-seguridad-abiertas-que-mirar.html
 https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/licitaciones-sanitario-y-material-medico-abiertas-que-mirar.html
 https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/modificacion-de-contratos-publicos-cuanto-puede-cambiar-el-precio.html
@@ -150,6 +156,7 @@ https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/clien
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/cliente-pide-quitar-intereses-y-40-euros-para-pagar-que-aceptar.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/cliente-reconoce-la-deuda-por-escrito-y-no-paga-que-hacer.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/cliente-sociedad-cierra-o-se-disuelve-reclamar-factura-administrador-socios.html
+https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/contrato-fija-interes-de-demora-bajo-o-lo-excluye-puedo-reclamar-el-legal.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/controlar-cobros-pendientes-despacho.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/costes-de-cobro-40-euros-ley-3-2004.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/dejar-de-trabajar-para-cliente-que-no-paga-suspender-servicio-factura-impagada.html
@@ -166,6 +173,7 @@ https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/inter
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/interes-de-demora-cruza-de-semestre-como-calcular.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/ley-de-morosidad-crea-y-crece-plazos-de-pago.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/monitorio-o-juicio-verbal-cobrar-factura-impagada.html
+https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/no-puse-intereses-en-la-factura-ni-en-el-contrato-puedo-cobrarlos.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-seguimiento-impagados.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plantilla-segunda-reclamacion-y-burofax.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/plazo-de-pago-30-dias-desde-recepcion-o-aceptacion-cuando-vence-la-factura.html
@@ -182,6 +190,7 @@ https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/recla
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/reclamar-honorarios-impagados-asesoria-gestoria-clientes.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/recordatorio-de-pago-de-factura-email-modelos-antes-y-despues-del-vencimiento.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/recuperar-iva-factura-impagada.html
+https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/reserva-de-dominio-vender-sin-perder-la-mercancia-si-no-pagan-factura-impagada.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/preguntas-frecuentes.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/
@@ -247,6 +256,9 @@ https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulo
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/59-coeficientes-de-correccion-cae-fichas-obra-iniciada-antes-despues-cambio.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/60-es-obligatorio-comprar-cae-sistema-voluntario-sujeto-obligado-fnee.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/61-subastas-necesidades-ahorro-texto-vigente-real-decreto-36-2023-solo-delegados.html
+https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/62-validacion-expediente-cae-que-comprueba-gestor-autonomico-plazos-subsanacion-silencio.html
+https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/63-que-contiene-un-cae-codigo-valor-1-kwh-bien-mueble-titular-expiracion.html
+https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/64-registro-nacional-cae-que-consta-quien-lo-ve-cambio-de-titularidad-liquidaciones.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/checklist-cae.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/glosario-cae.html
@@ -295,7 +307,9 @@ https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/bl
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/informe-periodico-al-propietario-modelo.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/llamar-a-propietarios-para-captar-lista-robinson-aepd.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/mensajes-seguimiento-tras-visita-inmobiliaria.html
+https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/muerte-separacion-convivencia-arrendatario-quien-sigue-contrato-arts-12-16-lau.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/nota-simple-que-es-y-que-comprobar-en-captacion.html
+https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/obras-accesibilidad-inquilino-discapacidad-mayor-70-art-24-lau.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/plantilla-ficha-captacion-inmueble.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/plantilla-ficha-inmueble-agentes-guia-errores-restan-visitas.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/propietario-pide-borrar-sus-datos-derecho-supresion-inmobiliaria.html
@@ -303,6 +317,7 @@ https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/bl
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/publicidad-inmuebles-anuncio-enganoso-competencia-desleal.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/quien-paga-inmobiliaria-alquiler-gastos-gestion-art-20-lau.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/reglamento-ia-inmobiliarias-alfabetizacion-aviso-arts-4-50.html
+https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/renta-alquiler-pago-actualizacion-irav-que-anotar-arts-17-19-lau.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/reparaciones-obras-alquiler-quien-paga-arts-21-23-lau.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/seis-consultas-inmobiliaria-respuestas-rapidas.html
 https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/subarriendo-cesion-resolucion-contrato-alquiler-arts-8-27-lau.html
