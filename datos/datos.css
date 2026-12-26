@@ -1,0 +1,67 @@
+/* Páginas de datos: amplía editorial.css (mismo lenguaje, más densidad de tabla). */
+.ancho{padding-top:40px;padding-bottom:88px}
+.ancho>p,.ancho>ul,.ancho>ol,.citar p{max-width:68ch}
+.ancho>h2:first-child{margin-top:0}
+.cab-pag h1{max-width:18ch}
+.migas li:last-child::after{content:""}
+.cifras{grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 24px}
+.cifras small{display:block;margin-top:8px;font-size:.86rem;line-height:1.4;color:var(--suave)}
+.tabla.datos{max-width:none}
+.tabla.datos td{vertical-align:middle}
+.tabla.datos .ent-n{min-width:9ch;overflow-wrap:anywhere}
+.tabla.datos .b{width:34%}
+.bar{display:block;height:12px;background:var(--banda)}
+.bar i{display:block;height:100%;background:var(--acento)}
+.nota{font-size:.9rem;color:var(--suave)}
+/* buscador */
+.busca{border-top:3px solid var(--tinta);padding:20px 0 8px;margin-bottom:56px}
+.busca label{display:block;font-weight:600;font-size:1.2rem;color:var(--tinta);margin-bottom:12px}
+.busca .fila{position:relative;max-width:720px}
+.busca input{width:100%;min-height:60px;font:500 1.25rem var(--cuerpo);padding:12px 16px;border:1px solid var(--tinta);border-radius:0;background:var(--campo);color:var(--tinta)}
+.busca .ops{position:absolute;left:0;right:0;top:100%;z-index:10;margin:-1px 0 0;padding:0;list-style:none;background:var(--campo);border:1px solid var(--tinta);max-height:352px;overflow:auto;overscroll-behavior:contain}
+.busca .ops li{display:flex;justify-content:space-between;gap:16px;padding:11px 16px;min-height:44px;border-bottom:1px solid var(--linea);cursor:pointer}
+.busca .ops li:last-child{border-bottom:0}
+.busca .ops li[aria-selected=true],.busca .ops li:hover{background:var(--banda)}
+.busca .ops small{color:var(--suave);text-align:right}
+.busca .ayuda{margin:10px 0 0;font-size:.9rem;color:var(--suave);min-height:1.5em}
+.res{margin-top:28px}
+.res[hidden]{display:none}
+.res h2{margin:0 0 4px}
+.res .gran{display:block;font:500 clamp(3.4rem,11vw,7rem)/1 var(--mono);letter-spacing:-.07em;color:var(--tinta);margin:16px 0 8px}
+.res .gran small{font:500 1.1rem var(--cuerpo);letter-spacing:0;color:var(--suave)}
+.res .lectura{font-size:1.15rem;max-width:62ch}
+.res dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin:24px 0 8px;border-top:1px solid var(--tinta)}
+.res dl div{padding:14px 0;border-bottom:1px solid var(--linea)}
+.res dt{font-size:.86rem;color:var(--suave);line-height:1.35}
+.res dd{margin:4px 0 0;font:500 1.2rem var(--mono);letter-spacing:-.03em;color:var(--tinta)}
+/* índice de provincias y de series */
+.provs{list-style:none;margin:0 0 1.4em;padding:0!important;max-width:none!important;columns:4 200px;column-gap:24px;border-top:1px solid var(--tinta)}
+.provs li{break-inside:avoid;border-bottom:1px solid var(--linea)}
+.provs a{display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;text-decoration:none}
+.provs a:hover{text-decoration:underline;text-underline-offset:4px}
+.provs span{font-family:var(--mono);font-size:.9rem;color:var(--suave)}
+.series{list-style:none;padding:0!important;margin:0;max-width:none!important;border-top:1px solid var(--tinta)}
+.series li{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px 24px;padding:32px 0;border-bottom:1px solid var(--linea)}
+.series h2{grid-column:1/6;margin:0}
+.series div{grid-column:6/13;max-width:62ch}
+.citar{margin-top:72px;padding-top:4px;border-top:1px solid var(--tinta)}
+.cita{padding:14px 16px;background:var(--banda);font-family:var(--mono);font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}
+.comp{border-top:3px solid var(--tinta);margin-bottom:56px;padding-top:8px}
+.comp h2{margin-top:.5em}
+.comp select{font-family:var(--cuerpo);font-size:1rem}
+.comp .res{margin-top:8px}
+@media (max-width:1023px){.cifras,.res dl{grid-template-columns:repeat(2,minmax(0,1fr))}.cifras div:nth-child(3){border-left:0;padding-left:0}.series h2,.series div{grid-column:1/-1}}
+@media (max-width:767px){
+.ancho{padding-top:28px;padding-bottom:64px}
+.cifras{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cifras div:nth-child(2){border-top:0}
+.cifras div:nth-child(even){border-left:1px solid var(--linea);padding-left:14px}
+.res dl{gap:0 16px}
+.busca .ops li{padding:10px 12px}
+.tabla.datos{font-size:.9rem}
+.tabla.datos th,.tabla.datos td{padding-right:10px}
+.tabla.datos td:last-child,.tabla.datos th:last-child{padding-right:0}
+.tabla.datos .b,.tabla.datos .m{display:none}
+.tabla.datos thead th{white-space:normal;letter-spacing:.02em}
+header.cabecera .menu{display:none}
+}

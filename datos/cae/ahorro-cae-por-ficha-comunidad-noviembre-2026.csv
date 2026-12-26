@@ -1,0 +1,1504 @@
+﻿tipo;ficha;sector;comunidad;estado;actuaciones;kwh
+Estandarizada;AGR010;Agropecuario;Andalucía;Desfavorable;15;109963
+Estandarizada;AGR010;Agropecuario;Andalucía;En tramitación;2;7187000
+Estandarizada;AGR010;Agropecuario;Andalucía;Favorable;18;7687315
+Estandarizada;AGR010;Agropecuario;Cataluña;Favorable;1;289424
+Estandarizada;AGR010;Agropecuario;Comunitat Valenciana;Desfavorable;15;109021
+Estandarizada;AGR010;Agropecuario;Murcia;Favorable;1;883014
+Estandarizada;AGR010;Agropecuario;Navarra;Favorable;1;637162
+Estandarizada;AGR010;Agropecuario;País Vasco;En tramitación;1;133752
+Estandarizada;AGR020;Agropecuario;Castilla y León;Favorable;1;213027
+Estandarizada;AGR020;Agropecuario;Cataluña;Favorable;3;2519707
+Estandarizada;AGR020;Agropecuario;Navarra;Favorable;1;234432
+Estandarizada;IND010;Industrial;Andalucía;Favorable;1;252069
+Estandarizada;IND010;Industrial;Asturias;Favorable;1;242270
+Estandarizada;IND010;Industrial;Cantabria;Favorable;1;42160
+Estandarizada;IND010;Industrial;Cataluña;Desfavorable;2;710361
+Estandarizada;IND010;Industrial;Cataluña;Favorable;4;986813
+Estandarizada;IND010;Industrial;Comunitat Valenciana;En tramitación;10;6123620
+Estandarizada;IND010;Industrial;Comunitat Valenciana;Favorable;9;5739527
+Estandarizada;IND010;Industrial;Murcia;En tramitación;2;1465322
+Estandarizada;IND010;Industrial;Murcia;Favorable;1;233117
+Estandarizada;IND010;Industrial;Navarra;Favorable;1;169395
+Estandarizada;IND010;Industrial;País Vasco;Favorable;1;89966
+Estandarizada;IND020;Industrial;Andalucía;Favorable;1;328346
+Estandarizada;IND020;Industrial;Cataluña;Favorable;1;127576
+Estandarizada;IND020;Industrial;Murcia;Favorable;1;77313
+Estandarizada;IND020;Industrial;País Vasco;Favorable;5;74642
+Estandarizada;IND030;Industrial;Andalucía;Desfavorable;2;254532
+Estandarizada;IND030;Industrial;Andalucía;En tramitación;1;59050
+Estandarizada;IND030;Industrial;Andalucía;Favorable;6;4742966
+Estandarizada;IND030;Industrial;Aragón;Desfavorable;1;1495459
+Estandarizada;IND030;Industrial;Aragón;En tramitación;1;2196576
+Estandarizada;IND030;Industrial;Aragón;Favorable;1;954474
+Estandarizada;IND030;Industrial;Asturias;Favorable;1;1266236
+Estandarizada;IND030;Industrial;Cantabria;Desfavorable;1;697879
+Estandarizada;IND030;Industrial;Castilla y León;Favorable;13;22820955
+Estandarizada;IND030;Industrial;Castilla-La Mancha;Favorable;7;7018183
+Estandarizada;IND030;Industrial;Cataluña;Desfavorable;1;3805931
+Estandarizada;IND030;Industrial;Cataluña;En tramitación;4;5850985
+Estandarizada;IND030;Industrial;Cataluña;Favorable;7;11392318
+Estandarizada;IND030;Industrial;Comunitat Valenciana;Desfavorable;1;162880
+Estandarizada;IND030;Industrial;Comunitat Valenciana;Favorable;8;8831313
+Estandarizada;IND030;Industrial;Extremadura;Favorable;1;1616323
+Estandarizada;IND030;Industrial;Galicia;Desfavorable;1;678860
+Estandarizada;IND030;Industrial;Galicia;Favorable;11;6264556
+Estandarizada;IND030;Industrial;Madrid;Desfavorable;2;1148601
+Estandarizada;IND030;Industrial;Madrid;En tramitación;1;607758
+Estandarizada;IND030;Industrial;Madrid;Favorable;2;1105876
+Estandarizada;IND030;Industrial;Murcia;Desfavorable;8;11949788
+Estandarizada;IND030;Industrial;Murcia;En tramitación;3;7454862
+Estandarizada;IND030;Industrial;Murcia;Favorable;8;3633506
+Estandarizada;IND030;Industrial;Navarra;Desfavorable;4;4036450
+Estandarizada;IND030;Industrial;Navarra;En tramitación;2;22376920
+Estandarizada;IND030;Industrial;Navarra;Favorable;6;10125692
+Estandarizada;IND030;Industrial;País Vasco;Favorable;1;44291
+Estandarizada;IND040;Industrial;Andalucía;Favorable;4;2509901
+Estandarizada;IND040;Industrial;Aragón;En tramitación;3;15517401
+Estandarizada;IND040;Industrial;Aragón;Favorable;6;5118337
+Estandarizada;IND040;Industrial;Castilla y León;Favorable;8;12205098
+Estandarizada;IND040;Industrial;Castilla-La Mancha;Desfavorable;6;9599375
+Estandarizada;IND040;Industrial;Castilla-La Mancha;Desistimiento;3;3292585
+Estandarizada;IND040;Industrial;Castilla-La Mancha;En tramitación;1;479107
+Estandarizada;IND040;Industrial;Castilla-La Mancha;Favorable;16;23983644
+Estandarizada;IND040;Industrial;Cataluña;Desfavorable;7;1277700
+Estandarizada;IND040;Industrial;Cataluña;En tramitación;12;5423538
+Estandarizada;IND040;Industrial;Cataluña;Favorable;41;31147653
+Estandarizada;IND040;Industrial;Comunitat Valenciana;Desistimiento;1;118207
+Estandarizada;IND040;Industrial;Comunitat Valenciana;En tramitación;1;4039820
+Estandarizada;IND040;Industrial;Comunitat Valenciana;Favorable;7;13256958
+Estandarizada;IND040;Industrial;Galicia;Desfavorable;2;648068
+Estandarizada;IND040;Industrial;Galicia;Favorable;7;8129861
+Estandarizada;IND040;Industrial;Illes Balears;Favorable;1;110595
+Estandarizada;IND040;Industrial;La Rioja;Favorable;2;2180422
+Estandarizada;IND040;Industrial;Madrid;Favorable;7;15123943
+Estandarizada;IND040;Industrial;Navarra;Desfavorable;1;538353
+Estandarizada;IND040;Industrial;Navarra;Favorable;11;17141949
+Estandarizada;IND040;Industrial;País Vasco;Desistimiento;1;1616512
+Estandarizada;IND040;Industrial;País Vasco;Favorable;19;20133628
+Estandarizada;IND050;Industrial;Andalucía;Favorable;4;232786
+Estandarizada;IND050;Industrial;Aragón;Desfavorable;2;143720
+Estandarizada;IND050;Industrial;Aragón;En tramitación;1;153392
+Estandarizada;IND050;Industrial;Aragón;Favorable;7;959170
+Estandarizada;IND050;Industrial;Asturias;Favorable;1;123181
+Estandarizada;IND050;Industrial;Canarias;En tramitación;1;33600
+Estandarizada;IND050;Industrial;Cantabria;Favorable;1;202240
+Estandarizada;IND050;Industrial;Castilla y León;Desfavorable;1;44640
+Estandarizada;IND050;Industrial;Castilla y León;En tramitación;1;80000
+Estandarizada;IND050;Industrial;Castilla y León;Favorable;8;1603046
+Estandarizada;IND050;Industrial;Castilla-La Mancha;Desfavorable;1;509325
+Estandarizada;IND050;Industrial;Castilla-La Mancha;En tramitación;1;1273493
+Estandarizada;IND050;Industrial;Castilla-La Mancha;Favorable;5;1192549
+Estandarizada;IND050;Industrial;Cataluña;Desfavorable;9;2811409
+Estandarizada;IND050;Industrial;Cataluña;En tramitación;4;635813
+Estandarizada;IND050;Industrial;Cataluña;Favorable;29;10858930
+Estandarizada;IND050;Industrial;Comunitat Valenciana;Desfavorable;2;2338
+Estandarizada;IND050;Industrial;Comunitat Valenciana;Desistimiento;1;64768
+Estandarizada;IND050;Industrial;Comunitat Valenciana;Favorable;9;952125
+Estandarizada;IND050;Industrial;Extremadura;Favorable;2;520863
+Estandarizada;IND050;Industrial;Galicia;Favorable;2;270768
+Estandarizada;IND050;Industrial;La Rioja;Favorable;4;557274
+Estandarizada;IND050;Industrial;Madrid;Desistimiento;1;62608
+Estandarizada;IND050;Industrial;Madrid;En tramitación;2;127605
+Estandarizada;IND050;Industrial;Madrid;Favorable;6;2253374
+Estandarizada;IND050;Industrial;Murcia;Desistimiento;9;62063
+Estandarizada;IND050;Industrial;Murcia;Favorable;4;991777
+Estandarizada;IND050;Industrial;Navarra;En tramitación;2;104790
+Estandarizada;IND050;Industrial;Navarra;Favorable;6;1371023
+Estandarizada;IND050;Industrial;País Vasco;Desfavorable;1;121326
+Estandarizada;IND050;Industrial;País Vasco;En tramitación;5;228056
+Estandarizada;IND050;Industrial;País Vasco;Favorable;15;4941098
+Estandarizada;IND060;Industrial;Andalucía;Favorable;1;189722
+Estandarizada;IND060;Industrial;Aragón;Favorable;3;498688
+Estandarizada;IND060;Industrial;Castilla y León;En tramitación;1;39916
+Estandarizada;IND060;Industrial;Castilla y León;Favorable;5;694709
+Estandarizada;IND060;Industrial;Castilla-La Mancha;Desistimiento;3;143176
+Estandarizada;IND060;Industrial;Castilla-La Mancha;Favorable;8;923777
+Estandarizada;IND060;Industrial;Cataluña;Desfavorable;2;6100
+Estandarizada;IND060;Industrial;Cataluña;En tramitación;4;1336445
+Estandarizada;IND060;Industrial;Cataluña;Favorable;9;8901350
+Estandarizada;IND060;Industrial;Comunitat Valenciana;Favorable;2;253257
+Estandarizada;IND060;Industrial;Extremadura;Favorable;1;155252
+Estandarizada;IND060;Industrial;Galicia;Favorable;2;204004
+Estandarizada;IND060;Industrial;La Rioja;Desfavorable;1;15196
+Estandarizada;IND060;Industrial;Madrid;Favorable;4;219645
+Estandarizada;IND060;Industrial;Murcia;Favorable;2;130057
+Estandarizada;IND060;Industrial;Navarra;Favorable;3;428107
+Estandarizada;IND060;Industrial;País Vasco;Desfavorable;1;26984
+Estandarizada;IND060;Industrial;País Vasco;En tramitación;3;90977
+Estandarizada;IND060;Industrial;País Vasco;Favorable;8;540490
+Estandarizada;IND070;Industrial;Canarias;Favorable;1;746966
+Estandarizada;IND070;Industrial;Comunitat Valenciana;Favorable;1;9067
+Estandarizada;IND090;Industrial;Andalucía;Desfavorable;2;1237248
+Estandarizada;IND090;Industrial;Andalucía;Desistimiento;2;1992420
+Estandarizada;IND090;Industrial;Andalucía;Favorable;6;6375328
+Estandarizada;IND090;Industrial;Aragón;Desfavorable;7;3556389
+Estandarizada;IND090;Industrial;Aragón;Favorable;9;5627092
+Estandarizada;IND090;Industrial;Asturias;Desfavorable;1;634055
+Estandarizada;IND090;Industrial;Asturias;Favorable;16;5210510
+Estandarizada;IND090;Industrial;Canarias;Desfavorable;2;1287801
+Estandarizada;IND090;Industrial;Canarias;Favorable;1;1233792
+Estandarizada;IND090;Industrial;Cantabria;Desfavorable;1;205148
+Estandarizada;IND090;Industrial;Cantabria;Favorable;1;680141
+Estandarizada;IND090;Industrial;Castilla y León;Favorable;8;3607655
+Estandarizada;IND090;Industrial;Castilla-La Mancha;Favorable;3;3555792
+Estandarizada;IND090;Industrial;Cataluña;Desfavorable;6;2626120
+Estandarizada;IND090;Industrial;Cataluña;Favorable;38;15471033
+Estandarizada;IND090;Industrial;Comunitat Valenciana;Desfavorable;3;633482
+Estandarizada;IND090;Industrial;Comunitat Valenciana;Favorable;26;12919854
+Estandarizada;IND090;Industrial;Extremadura;Favorable;9;10277625
+Estandarizada;IND090;Industrial;Galicia;Favorable;6;2095718
+Estandarizada;IND090;Industrial;La Rioja;Favorable;3;2182257
+Estandarizada;IND090;Industrial;Madrid;Desfavorable;5;3123007
+Estandarizada;IND090;Industrial;Madrid;Favorable;8;2172044
+Estandarizada;IND090;Industrial;Murcia;Desfavorable;1;414720
+Estandarizada;IND090;Industrial;Murcia;Favorable;3;1140120
+Estandarizada;IND090;Industrial;Navarra;Desfavorable;1;614006
+Estandarizada;IND090;Industrial;Navarra;Favorable;6;2152891
+Estandarizada;IND090;Industrial;País Vasco;Favorable;8;4315677
+Estandarizada;IND110;Industrial;Andalucía;Desfavorable;1;759852
+Estandarizada;IND110;Industrial;Andalucía;Favorable;2;853164
+Estandarizada;IND110;Industrial;Aragón;Favorable;1;1863814
+Estandarizada;IND110;Industrial;Asturias;Favorable;1;216892
+Estandarizada;IND110;Industrial;Canarias;Favorable;1;972873
+Estandarizada;IND110;Industrial;Cantabria;Favorable;1;669222
+Estandarizada;IND110;Industrial;Castilla y León;Desfavorable;1;544768
+Estandarizada;IND110;Industrial;Castilla y León;Favorable;5;2326146
+Estandarizada;IND110;Industrial;Cataluña;Desfavorable;5;4411498
+Estandarizada;IND110;Industrial;Cataluña;Desistimiento;1;125407
+Estandarizada;IND110;Industrial;Cataluña;Favorable;15;10939037
+Estandarizada;IND110;Industrial;Comunitat Valenciana;Desfavorable;4;1942836
+Estandarizada;IND110;Industrial;Comunitat Valenciana;En tramitación;1;98107
+Estandarizada;IND110;Industrial;Comunitat Valenciana;Favorable;11;3574446
+Estandarizada;IND110;Industrial;Galicia;En tramitación;1;435916
+Estandarizada;IND110;Industrial;La Rioja;Favorable;1;514500
+Estandarizada;IND110;Industrial;Madrid;Desfavorable;1;174620
+Estandarizada;IND110;Industrial;Murcia;Favorable;1;97288
+Estandarizada;IND110;Industrial;País Vasco;Favorable;2;671586
+Estandarizada;IND120;Industrial;Castilla y León;En tramitación;1;217647
+Estandarizada;IND120;Industrial;Castilla y León;Favorable;1;703772
+Estandarizada;IND120;Industrial;Cataluña;En tramitación;2;115992
+Estandarizada;IND140;Industrial;Andalucía;En tramitación;2;1872611
+Estandarizada;IND140;Industrial;Andalucía;Favorable;5;1367839
+Estandarizada;IND140;Industrial;Aragón;Favorable;4;1485164
+Estandarizada;IND140;Industrial;Asturias;Favorable;4;2493681
+Estandarizada;IND140;Industrial;Canarias;Favorable;3;492276
+Estandarizada;IND140;Industrial;Castilla y León;En tramitación;1;59751
+Estandarizada;IND140;Industrial;Castilla y León;Favorable;6;2282518
+Estandarizada;IND140;Industrial;Castilla-La Mancha;Favorable;12;3167438
+Estandarizada;IND140;Industrial;Cataluña;Desfavorable;2;339918
+Estandarizada;IND140;Industrial;Cataluña;Desistimiento;1;625878
+Estandarizada;IND140;Industrial;Cataluña;En tramitación;5;1183477
+Estandarizada;IND140;Industrial;Cataluña;Favorable;50;32059815
+Estandarizada;IND140;Industrial;Comunitat Valenciana;Desfavorable;2;1564463
+Estandarizada;IND140;Industrial;Comunitat Valenciana;En tramitación;1;288260
+Estandarizada;IND140;Industrial;Comunitat Valenciana;Favorable;14;4165250
+Estandarizada;IND140;Industrial;Extremadura;Favorable;3;392736
+Estandarizada;IND140;Industrial;Galicia;Desfavorable;1;580520
+Estandarizada;IND140;Industrial;Galicia;Favorable;10;2011565
+Estandarizada;IND140;Industrial;La Rioja;Favorable;2;1062098
+Estandarizada;IND140;Industrial;Madrid;Desfavorable;1;2722751
+Estandarizada;IND140;Industrial;Madrid;En tramitación;1;53707
+Estandarizada;IND140;Industrial;Madrid;Favorable;17;13270388
+Estandarizada;IND140;Industrial;Murcia;En tramitación;2;397849
+Estandarizada;IND140;Industrial;Murcia;Favorable;12;6053416
+Estandarizada;IND140;Industrial;Navarra;Favorable;5;4452201
+Estandarizada;IND140;Industrial;País Vasco;Favorable;5;3805979
+Estandarizada;IND150;Industrial;Andalucía;Desfavorable;7;2372494
+Estandarizada;IND150;Industrial;Andalucía;En tramitación;1;270248
+Estandarizada;IND150;Industrial;Andalucía;Favorable;12;9663800
+Estandarizada;IND150;Industrial;Aragón;Desfavorable;2;8221487
+Estandarizada;IND150;Industrial;Aragón;Favorable;2;879043
+Estandarizada;IND150;Industrial;Asturias;Favorable;6;2810744
+Estandarizada;IND150;Industrial;Canarias;Desfavorable;1;116264
+Estandarizada;IND150;Industrial;Canarias;Favorable;4;2222725
+Estandarizada;IND150;Industrial;Cantabria;Desfavorable;1;773483
+Estandarizada;IND150;Industrial;Cantabria;Desistimiento;1;626084
+Estandarizada;IND150;Industrial;Cantabria;Favorable;1;426961
+Estandarizada;IND150;Industrial;Castilla y León;Desfavorable;1;1878309
+Estandarizada;IND150;Industrial;Castilla y León;En tramitación;1;1851151
+Estandarizada;IND150;Industrial;Castilla y León;Favorable;16;10355001
+Estandarizada;IND150;Industrial;Castilla-La Mancha;En tramitación;1;5212987
+Estandarizada;IND150;Industrial;Castilla-La Mancha;Favorable;7;23244693
+Estandarizada;IND150;Industrial;Cataluña;Desfavorable;3;4324097
+Estandarizada;IND150;Industrial;Cataluña;En tramitación;4;1659281
+Estandarizada;IND150;Industrial;Cataluña;Favorable;15;9992252
+Estandarizada;IND150;Industrial;Comunitat Valenciana;Desfavorable;4;2731412
+Estandarizada;IND150;Industrial;Comunitat Valenciana;Desistimiento;1;183438
+Estandarizada;IND150;Industrial;Comunitat Valenciana;En tramitación;2;343864
+Estandarizada;IND150;Industrial;Comunitat Valenciana;Favorable;14;14022445
+Estandarizada;IND150;Industrial;Extremadura;Favorable;1;4278597
+Estandarizada;IND150;Industrial;Galicia;Desfavorable;4;39573633
+Estandarizada;IND150;Industrial;Galicia;Desistimiento;1;1655418
+Estandarizada;IND150;Industrial;Galicia;Favorable;13;26804517
+Estandarizada;IND150;Industrial;Illes Balears;Favorable;2;1014571
+Estandarizada;IND150;Industrial;La Rioja;Favorable;1;211622
+Estandarizada;IND150;Industrial;Madrid;En tramitación;1;860649
+Estandarizada;IND150;Industrial;Madrid;Favorable;10;6948608
+Estandarizada;IND150;Industrial;Murcia;Desfavorable;2;451987
+Estandarizada;IND150;Industrial;Murcia;En tramitación;1;2229803
+Estandarizada;IND150;Industrial;Murcia;Favorable;16;30486036
+Estandarizada;IND150;Industrial;Navarra;Favorable;2;38541246
+Estandarizada;IND150;Industrial;País Vasco;Favorable;8;5806154
+Estandarizada;IND160;Industrial;Castilla y León;Desfavorable;1;3402159
+Estandarizada;IND160;Industrial;Castilla y León;Favorable;1;2722183
+Estandarizada;IND160;Industrial;Comunitat Valenciana;Desistimiento;1;84495
+Estandarizada;IND160;Industrial;Comunitat Valenciana;Favorable;1;1117863
+Estandarizada;IND160;Industrial;Murcia;Favorable;1;476916
+Estandarizada;IND170;Industrial;Andalucía;Desfavorable;1;286994
+Estandarizada;IND170;Industrial;Aragón;Favorable;1;233790
+Estandarizada;IND170;Industrial;Castilla y León;Desfavorable;1;558360
+Estandarizada;IND170;Industrial;Castilla y León;Favorable;2;69044
+Estandarizada;IND170;Industrial;Castilla-La Mancha;Favorable;1;14600
+Estandarizada;IND170;Industrial;Cataluña;Desfavorable;1;16505
+Estandarizada;IND170;Industrial;Cataluña;Favorable;6;333485
+Estandarizada;IND170;Industrial;Comunitat Valenciana;Desfavorable;2;48743
+Estandarizada;IND170;Industrial;Comunitat Valenciana;Favorable;2;28631
+Estandarizada;IND170;Industrial;Extremadura;Favorable;10;417582
+Estandarizada;IND170;Industrial;Murcia;Favorable;1;61027
+Estandarizada;IND170;Industrial;Navarra;Favorable;3;1072645
+Estandarizada;IND170;Industrial;País Vasco;Favorable;1;30335
+Estandarizada;IND180;Industrial;Aragón;Desfavorable;2;810313
+Estandarizada;IND180;Industrial;Aragón;En tramitación;1;688476
+Estandarizada;IND180;Industrial;Cataluña;En tramitación;2;6556719
+Estandarizada;IND180;Industrial;Cataluña;Favorable;3;5851093
+Estandarizada;IND180;Industrial;Comunitat Valenciana;Favorable;2;974170
+Estandarizada;IND180;Industrial;Navarra;Favorable;4;2510222
+Estandarizada;IND200;Industrial;Cataluña;Favorable;1;19020
+Estandarizada;IND200;Industrial;Comunitat Valenciana;Desfavorable;1;7046
+Estandarizada;IND200;Industrial;Comunitat Valenciana;Favorable;2;8865690
+Estandarizada;IND200;Industrial;Madrid;Favorable;1;100750
+Estandarizada;IND210;Industrial;Andalucía;Desfavorable;1;262787
+Estandarizada;IND210;Industrial;Andalucía;Favorable;4;7877163
+Estandarizada;IND210;Industrial;Aragón;Desfavorable;2;17519457
+Estandarizada;IND210;Industrial;Aragón;Desistimiento;2;5250833
+Estandarizada;IND210;Industrial;Aragón;Favorable;4;9671846
+Estandarizada;IND210;Industrial;Canarias;Favorable;1;746259
+Estandarizada;IND210;Industrial;Castilla y León;Favorable;5;12417293
+Estandarizada;IND210;Industrial;Cataluña;Favorable;14;43381551
+Estandarizada;IND210;Industrial;Comunitat Valenciana;Desfavorable;5;41762412
+Estandarizada;IND210;Industrial;Comunitat Valenciana;Desistimiento;1;1232078
+Estandarizada;IND210;Industrial;Comunitat Valenciana;Favorable;4;18010978
+Estandarizada;IND210;Industrial;Extremadura;Favorable;1;4842720
+Estandarizada;IND210;Industrial;Galicia;Favorable;6;23943329
+Estandarizada;IND210;Industrial;La Rioja;Desfavorable;1;23809500
+Estandarizada;IND210;Industrial;La Rioja;Favorable;3;17756133
+Estandarizada;IND210;Industrial;Madrid;Favorable;6;7952465
+Estandarizada;IND210;Industrial;Murcia;Favorable;7;8766595
+Estandarizada;IND210;Industrial;Navarra;Desfavorable;2;2586073
+Estandarizada;IND210;Industrial;Navarra;En tramitación;1;630294
+Estandarizada;IND210;Industrial;Navarra;Favorable;5;12131538
+Estandarizada;IND220;Industrial;Andalucía;Desfavorable;1;7421006
+Estandarizada;IND220;Industrial;Andalucía;Favorable;1;1135844
+Estandarizada;IND220;Industrial;Castilla y León;Desfavorable;1;104020
+Estandarizada;IND220;Industrial;Galicia;En tramitación;1;1767890
+Estandarizada;IND220;Industrial;Galicia;Favorable;4;14200183
+Estandarizada;IND220;Industrial;Navarra;Favorable;1;2724181
+Estandarizada;IND230;Industrial;Andalucía;Desfavorable;6;24331704
+Estandarizada;IND230;Industrial;Andalucía;En tramitación;1;2445150
+Estandarizada;IND230;Industrial;Andalucía;Favorable;3;10505712
+Estandarizada;IND230;Industrial;Aragón;Desfavorable;2;5888014
+Estandarizada;IND230;Industrial;Aragón;Favorable;2;2181222
+Estandarizada;IND230;Industrial;Asturias;Favorable;2;92245438
+Estandarizada;IND230;Industrial;Cantabria;Desfavorable;2;7808552
+Estandarizada;IND230;Industrial;Cantabria;Favorable;1;2613673
+Estandarizada;IND230;Industrial;Castilla y León;Desfavorable;6;20423894
+Estandarizada;IND230;Industrial;Castilla y León;En tramitación;2;6315756
+Estandarizada;IND230;Industrial;Castilla y León;Favorable;10;52182757
+Estandarizada;IND230;Industrial;Castilla-La Mancha;Desfavorable;5;62699987
+Estandarizada;IND230;Industrial;Castilla-La Mancha;En tramitación;2;5261149
+Estandarizada;IND230;Industrial;Castilla-La Mancha;Favorable;6;36104169
+Estandarizada;IND230;Industrial;Cataluña;Desfavorable;4;26469386
+Estandarizada;IND230;Industrial;Cataluña;Desistimiento;1;4042783
+Estandarizada;IND230;Industrial;Cataluña;En tramitación;3;8231071
+Estandarizada;IND230;Industrial;Cataluña;Favorable;19;79723195
+Estandarizada;IND230;Industrial;Comunitat Valenciana;Desfavorable;2;5603473
+Estandarizada;IND230;Industrial;Comunitat Valenciana;Desistimiento;1;2052008
+Estandarizada;IND230;Industrial;Comunitat Valenciana;En tramitación;1;536905
+Estandarizada;IND230;Industrial;Comunitat Valenciana;Favorable;4;9085327
+Estandarizada;IND230;Industrial;Extremadura;Favorable;1;511306
+Estandarizada;IND230;Industrial;Galicia;Desfavorable;2;32712009
+Estandarizada;IND230;Industrial;Galicia;En tramitación;1;1767259
+Estandarizada;IND230;Industrial;Galicia;Favorable;2;3878613
+Estandarizada;IND230;Industrial;Madrid;Desfavorable;2;11328748
+Estandarizada;IND230;Industrial;Madrid;Favorable;2;11647223
+Estandarizada;IND230;Industrial;Murcia;Desfavorable;1;4436386
+Estandarizada;IND230;Industrial;Murcia;En tramitación;1;2562485
+Estandarizada;IND230;Industrial;Murcia;Favorable;6;10374308
+Estandarizada;IND230;Industrial;Navarra;En tramitación;1;1128575
+Estandarizada;IND230;Industrial;Navarra;Favorable;3;4742091
+Estandarizada;IND230;Industrial;País Vasco;En tramitación;1;643024
+Estandarizada;IND230;Industrial;País Vasco;Favorable;1;3725094
+Estandarizada;IND240;Industrial;Andalucía;Desfavorable;3;747292
+Estandarizada;IND240;Industrial;Andalucía;Desistimiento;1;210487
+Estandarizada;IND240;Industrial;Andalucía;En tramitación;14;6315969
+Estandarizada;IND240;Industrial;Andalucía;Favorable;111;88935053
+Estandarizada;IND240;Industrial;Aragón;Desfavorable;14;36785003
+Estandarizada;IND240;Industrial;Aragón;Favorable;38;29535827
+Estandarizada;IND240;Industrial;Asturias;Desfavorable;3;722323
+Estandarizada;IND240;Industrial;Asturias;Desistimiento;3;722323
+Estandarizada;IND240;Industrial;Asturias;Favorable;8;3316463
+Estandarizada;IND240;Industrial;Canarias;Favorable;7;2420309
+Estandarizada;IND240;Industrial;Cantabria;Desfavorable;1;189907
+Estandarizada;IND240;Industrial;Cantabria;Favorable;5;6054462
+Estandarizada;IND240;Industrial;Castilla y León;Desfavorable;12;12012357
+Estandarizada;IND240;Industrial;Castilla y León;Desistimiento;3;1357914
+Estandarizada;IND240;Industrial;Castilla y León;En tramitación;38;5775772
+Estandarizada;IND240;Industrial;Castilla y León;Favorable;100;73887482
+Estandarizada;IND240;Industrial;Castilla-La Mancha;Desfavorable;14;17995006
+Estandarizada;IND240;Industrial;Castilla-La Mancha;Desistimiento;6;475892
+Estandarizada;IND240;Industrial;Castilla-La Mancha;En tramitación;3;1862350
+Estandarizada;IND240;Industrial;Castilla-La Mancha;Favorable;98;62544233
+Estandarizada;IND240;Industrial;Cataluña;Desfavorable;27;45558362
+Estandarizada;IND240;Industrial;Cataluña;Desistimiento;18;15326741
+Estandarizada;IND240;Industrial;Cataluña;En tramitación;7;7967218
+Estandarizada;IND240;Industrial;Cataluña;Favorable;253;339188330
+Estandarizada;IND240;Industrial;Comunitat Valenciana;Desfavorable;11;3606777
+Estandarizada;IND240;Industrial;Comunitat Valenciana;Desistimiento;3;459562
+Estandarizada;IND240;Industrial;Comunitat Valenciana;En tramitación;4;3334787
+Estandarizada;IND240;Industrial;Comunitat Valenciana;Favorable;69;32981152
+Estandarizada;IND240;Industrial;Extremadura;En tramitación;2;156321
+Estandarizada;IND240;Industrial;Extremadura;Favorable;50;46922314
+Estandarizada;IND240;Industrial;Galicia;Desfavorable;16;28542143
+Estandarizada;IND240;Industrial;Galicia;Desistimiento;6;11050962
+Estandarizada;IND240;Industrial;Galicia;En tramitación;1;424495
+Estandarizada;IND240;Industrial;Galicia;Favorable;47;48717263
+Estandarizada;IND240;Industrial;La Rioja;Desfavorable;2;1177457
+Estandarizada;IND240;Industrial;La Rioja;Favorable;3;1289263
+Estandarizada;IND240;Industrial;Madrid;Desfavorable;1;1745951
+Estandarizada;IND240;Industrial;Madrid;Desistimiento;1;675135
+Estandarizada;IND240;Industrial;Madrid;Favorable;27;23093718
+Estandarizada;IND240;Industrial;Murcia;Desfavorable;7;11584372
+Estandarizada;IND240;Industrial;Murcia;En tramitación;3;3681684
+Estandarizada;IND240;Industrial;Murcia;Favorable;55;71249874
+Estandarizada;IND240;Industrial;Navarra;Desfavorable;6;10538559
+Estandarizada;IND240;Industrial;Navarra;Desistimiento;1;1744674
+Estandarizada;IND240;Industrial;Navarra;En tramitación;3;866758
+Estandarizada;IND240;Industrial;Navarra;Favorable;23;19546869
+Estandarizada;IND240;Industrial;País Vasco;Desistimiento;2;1552266
+Estandarizada;IND240;Industrial;País Vasco;Favorable;48;103730257
+Estandarizada;IND250;Industrial;Andalucía;En tramitación;1;14400000
+Estandarizada;IND250;Industrial;Aragón;Favorable;1;332735
+Estandarizada;IND250;Industrial;Castilla y León;Favorable;1;997685
+Estandarizada;IND250;Industrial;Castilla-La Mancha;Favorable;2;7130590
+Estandarizada;IND250;Industrial;Comunitat Valenciana;Favorable;1;288435
+Estandarizada;IND250;Industrial;Madrid;Desfavorable;1;11676747
+Estandarizada;IND250;Industrial;Madrid;Favorable;1;11676747
+Estandarizada;IND260;Industrial;Cataluña;Desfavorable;1;153081
+Estandarizada;IND260;Industrial;Cataluña;Favorable;1;92506
+Estandarizada;IND260;Industrial;Comunitat Valenciana;Desistimiento;1;142262
+Estandarizada;IND260;Industrial;Comunitat Valenciana;Favorable;4;185151
+Estandarizada;IND260;Industrial;Madrid;Favorable;1;131400
+Estandarizada;IND260;Industrial;Navarra;Favorable;2;105173
+Estandarizada;IND260;Industrial;País Vasco;Favorable;1;564845
+Estandarizada;IND270;Industrial;Madrid;Favorable;1;19709
+Estandarizada;IND280;Industrial;Andalucía;Desfavorable;8;485314
+Estandarizada;IND280;Industrial;Canarias;En tramitación;2;114497
+Estandarizada;IND280;Industrial;Canarias;Favorable;4;1467919
+Estandarizada;IND280;Industrial;Castilla y León;Favorable;2;122109
+Estandarizada;IND280;Industrial;Cataluña;Favorable;14;2075194
+Estandarizada;IND280;Industrial;Comunitat Valenciana;En tramitación;2;142047
+Estandarizada;IND280;Industrial;Comunitat Valenciana;Favorable;10;1284274
+Estandarizada;IND280;Industrial;Galicia;Desfavorable;1;240932
+Estandarizada;IND280;Industrial;Murcia;Favorable;1;153649
+Estandarizada;IND290;Industrial;Andalucía;En tramitación;1;280017
+Estandarizada;IND290;Industrial;Aragón;Desfavorable;2;8286240
+Estandarizada;IND290;Industrial;Aragón;Favorable;1;2414774
+Estandarizada;IND290;Industrial;Asturias;Favorable;1;86535
+Estandarizada;IND290;Industrial;Castilla-La Mancha;Favorable;1;2862260
+Estandarizada;IND290;Industrial;Cataluña;Desfavorable;5;8110282
+Estandarizada;IND290;Industrial;Cataluña;Desistimiento;2;4493076
+Estandarizada;IND290;Industrial;Cataluña;En tramitación;1;3224841
+Estandarizada;IND290;Industrial;Cataluña;Favorable;5;12659225
+Estandarizada;IND290;Industrial;Comunitat Valenciana;Desfavorable;1;4826794
+Estandarizada;IND290;Industrial;Comunitat Valenciana;Desistimiento;1;5210074
+Estandarizada;IND290;Industrial;Comunitat Valenciana;En tramitación;2;11279279
+Estandarizada;IND290;Industrial;Comunitat Valenciana;Favorable;3;8413294
+Estandarizada;IND290;Industrial;Galicia;Favorable;1;1001002
+Estandarizada;IND290;Industrial;Illes Balears;Favorable;1;71045
+Estandarizada;IND290;Industrial;La Rioja;Favorable;1;867294
+Estandarizada;IND290;Industrial;Madrid;Favorable;1;3220530
+Estandarizada;IND290;Industrial;Murcia;En tramitación;3;9618036
+Estandarizada;IND290;Industrial;Murcia;Favorable;1;21784396
+Estandarizada;IND290;Industrial;Navarra;Favorable;2;974748
+Estandarizada;IND290;Terciario;Murcia;Favorable;1;3334276
+Estandarizada;RES010;Residencial;Andalucía;Desfavorable;10;562713
+Estandarizada;RES010;Residencial;Andalucía;En tramitación;1;8220
+Estandarizada;RES010;Residencial;Andalucía;Favorable;3;161678
+Estandarizada;RES010;Residencial;Aragón;Desfavorable;22;339272
+Estandarizada;RES010;Residencial;Aragón;Desistimiento;11;136146
+Estandarizada;RES010;Residencial;Aragón;Favorable;97;3225725
+Estandarizada;RES010;Residencial;Asturias;Desfavorable;1;7528
+Estandarizada;RES010;Residencial;Asturias;En tramitación;3;1165226
+Estandarizada;RES010;Residencial;Asturias;Favorable;161;10551286
+Estandarizada;RES010;Residencial;Cantabria;Desfavorable;12;2648504
+Estandarizada;RES010;Residencial;Cantabria;Desistimiento;3;1102600
+Estandarizada;RES010;Residencial;Cantabria;En tramitación;3;823491
+Estandarizada;RES010;Residencial;Cantabria;Favorable;15;3909550
+Estandarizada;RES010;Residencial;Castilla y León;Desfavorable;283;9867523
+Estandarizada;RES010;Residencial;Castilla y León;Desistimiento;95;2507174
+Estandarizada;RES010;Residencial;Castilla y León;En tramitación;42;6240544
+Estandarizada;RES010;Residencial;Castilla y León;Favorable;4863;134058838
+Estandarizada;RES010;Residencial;Castilla-La Mancha;Desfavorable;30;1312476
+Estandarizada;RES010;Residencial;Castilla-La Mancha;Desistimiento;3;52094
+Estandarizada;RES010;Residencial;Castilla-La Mancha;En tramitación;2;1800453
+Estandarizada;RES010;Residencial;Castilla-La Mancha;Favorable;110;7445172
+Estandarizada;RES010;Residencial;Cataluña;Desfavorable;5;817227
+Estandarizada;RES010;Residencial;Cataluña;Desistimiento;2;64945
+Estandarizada;RES010;Residencial;Cataluña;En tramitación;7;668541
+Estandarizada;RES010;Residencial;Cataluña;Favorable;78;6107848
+Estandarizada;RES010;Residencial;Comunitat Valenciana;Desfavorable;1;259699
+Estandarizada;RES010;Residencial;Comunitat Valenciana;Desistimiento;1;66487
+Estandarizada;RES010;Residencial;Comunitat Valenciana;Favorable;2;97937
+Estandarizada;RES010;Residencial;Extremadura;En tramitación;2;759811
+Estandarizada;RES010;Residencial;Extremadura;Favorable;7;3018206
+Estandarizada;RES010;Residencial;Galicia;Desfavorable;5;1210681
+Estandarizada;RES010;Residencial;Galicia;Desistimiento;13;263815
+Estandarizada;RES010;Residencial;Galicia;En tramitación;8;387758
+Estandarizada;RES010;Residencial;Galicia;Favorable;426;16811566
+Estandarizada;RES010;Residencial;La Rioja;Desfavorable;2;85863
+Estandarizada;RES010;Residencial;La Rioja;En tramitación;12;709795
+Estandarizada;RES010;Residencial;Madrid;Desfavorable;46;4257461
+Estandarizada;RES010;Residencial;Madrid;Desistimiento;24;4829428
+Estandarizada;RES010;Residencial;Madrid;En tramitación;81;22906040
+Estandarizada;RES010;Residencial;Madrid;Favorable;899;166934086
+Estandarizada;RES010;Residencial;Murcia;Favorable;12;1059812
+Estandarizada;RES010;Residencial;Navarra;Desfavorable;8;235030
+Estandarizada;RES010;Residencial;Navarra;Desistimiento;6;723617
+Estandarizada;RES010;Residencial;Navarra;En tramitación;3;1314205
+Estandarizada;RES010;Residencial;Navarra;Favorable;168;19250164
+Estandarizada;RES010;Residencial;País Vasco;Desfavorable;1;60208
+Estandarizada;RES010;Residencial;País Vasco;Desistimiento;5;758328
+Estandarizada;RES010;Residencial;País Vasco;En tramitación;13;1981376
+Estandarizada;RES010;Residencial;País Vasco;Favorable;220;41056815
+Estandarizada;RES010;Terciario;Castilla y León;Favorable;15;285287
+Estandarizada;RES010S;Residencial;Aragón;Favorable;1;32972
+Estandarizada;RES010S;Residencial;Castilla-La Mancha;Favorable;1;248825
+Estandarizada;RES010S;Residencial;Cataluña;Favorable;1;41527
+Estandarizada;RES010S;Residencial;Madrid;Favorable;1;9984
+Estandarizada;RES011;Residencial;Castilla y León;Desistimiento;1;20499
+Estandarizada;RES011;Residencial;Castilla y León;Favorable;3;55594
+Estandarizada;RES011;Residencial;Castilla-La Mancha;Favorable;1;53136
+Estandarizada;RES011;Residencial;Galicia;Desistimiento;1;13835
+Estandarizada;RES011;Residencial;Madrid;Favorable;1;11697
+Estandarizada;RES011S;Residencial;Madrid;Favorable;1;19985
+Estandarizada;RES020;Residencial;Andalucía;Desfavorable;9;184195
+Estandarizada;RES020;Residencial;Andalucía;Favorable;12;247351
+Estandarizada;RES020;Residencial;Aragón;Desfavorable;140;2265754
+Estandarizada;RES020;Residencial;Aragón;Desistimiento;15;234579
+Estandarizada;RES020;Residencial;Aragón;Favorable;769;12041303
+Estandarizada;RES020;Residencial;Asturias;Desfavorable;13;191196
+Estandarizada;RES020;Residencial;Asturias;Favorable;315;4633621
+Estandarizada;RES020;Residencial;Cantabria;Desfavorable;56;1041231
+Estandarizada;RES020;Residencial;Cantabria;Desistimiento;6;163921
+Estandarizada;RES020;Residencial;Cantabria;Favorable;23;259668
+Estandarizada;RES020;Residencial;Castilla y León;Desfavorable;1621;32281628
+Estandarizada;RES020;Residencial;Castilla y León;Desistimiento;440;9016523
+Estandarizada;RES020;Residencial;Castilla y León;En tramitación;160;5584486
+Estandarizada;RES020;Residencial;Castilla y León;Favorable;29658;559925727
+Estandarizada;RES020;Residencial;Castilla-La Mancha;Desfavorable;137;2136848
+Estandarizada;RES020;Residencial;Castilla-La Mancha;Desistimiento;28;403518
+Estandarizada;RES020;Residencial;Castilla-La Mancha;En tramitación;15;267465
+Estandarizada;RES020;Residencial;Castilla-La Mancha;Favorable;1959;29662195
+Estandarizada;RES020;Residencial;Cataluña;Desfavorable;18;439873
+Estandarizada;RES020;Residencial;Cataluña;Desistimiento;11;134484
+Estandarizada;RES020;Residencial;Cataluña;Favorable;51;862031
+Estandarizada;RES020;Residencial;Comunitat Valenciana;Desfavorable;57;1252295
+Estandarizada;RES020;Residencial;Comunitat Valenciana;Desistimiento;15;308158
+Estandarizada;RES020;Residencial;Comunitat Valenciana;Favorable;1;15677
+Estandarizada;RES020;Residencial;Extremadura;Desfavorable;59;556437
+Estandarizada;RES020;Residencial;Extremadura;Favorable;6;73910
+Estandarizada;RES020;Residencial;Galicia;Desfavorable;170;4007904
+Estandarizada;RES020;Residencial;Galicia;Desistimiento;163;3787015
+Estandarizada;RES020;Residencial;Galicia;Favorable;1768;36386120
+Estandarizada;RES020;Residencial;La Rioja;Desfavorable;67;1141533
+Estandarizada;RES020;Residencial;La Rioja;En tramitación;4;57018
+Estandarizada;RES020;Residencial;La Rioja;Favorable;76;1292275
+Estandarizada;RES020;Residencial;Madrid;Desfavorable;128;2170733
+Estandarizada;RES020;Residencial;Madrid;Desistimiento;75;1377784
+Estandarizada;RES020;Residencial;Madrid;Favorable;2032;33241887
+Estandarizada;RES020;Residencial;Murcia;Desfavorable;1;119074
+Estandarizada;RES020;Residencial;Murcia;Favorable;6;105486
+Estandarizada;RES020;Residencial;Navarra;Desfavorable;234;3830506
+Estandarizada;RES020;Residencial;Navarra;Desistimiento;90;1826326
+Estandarizada;RES020;Residencial;Navarra;Favorable;990;16402535
+Estandarizada;RES020;Residencial;País Vasco;Desfavorable;74;1217584
+Estandarizada;RES020;Residencial;País Vasco;Favorable;5;334497
+Estandarizada;RES020S;Residencial;Castilla y León;Desfavorable;1;12727
+Estandarizada;RES020S;Residencial;Castilla y León;Favorable;6;68149
+Estandarizada;RES021;Residencial;Castilla y León;Desfavorable;1;35639
+Estandarizada;RES021;Residencial;Castilla y León;Favorable;11;171710
+Estandarizada;RES021;Residencial;Castilla-La Mancha;Favorable;2;29656
+Estandarizada;RES021;Residencial;Madrid;Favorable;1;8906
+Estandarizada;RES022;Residencial;Andalucía;En tramitación;51;481140
+Estandarizada;RES022;Residencial;Andalucía;Favorable;63;608185
+Estandarizada;RES022;Residencial;Aragón;Desfavorable;5;90125
+Estandarizada;RES022;Residencial;Aragón;En tramitación;370;4403892
+Estandarizada;RES022;Residencial;Aragón;Favorable;54;642446
+Estandarizada;RES022;Residencial;Asturias;En tramitación;3;40300
+Estandarizada;RES022;Residencial;Castilla y León;Desfavorable;59;663764
+Estandarizada;RES022;Residencial;Castilla y León;Desistimiento;114;1208851
+Estandarizada;RES022;Residencial;Castilla y León;En tramitación;3985;46386469
+Estandarizada;RES022;Residencial;Castilla y León;Favorable;927;11152860
+Estandarizada;RES022;Residencial;Castilla-La Mancha;Desistimiento;15;144370
+Estandarizada;RES022;Residencial;Castilla-La Mancha;En tramitación;665;6827762
+Estandarizada;RES022;Residencial;Castilla-La Mancha;Favorable;180;2019036
+Estandarizada;RES022;Residencial;Cataluña;En tramitación;67;813425
+Estandarizada;RES022;Residencial;Cataluña;Favorable;8;110025
+Estandarizada;RES022;Residencial;Comunitat Valenciana;En tramitación;15;122625
+Estandarizada;RES022;Residencial;Extremadura;Desfavorable;22;231397
+Estandarizada;RES022;Residencial;Extremadura;En tramitación;13;145061
+Estandarizada;RES022;Residencial;Extremadura;Favorable;9;105700
+Estandarizada;RES022;Residencial;Galicia;Desfavorable;15;190487
+Estandarizada;RES022;Residencial;Galicia;En tramitación;1003;13656801
+Estandarizada;RES022;Residencial;Galicia;Favorable;215;2769329
+Estandarizada;RES022;Residencial;La Rioja;En tramitación;15;280468
+Estandarizada;RES022;Residencial;Madrid;En tramitación;322;3402989
+Estandarizada;RES022;Residencial;Madrid;Favorable;101;1205392
+Estandarizada;RES022;Residencial;Navarra;En tramitación;270;2527559
+Estandarizada;RES022;Residencial;Navarra;Favorable;60;524484
+Estandarizada;RES030;Residencial;Asturias;En tramitación;3;52024
+Estandarizada;RES030;Residencial;Castilla-La Mancha;En tramitación;1;5900
+Estandarizada;RES030;Residencial;Navarra;Favorable;1;30871
+Estandarizada;RES040;Residencial;Andalucía;Favorable;2;1019435
+Estandarizada;RES040;Residencial;Asturias;En tramitación;2;350296
+Estandarizada;RES040;Residencial;Asturias;Favorable;4;860444
+Estandarizada;RES040;Residencial;Castilla y León;Desfavorable;2;1102376
+Estandarizada;RES040;Residencial;Castilla y León;En tramitación;5;1924798
+Estandarizada;RES040;Residencial;Castilla y León;Favorable;36;10680342
+Estandarizada;RES040;Residencial;Castilla-La Mancha;Desfavorable;3;1705269
+Estandarizada;RES040;Residencial;Castilla-La Mancha;Favorable;14;4419792
+Estandarizada;RES040;Residencial;Extremadura;Favorable;1;335403
+Estandarizada;RES040;Residencial;Madrid;Desfavorable;14;460178
+Estandarizada;RES040;Residencial;Madrid;Desistimiento;1;1049629
+Estandarizada;RES040;Residencial;Madrid;En tramitación;1;136069
+Estandarizada;RES040;Residencial;Madrid;Favorable;29;10032679
+Estandarizada;RES040;Residencial;Navarra;Favorable;4;1130364
+Estandarizada;RES040;Residencial;País Vasco;Desfavorable;2;350296
+Estandarizada;RES040;Residencial;País Vasco;Favorable;1;161688
+Estandarizada;RES050;Residencial;Madrid;Favorable;2;30005
+Estandarizada;RES050S;Residencial;Castilla-La Mancha;Favorable;1;7453
+Estandarizada;RES054;Residencial;Castilla y León;Desfavorable;1;32194
+Estandarizada;RES054S;Residencial;Madrid;Favorable;1;25956
+Estandarizada;RES060;Residencial;Andalucía;Desfavorable;12;377301
+Estandarizada;RES060;Residencial;Andalucía;Desistimiento;2;48719
+Estandarizada;RES060;Residencial;Andalucía;En tramitación;1;17564
+Estandarizada;RES060;Residencial;Andalucía;Favorable;45;1120563
+Estandarizada;RES060;Residencial;Aragón;Desfavorable;8;181641
+Estandarizada;RES060;Residencial;Aragón;En tramitación;4;114928
+Estandarizada;RES060;Residencial;Aragón;Favorable;84;2305606
+Estandarizada;RES060;Residencial;Asturias;En tramitación;5;145354
+Estandarizada;RES060;Residencial;Asturias;Favorable;67;1838669
+Estandarizada;RES060;Residencial;Canarias;Desfavorable;2;1670880
+Estandarizada;RES060;Residencial;Canarias;Favorable;2;833147
+Estandarizada;RES060;Residencial;Cantabria;Desfavorable;7;217505
+Estandarizada;RES060;Residencial;Cantabria;Desistimiento;14;288639
+Estandarizada;RES060;Residencial;Cantabria;En tramitación;5;91862
+Estandarizada;RES060;Residencial;Cantabria;Favorable;4;118274
+Estandarizada;RES060;Residencial;Castilla y León;Desfavorable;26;1034920
+Estandarizada;RES060;Residencial;Castilla y León;Desistimiento;2;51283
+Estandarizada;RES060;Residencial;Castilla y León;En tramitación;54;2461476
+Estandarizada;RES060;Residencial;Castilla y León;Favorable;149;4593405
+Estandarizada;RES060;Residencial;Castilla-La Mancha;Desfavorable;121;5113695
+Estandarizada;RES060;Residencial;Castilla-La Mancha;Desistimiento;21;496528
+Estandarizada;RES060;Residencial;Castilla-La Mancha;En tramitación;88;3806655
+Estandarizada;RES060;Residencial;Castilla-La Mancha;Favorable;322;11369003
+Estandarizada;RES060;Residencial;Cataluña;Desfavorable;120;3537556
+Estandarizada;RES060;Residencial;Cataluña;Desistimiento;35;806711
+Estandarizada;RES060;Residencial;Cataluña;En tramitación;105;2849372
+Estandarizada;RES060;Residencial;Cataluña;Favorable;598;16105131
+Estandarizada;RES060;Residencial;Comunitat Valenciana;Desfavorable;31;576167
+Estandarizada;RES060;Residencial;Comunitat Valenciana;Desistimiento;17;366585
+Estandarizada;RES060;Residencial;Comunitat Valenciana;En tramitación;5;97867
+Estandarizada;RES060;Residencial;Comunitat Valenciana;Favorable;74;1454316
+Estandarizada;RES060;Residencial;Extremadura;En tramitación;2;38199
+Estandarizada;RES060;Residencial;Extremadura;Favorable;5;123084
+Estandarizada;RES060;Residencial;Galicia;Desfavorable;23;801757
+Estandarizada;RES060;Residencial;Galicia;Desistimiento;3;133069
+Estandarizada;RES060;Residencial;Galicia;En tramitación;11;463796
+Estandarizada;RES060;Residencial;Galicia;Favorable;77;2313963
+Estandarizada;RES060;Residencial;Illes Balears;Favorable;2;36981
+Estandarizada;RES060;Residencial;La Rioja;Desfavorable;11;396182
+Estandarizada;RES060;Residencial;La Rioja;En tramitación;2;44908
+Estandarizada;RES060;Residencial;La Rioja;Favorable;18;609017
+Estandarizada;RES060;Residencial;Madrid;Desfavorable;122;3500547
+Estandarizada;RES060;Residencial;Madrid;Desistimiento;115;3459691
+Estandarizada;RES060;Residencial;Madrid;En tramitación;205;6932981
+Estandarizada;RES060;Residencial;Madrid;Favorable;1542;57087674
+Estandarizada;RES060;Residencial;Murcia;En tramitación;2;82302
+Estandarizada;RES060;Residencial;Murcia;Favorable;5;133237
+Estandarizada;RES060;Residencial;Navarra;Desfavorable;18;618959
+Estandarizada;RES060;Residencial;Navarra;Desistimiento;25;684981
+Estandarizada;RES060;Residencial;Navarra;En tramitación;7;262389
+Estandarizada;RES060;Residencial;Navarra;Favorable;208;6178135
+Estandarizada;RES060;Residencial;País Vasco;Desfavorable;8;216033
+Estandarizada;RES060;Residencial;País Vasco;Desistimiento;15;419228
+Estandarizada;RES060;Residencial;País Vasco;En tramitación;16;434652
+Estandarizada;RES060;Residencial;País Vasco;Favorable;145;3859716
+Estandarizada;RES060S;Residencial;Castilla y León;En tramitación;2;63694
+Estandarizada;RES060S;Residencial;Castilla y León;Favorable;2;36676
+Estandarizada;RES060S;Residencial;Castilla-La Mancha;Desfavorable;2;79606
+Estandarizada;RES060S;Residencial;Castilla-La Mancha;En tramitación;1;48433
+Estandarizada;RES060S;Residencial;Castilla-La Mancha;Favorable;3;96342
+Estandarizada;RES060S;Residencial;Cataluña;Favorable;5;133573
+Estandarizada;RES060S;Residencial;Madrid;Desfavorable;1;21313
+Estandarizada;RES060S;Residencial;Madrid;En tramitación;3;94055
+Estandarizada;RES060S;Residencial;Madrid;Favorable;8;215788
+Estandarizada;RES060S;Residencial;Navarra;Desfavorable;2;104385
+Estandarizada;RES060S;Residencial;Navarra;Favorable;3;85544
+Estandarizada;RES070;Residencial;Andalucía;Favorable;1;2713
+Estandarizada;RES070;Residencial;Castilla y León;Favorable;1;5743
+Estandarizada;RES070;Residencial;Castilla-La Mancha;Desistimiento;1;31032
+Estandarizada;RES070;Residencial;Cataluña;Desistimiento;1;6509
+Estandarizada;RES070;Residencial;Cataluña;Favorable;4;12549
+Estandarizada;RES070;Residencial;Comunitat Valenciana;Favorable;2;3870
+Estandarizada;RES070;Residencial;Galicia;Desistimiento;1;3701
+Estandarizada;RES070;Residencial;Galicia;Favorable;2;6626
+Estandarizada;RES070;Residencial;Madrid;Favorable;2;5544
+Estandarizada;RES070;Residencial;Navarra;Favorable;1;29491
+Estandarizada;RES080;Residencial;Andalucía;Desfavorable;2;68390
+Estandarizada;RES080;Residencial;Andalucía;En tramitación;4;162263
+Estandarizada;RES080;Residencial;Andalucía;Favorable;2;1224189
+Estandarizada;RES080;Residencial;Aragón;Desfavorable;4;204530
+Estandarizada;RES080;Residencial;Aragón;En tramitación;1;30975
+Estandarizada;RES080;Residencial;Aragón;Favorable;15;1075038
+Estandarizada;RES080;Residencial;Asturias;En tramitación;2;169578
+Estandarizada;RES080;Residencial;Asturias;Favorable;3;166439
+Estandarizada;RES080;Residencial;Cantabria;Desfavorable;2;58284
+Estandarizada;RES080;Residencial;Cantabria;En tramitación;1;34269
+Estandarizada;RES080;Residencial;Castilla y León;Desistimiento;1;18791
+Estandarizada;RES080;Residencial;Castilla y León;En tramitación;7;1364323
+Estandarizada;RES080;Residencial;Castilla y León;Favorable;13;1842833
+Estandarizada;RES080;Residencial;Castilla-La Mancha;Desfavorable;12;770752
+Estandarizada;RES080;Residencial;Castilla-La Mancha;Desistimiento;2;42291
+Estandarizada;RES080;Residencial;Castilla-La Mancha;En tramitación;11;682991
+Estandarizada;RES080;Residencial;Castilla-La Mancha;Favorable;57;11654560
+Estandarizada;RES080;Residencial;Cataluña;Desfavorable;14;657304
+Estandarizada;RES080;Residencial;Cataluña;Desistimiento;4;1236691
+Estandarizada;RES080;Residencial;Cataluña;En tramitación;12;411521
+Estandarizada;RES080;Residencial;Cataluña;Favorable;48;2232489
+Estandarizada;RES080;Residencial;Comunitat Valenciana;Favorable;3;391598
+Estandarizada;RES080;Residencial;Galicia;Desfavorable;1;33836
+Estandarizada;RES080;Residencial;Galicia;En tramitación;1;33836
+Estandarizada;RES080;Residencial;Galicia;Favorable;10;1046742
+Estandarizada;RES080;Residencial;La Rioja;Favorable;2;98363
+Estandarizada;RES080;Residencial;Madrid;Desfavorable;8;551399
+Estandarizada;RES080;Residencial;Madrid;Desistimiento;17;446979
+Estandarizada;RES080;Residencial;Madrid;En tramitación;19;5399534
+Estandarizada;RES080;Residencial;Madrid;Favorable;62;3342852
+Estandarizada;RES080;Residencial;Navarra;Desistimiento;1;1194256
+Estandarizada;RES080;Residencial;Navarra;En tramitación;2;56511
+Estandarizada;RES080;Residencial;Navarra;Favorable;14;646559
+Estandarizada;RES080;Residencial;País Vasco;Desfavorable;1;60672
+Estandarizada;RES080;Residencial;País Vasco;En tramitación;1;60748
+Estandarizada;RES080;Residencial;País Vasco;Favorable;12;1020042
+Estandarizada;RES080S;Residencial;Cataluña;En tramitación;1;74295
+Estandarizada;RES080S;Residencial;Extremadura;Favorable;1;51482
+Estandarizada;RES080S;Residencial;Madrid;Favorable;1;46035
+Estandarizada;RES090;Residencial;Asturias;Favorable;1;18084
+Estandarizada;RES091;Residencial;Andalucía;Favorable;1;21394
+Estandarizada;RES091;Residencial;Castilla-La Mancha;Favorable;1;68610
+Estandarizada;RES091;Residencial;Cataluña;Desfavorable;1;48393
+Estandarizada;RES092;Residencial;Asturias;En tramitación;1;51050
+Estandarizada;RES092;Residencial;Castilla y León;Favorable;1;8173
+Estandarizada;RES092;Residencial;Cataluña;En tramitación;1;38396
+Estandarizada;RES092;Residencial;Cataluña;Favorable;1;229322
+Estandarizada;RES092;Residencial;Galicia;Desfavorable;1;513018
+Estandarizada;RES092;Residencial;Galicia;Favorable;3;474746
+Estandarizada;RES092;Residencial;País Vasco;En tramitación;3;1088918
+Estandarizada;RES092;Residencial;País Vasco;Favorable;7;1792784
+Estandarizada;RES093;Residencial;Aragón;Favorable;2;38296
+Estandarizada;RES093;Residencial;Asturias;En tramitación;5;678499
+Estandarizada;RES093;Residencial;Asturias;Favorable;2;558013
+Estandarizada;RES093;Residencial;Castilla y León;Favorable;3;933018
+Estandarizada;RES093;Residencial;Castilla-La Mancha;En tramitación;3;144631
+Estandarizada;RES093;Residencial;Castilla-La Mancha;Favorable;4;933011
+Estandarizada;RES093;Residencial;Cataluña;Desfavorable;3;751545
+Estandarizada;RES093;Residencial;Cataluña;Desistimiento;1;15387
+Estandarizada;RES093;Residencial;Cataluña;En tramitación;2;50900
+Estandarizada;RES093;Residencial;Cataluña;Favorable;2;26015
+Estandarizada;RES093;Residencial;Galicia;Favorable;1;54573
+Estandarizada;RES093;Residencial;Madrid;Desfavorable;3;951844
+Estandarizada;RES093;Residencial;Madrid;En tramitación;13;7215413
+Estandarizada;RES093;Residencial;Madrid;Favorable;45;18749416
+Estandarizada;RES093;Residencial;Navarra;Desfavorable;2;131319
+Estandarizada;RES093;Residencial;Navarra;Desistimiento;1;75649
+Estandarizada;RES093;Residencial;Navarra;En tramitación;1;82980
+Estandarizada;RES093;Residencial;Navarra;Favorable;3;178285
+Estandarizada;RES093;Residencial;País Vasco;Favorable;2;62096
+Estandarizada;RES094;Residencial;Castilla y León;En tramitación;2;55208
+Estandarizada;RES094;Residencial;Cataluña;Favorable;1;37215
+Estandarizada;RES096;Residencial;Comunitat Valenciana;Desfavorable;1;21110
+Estandarizada;RES097;Residencial;Galicia;Favorable;1;22313
+Estandarizada;RES098;Residencial;Castilla y León;Favorable;1;2086954
+Estandarizada;RES098;Residencial;Madrid;Favorable;2;425949
+Estandarizada;RES098;Residencial;Navarra;Favorable;1;8989
+Estandarizada;RES210;Residencial;Castilla y León;Desfavorable;2;448274
+Estandarizada;RES210;Residencial;Castilla y León;En tramitación;16;2250814
+Estandarizada;RES210;Residencial;Castilla y León;Favorable;42;8949343
+Estandarizada;RES210;Residencial;Castilla-La Mancha;Desfavorable;1;224794
+Estandarizada;RES210;Residencial;Castilla-La Mancha;En tramitación;7;1770043
+Estandarizada;RES210;Residencial;Castilla-La Mancha;Favorable;38;10677501
+Estandarizada;RES210;Residencial;Madrid;Favorable;1;911093
+Estandarizada;RES210;Residencial;Navarra;Favorable;60;2049896
+Estandarizada;RES220;Residencial;Galicia;Favorable;1;7000
+Estandarizada;TER010;Terciario;Andalucía;Favorable;7;888522
+Estandarizada;TER010;Terciario;Aragón;Desfavorable;2;942388
+Estandarizada;TER010;Terciario;Aragón;Favorable;4;3363797
+Estandarizada;TER010;Terciario;Asturias;Favorable;1;206134
+Estandarizada;TER010;Terciario;Cantabria;Desfavorable;1;88415
+Estandarizada;TER010;Terciario;Cantabria;Favorable;2;1151786
+Estandarizada;TER010;Terciario;Castilla y León;Desfavorable;2;337827
+Estandarizada;TER010;Terciario;Castilla y León;En tramitación;1;122655
+Estandarizada;TER010;Terciario;Castilla y León;Favorable;21;2555055
+Estandarizada;TER010;Terciario;Castilla-La Mancha;Favorable;2;106985
+Estandarizada;TER010;Terciario;Cataluña;Desfavorable;4;1954555
+Estandarizada;TER010;Terciario;Cataluña;Favorable;8;2790360
+Estandarizada;TER010;Terciario;Comunitat Valenciana;Desfavorable;1;87455
+Estandarizada;TER010;Terciario;Comunitat Valenciana;Favorable;1;87480
+Estandarizada;TER010;Terciario;Extremadura;Desfavorable;6;354012
+Estandarizada;TER010;Terciario;Galicia;Favorable;1;611018
+Estandarizada;TER010;Terciario;La Rioja;Desfavorable;1;66753
+Estandarizada;TER010;Terciario;Madrid;En tramitación;2;645887
+Estandarizada;TER010;Terciario;Madrid;Favorable;6;3232455
+Estandarizada;TER010;Terciario;Murcia;Favorable;1;36252
+Estandarizada;TER010;Terciario;Navarra;Favorable;3;1560480
+Estandarizada;TER010;Terciario;País Vasco;Favorable;5;2128268
+Estandarizada;TER020;Terciario;Andalucía;Desfavorable;1;28057
+Estandarizada;TER020;Terciario;Andalucía;Favorable;2;42173
+Estandarizada;TER020;Terciario;Aragón;Desistimiento;2;72477
+Estandarizada;TER020;Terciario;Aragón;Favorable;4;146172
+Estandarizada;TER020;Terciario;Castilla y León;Desfavorable;21;1892077
+Estandarizada;TER020;Terciario;Castilla y León;En tramitación;22;2760284
+Estandarizada;TER020;Terciario;Castilla y León;Favorable;59;4745483
+Estandarizada;TER020;Terciario;Cataluña;Desfavorable;1;2045390
+Estandarizada;TER020;Terciario;Cataluña;En tramitación;2;435895
+Estandarizada;TER020;Terciario;Cataluña;Favorable;3;318168
+Estandarizada;TER020;Terciario;Comunitat Valenciana;Desfavorable;1;251933
+Estandarizada;TER020;Terciario;Galicia;Desfavorable;1;130735
+Estandarizada;TER020;Terciario;Galicia;Favorable;1;7754
+Estandarizada;TER020;Terciario;La Rioja;En tramitación;3;433616
+Estandarizada;TER020;Terciario;La Rioja;Favorable;1;299460
+Estandarizada;TER020;Terciario;Madrid;En tramitación;2;223133
+Estandarizada;TER020;Terciario;Madrid;Favorable;4;321420
+Estandarizada;TER020;Terciario;Navarra;En tramitación;1;652250
+Estandarizada;TER020;Terciario;Navarra;Favorable;4;1150952
+Estandarizada;TER030;Terciario;Andalucía;En tramitación;45;2065622
+Estandarizada;TER030;Terciario;Andalucía;Favorable;83;13797846
+Estandarizada;TER030;Terciario;Aragón;En tramitación;1;86988
+Estandarizada;TER030;Terciario;Aragón;Favorable;6;436269
+Estandarizada;TER030;Terciario;Asturias;Favorable;4;988404
+Estandarizada;TER030;Terciario;Canarias;Desfavorable;3;25750
+Estandarizada;TER030;Terciario;Canarias;Favorable;1;66915
+Estandarizada;TER030;Terciario;Cantabria;Favorable;1;106650
+Estandarizada;TER030;Terciario;Castilla y León;Desfavorable;4;873562
+Estandarizada;TER030;Terciario;Castilla y León;Desistimiento;1;682100
+Estandarizada;TER030;Terciario;Castilla y León;Favorable;25;2625920
+Estandarizada;TER030;Terciario;Castilla-La Mancha;Favorable;20;979537
+Estandarizada;TER030;Terciario;Cataluña;Desfavorable;7;1420045
+Estandarizada;TER030;Terciario;Cataluña;Desistimiento;5;387255
+Estandarizada;TER030;Terciario;Cataluña;En tramitación;5;174903
+Estandarizada;TER030;Terciario;Cataluña;Favorable;109;9316098
+Estandarizada;TER030;Terciario;Ceuta;Favorable;1;35700
+Estandarizada;TER030;Terciario;Comunitat Valenciana;Desfavorable;4;616013
+Estandarizada;TER030;Terciario;Comunitat Valenciana;Desistimiento;2;26890
+Estandarizada;TER030;Terciario;Comunitat Valenciana;En tramitación;3;57340
+Estandarizada;TER030;Terciario;Comunitat Valenciana;Favorable;24;2458692
+Estandarizada;TER030;Terciario;Galicia;En tramitación;1;544006
+Estandarizada;TER030;Terciario;Galicia;Favorable;10;1546569
+Estandarizada;TER030;Terciario;Illes Balears;Favorable;22;2257137
+Estandarizada;TER030;Terciario;La Rioja;Desistimiento;1;289900
+Estandarizada;TER030;Terciario;La Rioja;En tramitación;1;271916
+Estandarizada;TER030;Terciario;La Rioja;Favorable;7;1385505
+Estandarizada;TER030;Terciario;Madrid;Desistimiento;3;1148480
+Estandarizada;TER030;Terciario;Madrid;En tramitación;6;1327686
+Estandarizada;TER030;Terciario;Madrid;Favorable;135;15169491
+Estandarizada;TER030;Terciario;Murcia;Favorable;16;120688
+Estandarizada;TER030;Terciario;Navarra;Desistimiento;1;20061
+Estandarizada;TER030;Terciario;Navarra;En tramitación;2;401082
+Estandarizada;TER030;Terciario;Navarra;Favorable;18;1301365
+Estandarizada;TER030;Terciario;País Vasco;Desfavorable;3;136480
+Estandarizada;TER030;Terciario;País Vasco;Desistimiento;2;89560
+Estandarizada;TER030;Terciario;País Vasco;En tramitación;1;266901
+Estandarizada;TER030;Terciario;País Vasco;Favorable;6;424790
+Estandarizada;TER040;Terciario;Andalucía;Desfavorable;36;1229317
+Estandarizada;TER040;Terciario;Andalucía;Desistimiento;22;158744
+Estandarizada;TER040;Terciario;Andalucía;En tramitación;11;290024
+Estandarizada;TER040;Terciario;Andalucía;Favorable;50;9137649
+Estandarizada;TER040;Terciario;Aragón;Desfavorable;2;83742
+Estandarizada;TER040;Terciario;Aragón;Favorable;13;1640273
+Estandarizada;TER040;Terciario;Asturias;Favorable;7;713813
+Estandarizada;TER040;Terciario;Canarias;Desfavorable;1;29277
+Estandarizada;TER040;Terciario;Canarias;Desistimiento;2;114646
+Estandarizada;TER040;Terciario;Canarias;Favorable;15;2048744
+Estandarizada;TER040;Terciario;Cantabria;Desfavorable;2;180272
+Estandarizada;TER040;Terciario;Cantabria;Desistimiento;1;157878
+Estandarizada;TER040;Terciario;Cantabria;En tramitación;1;63922
+Estandarizada;TER040;Terciario;Cantabria;Favorable;8;394167
+Estandarizada;TER040;Terciario;Castilla y León;Desfavorable;1;24891
+Estandarizada;TER040;Terciario;Castilla y León;Favorable;13;1154310
+Estandarizada;TER040;Terciario;Castilla-La Mancha;En tramitación;3;166174
+Estandarizada;TER040;Terciario;Castilla-La Mancha;Favorable;18;846466
+Estandarizada;TER040;Terciario;Cataluña;Desfavorable;5;185622
+Estandarizada;TER040;Terciario;Cataluña;Desistimiento;6;616463
+Estandarizada;TER040;Terciario;Cataluña;En tramitación;14;1537972
+Estandarizada;TER040;Terciario;Cataluña;Favorable;127;11756874
+Estandarizada;TER040;Terciario;Comunitat Valenciana;Desfavorable;10;716430
+Estandarizada;TER040;Terciario;Comunitat Valenciana;En tramitación;5;3847363
+Estandarizada;TER040;Terciario;Comunitat Valenciana;Favorable;48;3710648
+Estandarizada;TER040;Terciario;Galicia;Favorable;60;722345
+Estandarizada;TER040;Terciario;Illes Balears;Desfavorable;25;183657
+Estandarizada;TER040;Terciario;Illes Balears;En tramitación;1;40907
+Estandarizada;TER040;Terciario;Illes Balears;Favorable;7;625761
+Estandarizada;TER040;Terciario;La Rioja;Desfavorable;1;6026
+Estandarizada;TER040;Terciario;La Rioja;Favorable;2;64929
+Estandarizada;TER040;Terciario;Madrid;Desfavorable;1;41657
+Estandarizada;TER040;Terciario;Madrid;En tramitación;1;106384
+Estandarizada;TER040;Terciario;Madrid;Favorable;85;9738380
+Estandarizada;TER040;Terciario;Murcia;Favorable;12;1833634
+Estandarizada;TER040;Terciario;Navarra;Desfavorable;1;49339
+Estandarizada;TER040;Terciario;Navarra;En tramitación;1;30466
+Estandarizada;TER040;Terciario;Navarra;Favorable;10;712693
+Estandarizada;TER040;Terciario;País Vasco;Desfavorable;29;329332
+Estandarizada;TER040;Terciario;País Vasco;Desistimiento;2;258271
+Estandarizada;TER040;Terciario;País Vasco;En tramitación;1;38674
+Estandarizada;TER040;Terciario;País Vasco;Favorable;21;1366204
+Estandarizada;TER050;Terciario;Andalucía;Desfavorable;5;215660
+Estandarizada;TER050;Terciario;Andalucía;Desistimiento;2;81375
+Estandarizada;TER050;Terciario;Andalucía;En tramitación;3;1021403
+Estandarizada;TER050;Terciario;Andalucía;Favorable;23;2934898
+Estandarizada;TER050;Terciario;Aragón;Desfavorable;1;1224480
+Estandarizada;TER050;Terciario;Aragón;En tramitación;1;1133881
+Estandarizada;TER050;Terciario;Aragón;Favorable;3;377883
+Estandarizada;TER050;Terciario;Cantabria;En tramitación;2;1531376
+Estandarizada;TER050;Terciario;Castilla y León;Desfavorable;1;18134
+Estandarizada;TER050;Terciario;Castilla y León;En tramitación;1;114744
+Estandarizada;TER050;Terciario;Castilla y León;Favorable;26;9860198
+Estandarizada;TER050;Terciario;Castilla-La Mancha;Desfavorable;2;668032
+Estandarizada;TER050;Terciario;Castilla-La Mancha;Favorable;6;150760
+Estandarizada;TER050;Terciario;Cataluña;Desfavorable;5;2949952
+Estandarizada;TER050;Terciario;Cataluña;Desistimiento;9;377791
+Estandarizada;TER050;Terciario;Cataluña;En tramitación;5;203871
+Estandarizada;TER050;Terciario;Cataluña;Favorable;56;19898885
+Estandarizada;TER050;Terciario;Comunitat Valenciana;Desfavorable;12;78034
+Estandarizada;TER050;Terciario;Comunitat Valenciana;En tramitación;2;183918
+Estandarizada;TER050;Terciario;Comunitat Valenciana;Favorable;20;1636438
+Estandarizada;TER050;Terciario;Galicia;Favorable;1;144882
+Estandarizada;TER050;Terciario;Illes Balears;Favorable;7;588024
+Estandarizada;TER050;Terciario;La Rioja;Favorable;2;123642
+Estandarizada;TER050;Terciario;Madrid;Desfavorable;1;7401
+Estandarizada;TER050;Terciario;Madrid;Desistimiento;2;8101547
+Estandarizada;TER050;Terciario;Madrid;En tramitación;6;1657612
+Estandarizada;TER050;Terciario;Madrid;Favorable;71;46438757
+Estandarizada;TER050;Terciario;Murcia;Favorable;1;2145
+Estandarizada;TER050;Terciario;Navarra;Favorable;1;93026
+Estandarizada;TER050;Terciario;País Vasco;Favorable;2;1082785
+Estandarizada;TER060;Terciario;Andalucía;Desfavorable;1;198268
+Estandarizada;TER060;Terciario;Andalucía;Favorable;2;172722
+Estandarizada;TER060;Terciario;Castilla y León;Favorable;2;35194
+Estandarizada;TER060;Terciario;Castilla-La Mancha;Favorable;1;31323
+Estandarizada;TER060;Terciario;Madrid;En tramitación;1;41292
+Estandarizada;TER060;Terciario;Madrid;Favorable;2;99579
+Estandarizada;TER060;Terciario;Navarra;Desfavorable;1;34433
+Estandarizada;TER060;Terciario;Navarra;Favorable;2;59113
+Estandarizada;TER060;Terciario;País Vasco;En tramitación;1;51705
+Estandarizada;TER070;Terciario;Andalucía;Desfavorable;1;45968
+Estandarizada;TER070;Terciario;Aragón;Favorable;1;169996
+Estandarizada;TER070;Terciario;Canarias;En tramitación;1;85841
+Estandarizada;TER070;Terciario;Canarias;Favorable;1;125205
+Estandarizada;TER070;Terciario;Castilla-La Mancha;Favorable;1;159844
+Estandarizada;TER070;Terciario;Cataluña;Favorable;3;350500
+Estandarizada;TER070;Terciario;Comunitat Valenciana;Favorable;1;207909
+Estandarizada;TER070;Terciario;Illes Balears;Desistimiento;2;581000
+Estandarizada;TER070;Terciario;Madrid;Favorable;1;87796
+Estandarizada;TER070;Terciario;Murcia;Desfavorable;1;179839
+Estandarizada;TER070;Terciario;Murcia;Favorable;2;52262
+Estandarizada;TER080;Terciario;Andalucía;Desfavorable;3;235229
+Estandarizada;TER080;Terciario;Andalucía;En tramitación;2;205482
+Estandarizada;TER080;Terciario;Andalucía;Favorable;7;4428615
+Estandarizada;TER080;Terciario;Aragón;Favorable;8;1802583
+Estandarizada;TER080;Terciario;Canarias;En tramitación;2;145961
+Estandarizada;TER080;Terciario;Canarias;Favorable;1;6919449
+Estandarizada;TER080;Terciario;Castilla y León;Desistimiento;1;132179
+Estandarizada;TER080;Terciario;Castilla-La Mancha;Favorable;1;19948
+Estandarizada;TER080;Terciario;Cataluña;Desfavorable;5;823653
+Estandarizada;TER080;Terciario;Cataluña;Desistimiento;1;90019
+Estandarizada;TER080;Terciario;Cataluña;En tramitación;2;460866
+Estandarizada;TER080;Terciario;Cataluña;Favorable;13;8180155
+Estandarizada;TER080;Terciario;Comunitat Valenciana;Desfavorable;3;1329402
+Estandarizada;TER080;Terciario;Comunitat Valenciana;Desistimiento;1;88117
+Estandarizada;TER080;Terciario;Comunitat Valenciana;En tramitación;1;224289
+Estandarizada;TER080;Terciario;Comunitat Valenciana;Favorable;2;171448
+Estandarizada;TER080;Terciario;Galicia;Desfavorable;2;6982723
+Estandarizada;TER080;Terciario;Galicia;En tramitación;2;264407
+Estandarizada;TER080;Terciario;Galicia;Favorable;4;627843
+Estandarizada;TER080;Terciario;Illes Balears;Favorable;7;3695699
+Estandarizada;TER080;Terciario;La Rioja;Favorable;1;103648
+Estandarizada;TER080;Terciario;Madrid;En tramitación;3;484565
+Estandarizada;TER080;Terciario;Madrid;Favorable;14;14836438
+Estandarizada;TER080;Terciario;Navarra;Favorable;6;453552
+Estandarizada;TER080;Terciario;País Vasco;Favorable;3;513572
+Estandarizada;TER100;Terciario;Andalucía;Desfavorable;1;631735
+Estandarizada;TER100;Terciario;Andalucía;En tramitación;2;817770
+Estandarizada;TER100;Terciario;Andalucía;Favorable;20;12644605
+Estandarizada;TER100;Terciario;Aragón;Desfavorable;4;772768
+Estandarizada;TER100;Terciario;Aragón;Favorable;16;2370637
+Estandarizada;TER100;Terciario;Asturias;Favorable;1;243099
+Estandarizada;TER100;Terciario;Canarias;Desistimiento;1;607173
+Estandarizada;TER100;Terciario;Canarias;En tramitación;3;4431697
+Estandarizada;TER100;Terciario;Canarias;Favorable;20;13510861
+Estandarizada;TER100;Terciario;Cantabria;Desfavorable;2;717400
+Estandarizada;TER100;Terciario;Cantabria;En tramitación;2;1242971
+Estandarizada;TER100;Terciario;Cantabria;Favorable;2;678146
+Estandarizada;TER100;Terciario;Castilla y León;Favorable;17;5547314
+Estandarizada;TER100;Terciario;Castilla-La Mancha;Desistimiento;1;84674
+Estandarizada;TER100;Terciario;Castilla-La Mancha;Favorable;7;2442667
+Estandarizada;TER100;Terciario;Cataluña;Desfavorable;3;973613
+Estandarizada;TER100;Terciario;Cataluña;Desistimiento;1;42941
+Estandarizada;TER100;Terciario;Cataluña;En tramitación;6;2133812
+Estandarizada;TER100;Terciario;Cataluña;Favorable;29;9096427
+Estandarizada;TER100;Terciario;Comunitat Valenciana;Desfavorable;2;626333
+Estandarizada;TER100;Terciario;Comunitat Valenciana;En tramitación;2;480183
+Estandarizada;TER100;Terciario;Comunitat Valenciana;Favorable;14;10326684
+Estandarizada;TER100;Terciario;Galicia;Favorable;5;633785
+Estandarizada;TER100;Terciario;Illes Balears;En tramitación;1;530769
+Estandarizada;TER100;Terciario;Illes Balears;Favorable;11;6696707
+Estandarizada;TER100;Terciario;La Rioja;Desfavorable;1;73653
+Estandarizada;TER100;Terciario;La Rioja;Favorable;2;260648
+Estandarizada;TER100;Terciario;Madrid;Desistimiento;2;1204062
+Estandarizada;TER100;Terciario;Madrid;En tramitación;4;2903640
+Estandarizada;TER100;Terciario;Madrid;Favorable;59;56847901
+Estandarizada;TER100;Terciario;Murcia;En tramitación;2;92815
+Estandarizada;TER100;Terciario;Murcia;Favorable;1;118197
+Estandarizada;TER100;Terciario;Navarra;En tramitación;3;284845
+Estandarizada;TER100;Terciario;Navarra;Favorable;19;6658370
+Estandarizada;TER100;Terciario;País Vasco;En tramitación;1;49636
+Estandarizada;TER100;Terciario;País Vasco;Favorable;15;5721729
+Estandarizada;TER110;Terciario;Cataluña;Favorable;1;2722283
+Estandarizada;TER120;Terciario;Cataluña;Favorable;1;140275
+Estandarizada;TER140;Terciario;Andalucía;Favorable;6;2331676
+Estandarizada;TER140;Terciario;Asturias;Favorable;1;92658
+Estandarizada;TER140;Terciario;Castilla y León;Favorable;1;1682699
+Estandarizada;TER140;Terciario;Castilla-La Mancha;Favorable;2;79587
+Estandarizada;TER140;Terciario;Cataluña;Favorable;5;1918233
+Estandarizada;TER140;Terciario;Comunitat Valenciana;Desfavorable;2;1790977
+Estandarizada;TER140;Terciario;Comunitat Valenciana;Favorable;3;608184
+Estandarizada;TER140;Terciario;Madrid;Desfavorable;1;406931
+Estandarizada;TER140;Terciario;Madrid;En tramitación;1;406931
+Estandarizada;TER140;Terciario;Madrid;Favorable;12;8089788
+Estandarizada;TER140;Terciario;Murcia;Favorable;2;396166
+Estandarizada;TER150;Terciario;Andalucía;Desfavorable;6;196759
+Estandarizada;TER150;Terciario;Andalucía;Desistimiento;2;103103
+Estandarizada;TER150;Terciario;Andalucía;En tramitación;18;2885166
+Estandarizada;TER150;Terciario;Andalucía;Favorable;14;2882102
+Estandarizada;TER150;Terciario;Aragón;Desistimiento;1;2634085
+Estandarizada;TER150;Terciario;Aragón;Favorable;4;785237
+Estandarizada;TER150;Terciario;Asturias;En tramitación;3;484392
+Estandarizada;TER150;Terciario;Asturias;Favorable;25;3710282
+Estandarizada;TER150;Terciario;Canarias;En tramitación;2;301479
+Estandarizada;TER150;Terciario;Canarias;Favorable;4;716811
+Estandarizada;TER150;Terciario;Cantabria;Favorable;19;2414779
+Estandarizada;TER150;Terciario;Castilla y León;En tramitación;1;163553
+Estandarizada;TER150;Terciario;Castilla y León;Favorable;44;6353395
+Estandarizada;TER150;Terciario;Castilla-La Mancha;Favorable;15;3787712
+Estandarizada;TER150;Terciario;Cataluña;Desfavorable;1;739100
+Estandarizada;TER150;Terciario;Cataluña;Desistimiento;3;142727
+Estandarizada;TER150;Terciario;Cataluña;En tramitación;4;377222
+Estandarizada;TER150;Terciario;Cataluña;Favorable;14;1808033
+Estandarizada;TER150;Terciario;Comunitat Valenciana;Desfavorable;10;1077883
+Estandarizada;TER150;Terciario;Comunitat Valenciana;En tramitación;7;606921
+Estandarizada;TER150;Terciario;Comunitat Valenciana;Favorable;14;2150918
+Estandarizada;TER150;Terciario;Extremadura;En tramitación;1;41955
+Estandarizada;TER150;Terciario;Extremadura;Favorable;1;176505
+Estandarizada;TER150;Terciario;Galicia;En tramitación;3;455915
+Estandarizada;TER150;Terciario;Galicia;Favorable;8;1420565
+Estandarizada;TER150;Terciario;Illes Balears;Favorable;3;649524
+Estandarizada;TER150;Terciario;La Rioja;Favorable;2;164750
+Estandarizada;TER150;Terciario;Madrid;Desfavorable;1;73253
+Estandarizada;TER150;Terciario;Madrid;Desistimiento;2;293434
+Estandarizada;TER150;Terciario;Madrid;En tramitación;8;411563
+Estandarizada;TER150;Terciario;Madrid;Favorable;34;12045368
+Estandarizada;TER150;Terciario;Melilla;En tramitación;1;37204
+Estandarizada;TER150;Terciario;Murcia;En tramitación;1;147291
+Estandarizada;TER150;Terciario;Murcia;Favorable;6;455925
+Estandarizada;TER150;Terciario;Navarra;En tramitación;2;81446
+Estandarizada;TER150;Terciario;Navarra;Favorable;7;446547
+Estandarizada;TER150;Terciario;País Vasco;Desistimiento;2;38026
+Estandarizada;TER150;Terciario;País Vasco;En tramitación;2;103468
+Estandarizada;TER150;Terciario;País Vasco;Favorable;20;1571489
+Estandarizada;TER160;Terciario;Castilla-La Mancha;Favorable;1;91744
+Estandarizada;TER160;Terciario;Madrid;Favorable;6;237523
+Estandarizada;TER170;Terciario;Andalucía;Favorable;2;820804
+Estandarizada;TER170;Terciario;Canarias;Desfavorable;1;1432437
+Estandarizada;TER170;Terciario;Canarias;Favorable;1;431345
+Estandarizada;TER171;Terciario;Andalucía;Favorable;2;3644212
+Estandarizada;TER171;Terciario;Comunitat Valenciana;En tramitación;2;578541
+Estandarizada;TER171;Terciario;Comunitat Valenciana;Favorable;6;1503520
+Estandarizada;TER171;Terciario;Illes Balears;Desfavorable;3;1579586
+Estandarizada;TER171;Terciario;Illes Balears;Favorable;2;1358041
+Estandarizada;TER172;Terciario;Asturias;Favorable;2;256982
+Estandarizada;TER172;Terciario;Cantabria;Favorable;1;65861
+Estandarizada;TER172;Terciario;Cataluña;Favorable;7;984481
+Estandarizada;TER172;Terciario;País Vasco;Favorable;7;4623179
+Estandarizada;TER173;Terciario;Aragón;Favorable;2;832532
+Estandarizada;TER173;Terciario;Castilla y León;Desfavorable;1;142936
+Estandarizada;TER173;Terciario;Castilla y León;En tramitación;1;142936
+Estandarizada;TER173;Terciario;Castilla y León;Favorable;1;9424
+Estandarizada;TER173;Terciario;Cataluña;Favorable;1;189468
+Estandarizada;TER173;Terciario;Galicia;En tramitación;1;189506
+Estandarizada;TER173;Terciario;La Rioja;Favorable;1;66409
+Estandarizada;TER173;Terciario;Madrid;En tramitación;1;718829
+Estandarizada;TER173;Terciario;Madrid;Favorable;9;3754929
+Estandarizada;TER173;Terciario;Navarra;Desfavorable;3;1221296
+Estandarizada;TER173;Terciario;Navarra;Favorable;2;310859
+Estandarizada;TER173;Terciario;País Vasco;Desistimiento;1;377026
+Estandarizada;TER173;Terciario;País Vasco;Favorable;6;1799038
+Estandarizada;TER174;Terciario;Castilla y León;Desfavorable;1;321013
+Estandarizada;TER174;Terciario;Castilla y León;Favorable;5;2364006
+Estandarizada;TER174;Terciario;Castilla-La Mancha;Favorable;1;7662
+Estandarizada;TER174;Terciario;Cataluña;Favorable;1;151916
+Estandarizada;TER177;Terciario;Andalucía;Favorable;1;119993
+Estandarizada;TER177;Terciario;Asturias;Favorable;1;323836
+Estandarizada;TER177;Terciario;Cantabria;Favorable;1;674484
+Estandarizada;TER178;Terciario;Asturias;Favorable;1;220991
+Estandarizada;TER178;Terciario;Cataluña;En tramitación;1;115205
+Estandarizada;TER178;Terciario;Madrid;Favorable;1;120249
+Estandarizada;TER178;Terciario;Navarra;Favorable;3;458647
+Estandarizada;TER180;Terciario;Andalucía;Desistimiento;4;297754
+Estandarizada;TER180;Terciario;Andalucía;En tramitación;2;837131
+Estandarizada;TER180;Terciario;Andalucía;Favorable;6;426818
+Estandarizada;TER180;Terciario;Aragón;Favorable;3;102784
+Estandarizada;TER180;Terciario;Asturias;Favorable;2;178547
+Estandarizada;TER180;Terciario;Cantabria;Favorable;4;296474
+Estandarizada;TER180;Terciario;Castilla y León;Desfavorable;1;65032
+Estandarizada;TER180;Terciario;Castilla y León;Favorable;3;1011505
+Estandarizada;TER180;Terciario;Castilla-La Mancha;En tramitación;1;196334
+Estandarizada;TER180;Terciario;Castilla-La Mancha;Favorable;4;1357764
+Estandarizada;TER180;Terciario;Cataluña;En tramitación;2;1265578
+Estandarizada;TER180;Terciario;Cataluña;Favorable;17;4129822
+Estandarizada;TER180;Terciario;Comunitat Valenciana;En tramitación;1;1796858
+Estandarizada;TER180;Terciario;Comunitat Valenciana;Favorable;13;1243787
+Estandarizada;TER180;Terciario;Extremadura;Favorable;1;31257
+Estandarizada;TER180;Terciario;Galicia;Desfavorable;2;2246182
+Estandarizada;TER180;Terciario;Galicia;Favorable;7;10451472
+Estandarizada;TER180;Terciario;La Rioja;Favorable;2;535757
+Estandarizada;TER180;Terciario;Madrid;Desistimiento;1;86624
+Estandarizada;TER180;Terciario;Madrid;En tramitación;1;5215328
+Estandarizada;TER180;Terciario;Madrid;Favorable;11;9749476
+Estandarizada;TER180;Terciario;Murcia;Favorable;2;36023
+Estandarizada;TER180;Terciario;Navarra;Desfavorable;10;69416
+Estandarizada;TER180;Terciario;Navarra;En tramitación;4;70266
+Estandarizada;TER180;Terciario;Navarra;Favorable;8;412418
+Estandarizada;TER180;Terciario;País Vasco;Favorable;2;83078
+Estandarizada;TER181;Terciario;Cataluña;En tramitación;3;1525511
+Estandarizada;TER182;Terciario;Asturias;Favorable;1;10374
+Estandarizada;TER182;Terciario;Castilla-La Mancha;Desfavorable;1;102916
+Estandarizada;TER182;Terciario;Castilla-La Mancha;Favorable;2;120799
+Estandarizada;TER182;Terciario;País Vasco;Favorable;2;104642
+Estandarizada;TER190;Terciario;Andalucía;En tramitación;10;2431081
+Estandarizada;TER190;Terciario;Andalucía;Favorable;88;6108943
+Estandarizada;TER190;Terciario;Aragón;En tramitación;1;493088
+Estandarizada;TER190;Terciario;Aragón;Favorable;8;515573
+Estandarizada;TER190;Terciario;Asturias;Favorable;2;441269
+Estandarizada;TER190;Terciario;Canarias;En tramitación;1;186440
+Estandarizada;TER190;Terciario;Canarias;Favorable;8;351428
+Estandarizada;TER190;Terciario;Cantabria;Desfavorable;1;47919
+Estandarizada;TER190;Terciario;Cantabria;Favorable;3;102438
+Estandarizada;TER190;Terciario;Castilla y León;En tramitación;2;980699
+Estandarizada;TER190;Terciario;Castilla y León;Favorable;18;1303272
+Estandarizada;TER190;Terciario;Castilla-La Mancha;Desfavorable;7;292962
+Estandarizada;TER190;Terciario;Castilla-La Mancha;En tramitación;1;340362
+Estandarizada;TER190;Terciario;Castilla-La Mancha;Favorable;7;298869
+Estandarizada;TER190;Terciario;Cataluña;En tramitación;26;1674471
+Estandarizada;TER190;Terciario;Cataluña;Favorable;58;3356897
+Estandarizada;TER190;Terciario;Ceuta;Favorable;1;115165
+Estandarizada;TER190;Terciario;Comunitat Valenciana;Desfavorable;1;340362
+Estandarizada;TER190;Terciario;Comunitat Valenciana;Favorable;67;4135869
+Estandarizada;TER190;Terciario;Extremadura;Favorable;12;780195
+Estandarizada;TER190;Terciario;Galicia;Favorable;4;314770
+Estandarizada;TER190;Terciario;Illes Balears;Favorable;10;554900
+Estandarizada;TER190;Terciario;La Rioja;Favorable;2;122277
+Estandarizada;TER190;Terciario;Madrid;Desfavorable;15;720337
+Estandarizada;TER190;Terciario;Madrid;En tramitación;18;1119830
+Estandarizada;TER190;Terciario;Madrid;Favorable;49;3119372
+Estandarizada;TER190;Terciario;Melilla;Favorable;1;80061
+Estandarizada;TER190;Terciario;Murcia;En tramitación;1;417071
+Estandarizada;TER190;Terciario;Murcia;Favorable;15;834230
+Estandarizada;TER190;Terciario;Navarra;Favorable;8;747332
+Estandarizada;TER190;Terciario;País Vasco;Favorable;20;974954
+Estandarizada;TER200;Terciario;Andalucía;Desfavorable;10;1817840
+Estandarizada;TER200;Terciario;Andalucía;En tramitación;13;1518020
+Estandarizada;TER200;Terciario;Andalucía;Favorable;104;15346946
+Estandarizada;TER200;Terciario;Aragón;En tramitación;2;155000
+Estandarizada;TER200;Terciario;Aragón;Favorable;17;2184963
+Estandarizada;TER200;Terciario;Asturias;En tramitación;1;156643
+Estandarizada;TER200;Terciario;Asturias;Favorable;26;3877309
+Estandarizada;TER200;Terciario;Canarias;Desfavorable;2;176386
+Estandarizada;TER200;Terciario;Canarias;Desistimiento;4;758697
+Estandarizada;TER200;Terciario;Canarias;Favorable;5;700172
+Estandarizada;TER200;Terciario;Cantabria;Desfavorable;12;1790550
+Estandarizada;TER200;Terciario;Cantabria;Favorable;7;1113917
+Estandarizada;TER200;Terciario;Castilla y León;Desfavorable;3;722085
+Estandarizada;TER200;Terciario;Castilla y León;En tramitación;1;108500
+Estandarizada;TER200;Terciario;Castilla y León;Favorable;43;6687563
+Estandarizada;TER200;Terciario;Castilla-La Mancha;Desfavorable;5;325500
+Estandarizada;TER200;Terciario;Castilla-La Mancha;En tramitación;7;531886
+Estandarizada;TER200;Terciario;Castilla-La Mancha;Favorable;28;2998384
+Estandarizada;TER200;Terciario;Cataluña;En tramitación;10;976500
+Estandarizada;TER200;Terciario;Cataluña;Favorable;66;8574838
+Estandarizada;TER200;Terciario;Comunitat Valenciana;Desfavorable;2;152165
+Estandarizada;TER200;Terciario;Comunitat Valenciana;En tramitación;2;490057
+Estandarizada;TER200;Terciario;Comunitat Valenciana;Favorable;60;8410518
+Estandarizada;TER200;Terciario;Extremadura;En tramitación;4;457920
+Estandarizada;TER200;Terciario;Extremadura;Favorable;32;5182736
+Estandarizada;TER200;Terciario;Galicia;En tramitación;2;31000
+Estandarizada;TER200;Terciario;Galicia;Favorable;25;3401297
+Estandarizada;TER200;Terciario;Illes Balears;Favorable;4;575313
+Estandarizada;TER200;Terciario;La Rioja;En tramitación;2;194277
+Estandarizada;TER200;Terciario;La Rioja;Favorable;3;444793
+Estandarizada;TER200;Terciario;Madrid;En tramitación;13;1667790
+Estandarizada;TER200;Terciario;Madrid;Favorable;94;13035240
+Estandarizada;TER200;Terciario;Melilla;Favorable;1;93000
+Estandarizada;TER200;Terciario;Murcia;En tramitación;4;475356
+Estandarizada;TER200;Terciario;Murcia;Favorable;16;2385866
+Estandarizada;TER200;Terciario;Navarra;En tramitación;1;139500
+Estandarizada;TER200;Terciario;Navarra;Favorable;13;1711070
+Estandarizada;TER200;Terciario;País Vasco;Favorable;30;3840841
+Estandarizada;TER210;Terciario;Castilla y León;Desfavorable;1;272866
+Estandarizada;TER210;Terciario;Castilla y León;En tramitación;5;1435438
+Estandarizada;TER210;Terciario;Castilla y León;Favorable;8;3551014
+Estandarizada;TER210;Terciario;Castilla-La Mancha;En tramitación;5;559761
+Estandarizada;TER210;Terciario;Castilla-La Mancha;Favorable;9;2154968
+Estandarizada;TER210;Terciario;Navarra;Favorable;2;347751
+Estandarizada;TER220;Terciario;Andalucía;Favorable;2;41045
+Estandarizada;TER220;Terciario;Asturias;Favorable;1;120782
+Estandarizada;TER220;Terciario;Cataluña;Desfavorable;3;287872
+Estandarizada;TER220;Terciario;Cataluña;Favorable;4;468297
+Estandarizada;TER220;Terciario;Illes Balears;Desistimiento;1;87540
+Estandarizada;TER220;Terciario;Illes Balears;Favorable;1;139562
+Estandarizada;TER220;Terciario;Madrid;Favorable;3;438265
+Estandarizada;TER220;Terciario;País Vasco;Favorable;1;75838
+Estandarizada;TER240;Terciario;Andalucía;Desfavorable;1;2135624
+Estandarizada;TER240;Terciario;Castilla y León;Favorable;4;911916
+Estandarizada;TER240;Terciario;Cataluña;Favorable;10;2569623
+Estandarizada;TER260;Terciario;Aragón;En tramitación;1;21795
+Estandarizada;TER260;Terciario;Aragón;Favorable;1;4205
+Estandarizada;TER260;Terciario;Castilla y León;Favorable;1;230796
+Estandarizada;TER260;Terciario;Castilla-La Mancha;Desfavorable;1;525600
+Estandarizada;TER260;Terciario;Castilla-La Mancha;En tramitación;1;525600
+Estandarizada;TER260;Terciario;Cataluña;Favorable;1;6307
+Estandarizada;TER260;Terciario;Galicia;Favorable;2;1497960
+Estandarizada;TER260;Terciario;Madrid;Desistimiento;1;294336
+Estandarizada;TER260;Terciario;Madrid;Favorable;1;294336
+Estandarizada;TER280;Terciario;Castilla y León;Favorable;1;10090
+Estandarizada;TRA010;Transporte;Aragón;Desfavorable;5;62449
+Estandarizada;TRA010;Transporte;Cataluña;Favorable;2;7749
+Estandarizada;TRA010;Transporte;Murcia;Favorable;17;181507
+Estandarizada;TRA020;Transporte;Andalucía;Desfavorable;6;5493497
+Estandarizada;TRA020;Transporte;Andalucía;En tramitación;34;8363749
+Estandarizada;TRA020;Transporte;Andalucía;Favorable;70;20816170
+Estandarizada;TRA020;Transporte;Aragón;Desfavorable;1;406973
+Estandarizada;TRA020;Transporte;Aragón;En tramitación;9;8875080
+Estandarizada;TRA020;Transporte;Aragón;Favorable;45;6749550
+Estandarizada;TRA020;Transporte;Asturias;En tramitación;1;189435
+Estandarizada;TRA020;Transporte;Asturias;Favorable;1;217258
+Estandarizada;TRA020;Transporte;Canarias;Favorable;2;206619
+Estandarizada;TRA020;Transporte;Cantabria;En tramitación;1;43144
+Estandarizada;TRA020;Transporte;Cantabria;Favorable;7;1019465
+Estandarizada;TRA020;Transporte;Castilla y León;Desfavorable;8;231917
+Estandarizada;TRA020;Transporte;Castilla y León;En tramitación;12;2147795
+Estandarizada;TRA020;Transporte;Castilla y León;Favorable;78;19865875
+Estandarizada;TRA020;Transporte;Castilla-La Mancha;Desfavorable;7;5414408
+Estandarizada;TRA020;Transporte;Castilla-La Mancha;Desistimiento;1;518375
+Estandarizada;TRA020;Transporte;Castilla-La Mancha;En tramitación;28;6122714
+Estandarizada;TRA020;Transporte;Castilla-La Mancha;Favorable;203;63791601
+Estandarizada;TRA020;Transporte;Cataluña;Desfavorable;5;1620058
+Estandarizada;TRA020;Transporte;Cataluña;Desistimiento;1;9283344
+Estandarizada;TRA020;Transporte;Cataluña;En tramitación;14;4871914
+Estandarizada;TRA020;Transporte;Cataluña;Favorable;26;9772641
+Estandarizada;TRA020;Transporte;Comunitat Valenciana;Desfavorable;9;3301302
+Estandarizada;TRA020;Transporte;Comunitat Valenciana;Desistimiento;6;3274092
+Estandarizada;TRA020;Transporte;Comunitat Valenciana;En tramitación;33;8126964
+Estandarizada;TRA020;Transporte;Comunitat Valenciana;Favorable;77;39893527
+Estandarizada;TRA020;Transporte;Extremadura;Favorable;5;3904387
+Estandarizada;TRA020;Transporte;Galicia;En tramitación;1;78819
+Estandarizada;TRA020;Transporte;Galicia;Favorable;4;1862154
+Estandarizada;TRA020;Transporte;Illes Balears;En tramitación;2;53536
+Estandarizada;TRA020;Transporte;Illes Balears;Favorable;1;89122
+Estandarizada;TRA020;Transporte;La Rioja;En tramitación;1;484686
+Estandarizada;TRA020;Transporte;La Rioja;Favorable;10;10878164
+Estandarizada;TRA020;Transporte;Madrid;Desistimiento;1;1264416
+Estandarizada;TRA020;Transporte;Madrid;En tramitación;8;4060880
+Estandarizada;TRA020;Transporte;Madrid;Favorable;46;25807768
+Estandarizada;TRA020;Transporte;Murcia;Desfavorable;1;3093
+Estandarizada;TRA020;Transporte;Murcia;En tramitación;21;13792694
+Estandarizada;TRA020;Transporte;Murcia;Favorable;91;29963767
+Estandarizada;TRA020;Transporte;Navarra;Desfavorable;1;149165
+Estandarizada;TRA020;Transporte;Navarra;Desistimiento;1;153703
+Estandarizada;TRA020;Transporte;Navarra;En tramitación;13;449871
+Estandarizada;TRA020;Transporte;Navarra;Favorable;24;7725614
+Estandarizada;TRA020;Transporte;País Vasco;Desfavorable;1;102148
+Estandarizada;TRA020;Transporte;País Vasco;En tramitación;4;1788202
+Estandarizada;TRA020;Transporte;País Vasco;Favorable;12;3664797
+Estandarizada;TRA030;Transporte;Andalucía;En tramitación;1;35713348
+Estandarizada;TRA030;Transporte;Andalucía;Favorable;1;240820
+Estandarizada;TRA030;Transporte;Aragón;Desfavorable;1;2319
+Estandarizada;TRA030;Transporte;Castilla-La Mancha;Favorable;1;10420
+Estandarizada;TRA030;Transporte;Cataluña;Desfavorable;1;23490
+Estandarizada;TRA030;Transporte;Cataluña;Desistimiento;1;56918
+Estandarizada;TRA030;Transporte;Cataluña;En tramitación;2;1473317
+Estandarizada;TRA030;Transporte;Cataluña;Favorable;4;431130
+Estandarizada;TRA030;Transporte;Comunitat Valenciana;Desfavorable;1;895937
+Estandarizada;TRA030;Transporte;Comunitat Valenciana;En tramitación;1;153081
+Estandarizada;TRA030;Transporte;La actuación excede el ámbito territorial de una comunidad autónoma;Desfavorable;1;895937
+Estandarizada;TRA030;Transporte;Madrid;Desfavorable;1;121333
+Estandarizada;TRA030;Transporte;Madrid;En tramitación;2;7646139
+Estandarizada;TRA030;Transporte;Madrid;Favorable;17;97922265
+Estandarizada;TRA030;Transporte;País Vasco;Desfavorable;1;21047
+Estandarizada;TRA030;Transporte;País Vasco;En tramitación;1;7157725
+Estandarizada;TRA030;Transporte;País Vasco;Favorable;4;7384947
+Estandarizada;TRA040;Transporte;Andalucía;Desfavorable;4;27179812
+Estandarizada;TRA040;Transporte;Andalucía;Desistimiento;3;7054501
+Estandarizada;TRA040;Transporte;Andalucía;En tramitación;5;34653693
+Estandarizada;TRA040;Transporte;Andalucía;Favorable;9;148965329
+Estandarizada;TRA040;Transporte;Aragón;Desfavorable;3;4928926
+Estandarizada;TRA040;Transporte;Aragón;Desistimiento;4;639857
+Estandarizada;TRA040;Transporte;Aragón;En tramitación;4;6545727
+Estandarizada;TRA040;Transporte;Aragón;Favorable;8;13247158
+Estandarizada;TRA040;Transporte;Asturias;Desistimiento;1;52416
+Estandarizada;TRA040;Transporte;Asturias;En tramitación;2;2755627
+Estandarizada;TRA040;Transporte;Asturias;Favorable;12;9989132
+Estandarizada;TRA040;Transporte;Canarias;Desfavorable;4;1326224
+Estandarizada;TRA040;Transporte;Canarias;Desistimiento;4;1545248
+Estandarizada;TRA040;Transporte;Canarias;En tramitación;4;3063540
+Estandarizada;TRA040;Transporte;Canarias;Favorable;7;3867442
+Estandarizada;TRA040;Transporte;Cantabria;Desfavorable;2;3716155
+Estandarizada;TRA040;Transporte;Cantabria;Desistimiento;1;145102
+Estandarizada;TRA040;Transporte;Cantabria;En tramitación;2;2669382
+Estandarizada;TRA040;Transporte;Cantabria;Favorable;10;9785404
+Estandarizada;TRA040;Transporte;Castilla y León;Desfavorable;2;17704000
+Estandarizada;TRA040;Transporte;Castilla y León;Desistimiento;5;4671579
+Estandarizada;TRA040;Transporte;Castilla y León;En tramitación;5;35280270
+Estandarizada;TRA040;Transporte;Castilla y León;Favorable;7;57450097
+Estandarizada;TRA040;Transporte;Castilla-La Mancha;Desfavorable;3;1297582
+Estandarizada;TRA040;Transporte;Castilla-La Mancha;Desistimiento;1;425308
+Estandarizada;TRA040;Transporte;Castilla-La Mancha;En tramitación;4;24088180
+Estandarizada;TRA040;Transporte;Castilla-La Mancha;Favorable;10;47368288
+Estandarizada;TRA040;Transporte;Cataluña;Desfavorable;4;3507998
+Estandarizada;TRA040;Transporte;Cataluña;Desistimiento;2;519600
+Estandarizada;TRA040;Transporte;Cataluña;En tramitación;8;10595080
+Estandarizada;TRA040;Transporte;Cataluña;Favorable;9;10047732
+Estandarizada;TRA040;Transporte;Comunitat Valenciana;Desfavorable;5;4693110
+Estandarizada;TRA040;Transporte;Comunitat Valenciana;Desistimiento;1;351775
+Estandarizada;TRA040;Transporte;Comunitat Valenciana;En tramitación;3;9403230
+Estandarizada;TRA040;Transporte;Comunitat Valenciana;Favorable;9;30797681
+Estandarizada;TRA040;Transporte;Extremadura;Desfavorable;1;59013
+Estandarizada;TRA040;Transporte;Extremadura;Desistimiento;4;5267970
+Estandarizada;TRA040;Transporte;Extremadura;En tramitación;5;30522716
+Estandarizada;TRA040;Transporte;Extremadura;Favorable;7;72010060
+Estandarizada;TRA040;Transporte;Galicia;Desfavorable;3;3356211
+Estandarizada;TRA040;Transporte;Galicia;Desistimiento;2;114506
+Estandarizada;TRA040;Transporte;Galicia;En tramitación;9;13176610
+Estandarizada;TRA040;Transporte;Galicia;Favorable;1;107358
+Estandarizada;TRA040;Transporte;Illes Balears;En tramitación;2;249282
+Estandarizada;TRA040;Transporte;Illes Balears;Favorable;8;1108569
+Estandarizada;TRA040;Transporte;La Rioja;Desistimiento;1;688015
+Estandarizada;TRA040;Transporte;La Rioja;En tramitación;2;2432007
+Estandarizada;TRA040;Transporte;La Rioja;Favorable;8;7646605
+Estandarizada;TRA040;Transporte;Madrid;Desfavorable;13;25285085
+Estandarizada;TRA040;Transporte;Madrid;Desistimiento;1;67109
+Estandarizada;TRA040;Transporte;Madrid;En tramitación;8;24776068
+Estandarizada;TRA040;Transporte;Madrid;Favorable;15;31629754
+Estandarizada;TRA040;Transporte;Murcia;Desfavorable;2;5586538
+Estandarizada;TRA040;Transporte;Murcia;Desistimiento;1;126820
+Estandarizada;TRA040;Transporte;Murcia;En tramitación;6;15249981
+Estandarizada;TRA040;Transporte;Murcia;Favorable;5;10700917
+Estandarizada;TRA040;Transporte;Navarra;Desfavorable;2;143110
+Estandarizada;TRA040;Transporte;Navarra;Desistimiento;2;423525
+Estandarizada;TRA040;Transporte;Navarra;En tramitación;2;4010710
+Estandarizada;TRA040;Transporte;Navarra;Favorable;9;11902719
+Estandarizada;TRA040;Transporte;País Vasco;Desfavorable;5;2289941
+Estandarizada;TRA040;Transporte;País Vasco;Desistimiento;1;236069
+Estandarizada;TRA040;Transporte;País Vasco;En tramitación;2;4493486
+Estandarizada;TRA040;Transporte;País Vasco;Favorable;13;15083424
+Estandarizada;TRA050;Transporte;Andalucía;Desfavorable;265;2417388
+Estandarizada;TRA050;Transporte;Andalucía;Desistimiento;35;243222
+Estandarizada;TRA050;Transporte;Andalucía;En tramitación;384;2748487
+Estandarizada;TRA050;Transporte;Andalucía;Favorable;857;9110623
+Estandarizada;TRA050;Transporte;Aragón;Desfavorable;83;584497
+Estandarizada;TRA050;Transporte;Aragón;Desistimiento;13;92678
+Estandarizada;TRA050;Transporte;Aragón;En tramitación;106;827262
+Estandarizada;TRA050;Transporte;Aragón;Favorable;238;1873124
+Estandarizada;TRA050;Transporte;Asturias;Desfavorable;44;307527
+Estandarizada;TRA050;Transporte;Asturias;En tramitación;97;686911
+Estandarizada;TRA050;Transporte;Asturias;Favorable;128;909340
+Estandarizada;TRA050;Transporte;Canarias;Desfavorable;33;235803
+Estandarizada;TRA050;Transporte;Canarias;Desistimiento;5;34659
+Estandarizada;TRA050;Transporte;Canarias;En tramitación;136;972476
+Estandarizada;TRA050;Transporte;Canarias;Favorable;87;620471
+Estandarizada;TRA050;Transporte;Cantabria;Desfavorable;14;165521
+Estandarizada;TRA050;Transporte;Cantabria;En tramitación;32;235284
+Estandarizada;TRA050;Transporte;Cantabria;Favorable;33;238020
+Estandarizada;TRA050;Transporte;Castilla y León;Desfavorable;14;255921
+Estandarizada;TRA050;Transporte;Castilla y León;En tramitación;150;1103754
+Estandarizada;TRA050;Transporte;Castilla y León;Favorable;334;3490840
+Estandarizada;TRA050;Transporte;Castilla-La Mancha;Desfavorable;69;839926
+Estandarizada;TRA050;Transporte;Castilla-La Mancha;Desistimiento;30;203935
+Estandarizada;TRA050;Transporte;Castilla-La Mancha;En tramitación;147;1019863
+Estandarizada;TRA050;Transporte;Castilla-La Mancha;Favorable;382;3038963
+Estandarizada;TRA050;Transporte;Cataluña;Desfavorable;362;2890614
+Estandarizada;TRA050;Transporte;Cataluña;Desistimiento;39;274199
+Estandarizada;TRA050;Transporte;Cataluña;En tramitación;1239;8619711
+Estandarizada;TRA050;Transporte;Cataluña;Favorable;1397;14052272
+Estandarizada;TRA050;Transporte;Ceuta;En tramitación;1;7059
+Estandarizada;TRA050;Transporte;Ceuta;Favorable;2;14812
+Estandarizada;TRA050;Transporte;Comunitat Valenciana;Desfavorable;363;2681141
+Estandarizada;TRA050;Transporte;Comunitat Valenciana;Desistimiento;59;420235
+Estandarizada;TRA050;Transporte;Comunitat Valenciana;En tramitación;615;4349034
+Estandarizada;TRA050;Transporte;Comunitat Valenciana;Favorable;1068;11001008
+Estandarizada;TRA050;Transporte;Extremadura;Desfavorable;21;205188
+Estandarizada;TRA050;Transporte;Extremadura;En tramitación;39;275176
+Estandarizada;TRA050;Transporte;Extremadura;Favorable;27;425191
+Estandarizada;TRA050;Transporte;Galicia;Desfavorable;32;228415
+Estandarizada;TRA050;Transporte;Galicia;Desistimiento;10;70351
+Estandarizada;TRA050;Transporte;Galicia;En tramitación;129;887328
+Estandarizada;TRA050;Transporte;Galicia;Favorable;336;2383091
+Estandarizada;TRA050;Transporte;Illes Balears;Desfavorable;49;3394812
+Estandarizada;TRA050;Transporte;Illes Balears;Desistimiento;25;178911
+Estandarizada;TRA050;Transporte;Illes Balears;En tramitación;136;983170
+Estandarizada;TRA050;Transporte;Illes Balears;Favorable;512;6800036
+Estandarizada;TRA050;Transporte;La Rioja;Desfavorable;1;7295
+Estandarizada;TRA050;Transporte;La Rioja;En tramitación;6;44452
+Estandarizada;TRA050;Transporte;La Rioja;Favorable;33;236419
+Estandarizada;TRA050;Transporte;Madrid;Desfavorable;445;5687769
+Estandarizada;TRA050;Transporte;Madrid;Desistimiento;102;933851
+Estandarizada;TRA050;Transporte;Madrid;En tramitación;3973;143230595
+Estandarizada;TRA050;Transporte;Madrid;Favorable;4251;41683196
+Estandarizada;TRA050;Transporte;Melilla;Desfavorable;7;50644
+Estandarizada;TRA050;Transporte;Melilla;En tramitación;2;14865
+Estandarizada;TRA050;Transporte;Murcia;Desistimiento;5;31713
+Estandarizada;TRA050;Transporte;Murcia;En tramitación;93;1602293
+Estandarizada;TRA050;Transporte;Murcia;Favorable;200;4227607
+Estandarizada;TRA050;Transporte;Navarra;Desfavorable;34;237033
+Estandarizada;TRA050;Transporte;Navarra;Desistimiento;14;101250
+Estandarizada;TRA050;Transporte;Navarra;En tramitación;95;674398
+Estandarizada;TRA050;Transporte;Navarra;Favorable;186;1896267
+Estandarizada;TRA050;Transporte;País Vasco;Desfavorable;109;777643
+Estandarizada;TRA050;Transporte;País Vasco;En tramitación;67;702075
+Estandarizada;TRA050;Transporte;País Vasco;Favorable;369;4009633
+Estandarizada;TRA050.E;Transporte;Aragón;Favorable;31;9169200
+Estandarizada;TRA050.E;Transporte;Castilla y León;En tramitación;1;111896
+Estandarizada;TRA050.E;Transporte;Cataluña;En tramitación;13;2685076
+Estandarizada;TRA050.E;Transporte;Cataluña;Favorable;12;3828105
+Estandarizada;TRA050.E;Transporte;Comunitat Valenciana;En tramitación;10;3518610
+Estandarizada;TRA050.E;Transporte;Comunitat Valenciana;Favorable;5;1403434
+Estandarizada;TRA050.E;Transporte;Galicia;En tramitación;6;182755
+Estandarizada;TRA050.E;Transporte;Galicia;Favorable;1;29960
+Estandarizada;TRA050.E;Transporte;Illes Balears;En tramitación;2;716828
+Estandarizada;TRA050.E;Transporte;Madrid;En tramitación;10;367407
+Estandarizada;TRA050.E;Transporte;País Vasco;En tramitación;7;1011878
+Estandarizada;TRA050.E;Transporte;País Vasco;Favorable;1;525820
+Estandarizada;TRA050.P;Transporte;Andalucía;En tramitación;9;63120
+Estandarizada;TRA050.P;Transporte;Asturias;En tramitación;1;15372
+Estandarizada;TRA050.P;Transporte;Canarias;En tramitación;1;8021
+Estandarizada;TRA050.P;Transporte;Castilla-La Mancha;En tramitación;8;64232
+Estandarizada;TRA050.P;Transporte;Cataluña;En tramitación;9;67322
+Estandarizada;TRA050.P;Transporte;Comunitat Valenciana;En tramitación;12;104854
+Estandarizada;TRA050.P;Transporte;Comunitat Valenciana;Favorable;25;175239
+Estandarizada;TRA050.P;Transporte;Madrid;En tramitación;25;863577
+Estandarizada;TRA050.P;Transporte;Navarra;En tramitación;2;24044
+Estandarizada;TRA050.P;Transporte;País Vasco;Favorable;2;15979
+Singular;;Agropecuario;Andalucía;Favorable;2;55197528
+Singular;;Agropecuario;Canarias;Favorable;2;1513866
+Singular;;Agropecuario;Castilla y León;En tramitación;1;1323897
+Singular;;Industrial;Andalucía;Desfavorable;4;49065536
+Singular;;Industrial;Andalucía;En tramitación;10;150560243
+Singular;;Industrial;Andalucía;Favorable;24;136613220
+Singular;;Industrial;Aragón;Desfavorable;6;130064472
+Singular;;Industrial;Aragón;Desistimiento;1;20024625
+Singular;;Industrial;Aragón;En tramitación;6;26658637
+Singular;;Industrial;Aragón;Favorable;25;263579466
+Singular;;Industrial;Asturias;En tramitación;4;215834665
+Singular;;Industrial;Asturias;Favorable;10;316422961
+Singular;;Industrial;Canarias;Favorable;1;2493655
+Singular;;Industrial;Cantabria;Desistimiento;1;23193391
+Singular;;Industrial;Cantabria;En tramitación;7;31711072
+Singular;;Industrial;Cantabria;Favorable;3;37085121
+Singular;;Industrial;Castilla y León;En tramitación;10;30281617
+Singular;;Industrial;Castilla y León;Favorable;28;402640869
+Singular;;Industrial;Castilla-La Mancha;Desfavorable;3;39110657
+Singular;;Industrial;Castilla-La Mancha;En tramitación;4;65903751
+Singular;;Industrial;Castilla-La Mancha;Favorable;17;74571447
+Singular;;Industrial;Cataluña;Desfavorable;8;5163224
+Singular;;Industrial;Cataluña;Desistimiento;2;10921288
+Singular;;Industrial;Cataluña;En tramitación;15;81958531
+Singular;;Industrial;Cataluña;Favorable;54;719565863
+Singular;;Industrial;Comunitat Valenciana;Desfavorable;19;88630098
+Singular;;Industrial;Comunitat Valenciana;Desistimiento;3;12645860
+Singular;;Industrial;Comunitat Valenciana;En tramitación;11;38218568
+Singular;;Industrial;Comunitat Valenciana;Favorable;54;363306994
+Singular;;Industrial;Extremadura;Desfavorable;1;8813793
+Singular;;Industrial;Extremadura;En tramitación;1;8314243
+Singular;;Industrial;Extremadura;Favorable;13;118887934
+Singular;;Industrial;Galicia;Desfavorable;4;154835111
+Singular;;Industrial;Galicia;Desistimiento;1;1850183
+Singular;;Industrial;Galicia;En tramitación;5;17752079
+Singular;;Industrial;Galicia;Favorable;22;477983936
+Singular;;Industrial;Illes Balears;Favorable;2;20268066
+Singular;;Industrial;La Rioja;Favorable;3;3457040
+Singular;;Industrial;Madrid;Desfavorable;1;176915
+Singular;;Industrial;Madrid;Desistimiento;1;8719443
+Singular;;Industrial;Madrid;En tramitación;2;44260214
+Singular;;Industrial;Madrid;Favorable;16;167121079
+Singular;;Industrial;Murcia;Desfavorable;1;490478
+Singular;;Industrial;Murcia;Desistimiento;1;30000
+Singular;;Industrial;Murcia;En tramitación;1;28670056
+Singular;;Industrial;Murcia;Favorable;5;15236427
+Singular;;Industrial;Navarra;En tramitación;2;14957918
+Singular;;Industrial;Navarra;Favorable;13;95967650
+Singular;;Industrial;País Vasco;Desfavorable;3;54361208
+Singular;;Industrial;País Vasco;Desistimiento;3;11790781
+Singular;;Industrial;País Vasco;En tramitación;3;52371874
+Singular;;Industrial;País Vasco;Favorable;38;431095116
+Singular;;Residencial;Asturias;Favorable;1;337118
+Singular;;Residencial;La actuación excede el ámbito territorial de una comunidad autónoma;Favorable;2;7012030
+Singular;;Residencial;Madrid;En tramitación;1;1285508
+Singular;;Residencial;País Vasco;Favorable;1;6615549
+Singular;;Terciario;Andalucía;En tramitación;1;648645
+Singular;;Terciario;Aragón;Favorable;2;309595
+Singular;;Terciario;Canarias;En tramitación;1;675857
+Singular;;Terciario;Castilla y León;Favorable;2;735806
+Singular;;Terciario;Cataluña;Desfavorable;1;6769069
+Singular;;Terciario;Cataluña;En tramitación;3;4260106
+Singular;;Terciario;Cataluña;Favorable;4;4621397
+Singular;;Terciario;Comunitat Valenciana;Favorable;1;1418917
+Singular;;Terciario;Galicia;En tramitación;1;376890
+Singular;;Terciario;La Rioja;Favorable;1;106202
+Singular;;Terciario;La actuación excede el ámbito territorial de una comunidad autónoma;Desfavorable;1;24069046
+Singular;;Terciario;La actuación excede el ámbito territorial de una comunidad autónoma;En tramitación;1;18532496
+Singular;;Terciario;La actuación excede el ámbito territorial de una comunidad autónoma;Favorable;17;264973062
+Singular;;Terciario;Madrid;Desfavorable;2;11967123
+Singular;;Terciario;Madrid;En tramitación;1;775139
+Singular;;Terciario;Madrid;Favorable;10;39172048
+Singular;;Terciario;País Vasco;En tramitación;1;804086
+Singular;;Transporte;Andalucía;Favorable;3;8530675
+Singular;;Transporte;Aragón;Desistimiento;1;4029509
+Singular;;Transporte;Aragón;Favorable;1;2262878
+Singular;;Transporte;Asturias;Favorable;1;1403014
+Singular;;Transporte;Canarias;En tramitación;3;40199937
+Singular;;Transporte;Canarias;Favorable;5;52822383
+Singular;;Transporte;Castilla y León;Desfavorable;1;1816390
+Singular;;Transporte;Castilla y León;Favorable;3;10554030
+Singular;;Transporte;Cataluña;En tramitación;1;92702
+Singular;;Transporte;Cataluña;Favorable;11;85537063
+Singular;;Transporte;Comunitat Valenciana;Desfavorable;2;47174833
+Singular;;Transporte;Comunitat Valenciana;En tramitación;9;321060916
+Singular;;Transporte;Comunitat Valenciana;Favorable;11;275455126
+Singular;;Transporte;Extremadura;En tramitación;1;267026
+Singular;;Transporte;Illes Balears;En tramitación;2;1297042
+Singular;;Transporte;Illes Balears;Favorable;6;13174685
+Singular;;Transporte;La actuación excede el ámbito territorial de una comunidad autónoma;Desfavorable;1;206898770
+Singular;;Transporte;La actuación excede el ámbito territorial de una comunidad autónoma;En tramitación;2;349632
+Singular;;Transporte;Madrid;Desfavorable;4;53514849
+Singular;;Transporte;Madrid;En tramitación;9;244901974
+Singular;;Transporte;Madrid;Favorable;41;1298125826

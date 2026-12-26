@@ -2,13 +2,19 @@
 
 > Cinco productos pequeños, cada uno con su página y su precio final (IVA incluido), más calculadoras, plantillas y guías gratuitas. Productos nuevos, sin opiniones de clientes todavía.
 
+## Datos abiertos
+- [Datos abiertos: pagos municipales, CAE y brecha salarial](https://victorberniz.github.io/negocios-web/datos/)
+- [Cuánto tarda en pagar cada ayuntamiento: buscador y ranking 2026](https://victorberniz.github.io/negocios-web/datos/plazo-pago-ayuntamientos/)
+- [Datos CAE 2026: ahorro por ficha, comunidad y sector](https://victorberniz.github.io/negocios-web/datos/cae/)
+- [Brecha salarial por sector en España: compara tu empresa](https://victorberniz.github.io/negocios-web/datos/brecha-salarial/)
+
 ## Registro retributivo
 - [Calculadora de brecha salarial de un grupo: 25 % y 5 %](https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/calculadora-brecha-grupo.html)
 - [Comprobador de obligaciones del registro retributivo](https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/comprobador-obligaciones.html)
 - [Registro retributivo obligatorio: calcúlalo desde 99 €](https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/)
 - [Plantilla Excel gratis de registro retributivo con fórmulas](https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/plantilla-excel-registro-retributivo-gratis.html)
 - [Preguntas frecuentes: compra, datos y devoluciones](https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/preguntas-frecuentes.html)
-- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/
+- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/1-automatizacion-ia/registro-retributivo/
 
 ## Licitaciones de limpieza y mantenimiento
 - [Buscador gratuito de códigos CPV por actividad](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/buscador-cpv.html)
@@ -17,7 +23,7 @@
 - [Licitaciones de limpieza y mantenimiento: informe cada lunes](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/)
 - [Tu informe semanal de licitaciones (Limpieza y mantenimiento): 2 oportunidades](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/muestra-informe.html)
 - [Preguntas frecuentes del informe semanal de licitaciones](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/preguntas-frecuentes.html)
-- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/
+- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/
 
 ## Impagos y reclamaciones a clientes
 - [Calculadora de cuotas e interés de demora 2026 | Pagaplazo](https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html)
@@ -25,7 +31,7 @@
 - [Hoja de Excel gratis para seguir cobros e interés de demora](https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html)
 - [Pagaplazo: reclama facturas vencidas con intereses](https://victorberniz.github.io/negocios-web/3-software-nicho/landing/)
 - [Preguntas frecuentes de Pagaplazo: compra, licencia, datos](https://victorberniz.github.io/negocios-web/3-software-nicho/landing/preguntas-frecuentes.html)
-- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/
+- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/
 
 ## Certificados de ahorro energético (CAE)
 - [Calculadora de CAE: kWh de ahorro por actuación | Vigía CAE](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html)
@@ -35,7 +41,7 @@
 - [Muestra de aviso de Vigía CAE: el correo exacto que recibes](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/muestra-aviso-vigia-cae.html)
 - [Calculadora de obligación de ahorro CAE 2027 | Vigía CAE](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/obligacion-cae-2027.html)
 - [Preguntas frecuentes de Vigía CAE: envío, precio y baja](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/preguntas-frecuentes.html)
-- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/
+- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/
 
 ## Inmobiliarias independientes
 - [Calculadora de comisión neta de un agente inmobiliario](https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/calculadora-comision-agente-inmobiliario.html)
@@ -46,4 +52,4 @@
 - [Plantilla gratis: ficha de captación en exclusiva (PDF)](https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/plantilla-ficha-captacion-gratis.html)
 - [Preguntas frecuentes de Ficha a Visita: compra y acceso](https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/preguntas-frecuentes.html)
 - [Mini-lección: de la ficha al anuncio con IA | Ficha a Visita](https://victorberniz.github.io/negocios-web/5-formacion-profesionales/minileccion/)
-- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/
+- Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/5-formacion-profesionales/landing/blog/

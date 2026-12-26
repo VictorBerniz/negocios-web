@@ -1,0 +1,36 @@
+﻿clasificacion;grupo;salario_medio_mujeres;salario_medio_hombres;brecha_porcentaje;poco_fiable
+total;Todas las secciones;26904,90;32057,55;16,1;no
+sector;Actividades administrativas y servicios auxiliares;17611,54;25450,66;30,8;no
+sector;Otros servicios;18913,05;24903,68;24,1;no
+sector;Actividades sanitarias y de servicios sociales;30197,10;39246,00;23,1;no
+sector;Actividades profesionales, científicas y técnicas;31047,52;40070,08;22,5;no
+sector;"Comercio al por mayor y al por menor; reparación de vehículos de motor y motocicletas";22673,60;28938,65;21,6;no
+sector;Actividades financieras y de seguros;46725,49;58783,66;20,5;no
+sector;Actividades inmobiliarias;26324,26;32499,74;19,0;no
+sector;Suministro de energía eléctrica, gas, vapor y aire acondicionado;50357,48;61154,83;17,7;no
+sector;Hostelería;16222,08;19526,77;16,9;no
+sector;Actividades artísticas, recreativas y de entretenimiento;18551,36;21884,96;15,2;no
+sector;Industria manufacturera;29118,10;34336,38;15,2;no
+sector;Información y comunicaciones;38807,08;45054,30;13,9;no
+sector;"Administración pública y defensa; seguridad social obligatoria";35694,12;39489,64;9,6;no
+sector;Suministro de agua, actividades de saneamiento, gestión de residuos y descontaminación;30047,33;32944,02;8,8;no
+sector;Educación;31350,59;33953,98;7,7;no
+sector;Construcción;25817,08;27131,83;4,8;no
+sector;Transporte y almacenamiento;28972,27;28889,39;-0,3;no
+sector;Industrias extractivas;51101,45;40224,17;-27,0;si
+ocupacion;Trabajadores no cualificados en servicios (excepto transportes);14558,57;19660,64;26,0;no
+ocupacion;Trabajadores cualificados de las industrias manufactureras, excepto operadores de instalaciones y máquinas;21362,59;28696,46;25,6;no
+ocupacion;Operadores de instalaciones y maquinaria fijas, y montadores;25205,70;32344,55;22,1;no
+ocupacion;Trabajadores de los servicios de salud y el cuidado de personas;18290,30;23363,44;21,7;no
+ocupacion;Trabajadores de los servicios de protección y seguridad;29428,84;36847,15;20,1;no
+ocupacion;"Técnicos; profesionales de apoyo";31082,47;38045,99;18,3;no
+ocupacion;Directores y gerentes;57365,21;68222,22;15,9;no
+ocupacion;Peones de la agricultura, pesca, construcción, industrias manufactureras y transportes;19274,22;22857,84;15,7;no
+ocupacion;Trabajadores de los servicios de restauración y comercio;17630,53;20902,12;15,7;no
+ocupacion;Otros técnicos y profesionales científicos e intelectuales;41784,25;49202,05;15,1;no
+ocupacion;Empleados de oficina que no atienden al público;28264,34;32468,67;12,9;no
+ocupacion;Empleados de oficina que atienden al público;22276,21;25551,58;12,8;no
+ocupacion;Trabajadores cualificados de la construcción, excepto operadores de máquinas;21772,51;24508,92;11,2;si
+ocupacion;Técnicos y profesionales científicos e intelectuales de la salud y la enseñanza;39385,36;43328,38;9,1;no
+ocupacion;Trabajadores cualificados en el sector agrícola, ganadero, forestal y pesquero;24001,36;26365,91;9,0;si
+ocupacion;Conductores y operadores de maquinaria móvil;22895,14;24849,64;7,9;no
