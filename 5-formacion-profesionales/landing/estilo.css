@@ -432,3 +432,15 @@ footer p{max-width:62ch}
 .sema .v{border-left-color:#2f6b3a}.sema .a{border-left-color:#8a6a00}.sema .r{border-left-color:#a32b1f}
 .sema dt{font-weight:700}.sema dd{margin:0}
 @media(max-width:560px){.sema>div{grid-template-columns:1fr;gap:4px}}
+
+/* 26-dic: descargas por módulo y pie plegado */
+.mod-desc{margin:14px 0 0;max-width:62ch;color:var(--muted);font-size:.95rem;line-height:1.55}
+.mod-desc b{color:var(--ink);font-weight:500}
+.pie-mas{border-top:1px solid var(--rule);margin:16px 0 0}
+.pie-mas+.pie-mas{margin-top:0}
+.pie-mas:last-of-type{border-bottom:1px solid var(--rule);margin-bottom:24px}
+.pie-mas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:48px;font:500 .8125rem/1.3 var(--f-t);letter-spacing:.08em;text-transform:uppercase}
+.pie-mas summary::-webkit-details-marker{display:none}
+.pie-mas summary::after{content:"+";font:300 1.25rem/1 var(--f-h)}
+.pie-mas[open] summary::after{content:"\2212"}
+.pie-mas .pie-lista{margin-top:8px}

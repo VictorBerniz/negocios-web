@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="pago-activo">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -401,6 +401,7 @@ footer li{margin-bottom:8px}
   .tabla-res button{width:100%;margin-top:8px}
 }
 </style>
+<style id="pagos-css">[hidden]{display:none!important}</style>
 <link rel="canonical" href="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
@@ -427,7 +428,7 @@ footer li{margin-bottom:8px}
       <a class="enlace" href="#precio">Precio</a>
       <a class="enlace" href="guias/index.html">Guías</a>
       <a class="enlace" href="#preguntas">Preguntas</a>
-      <a class="boton peq" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Lista de espera</a>
+      <a class="boton peq" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €" href="https://buy.stripe.com/4gMcN70jJ7yo1M99theME04" rel="noopener">Comprar por 39 €</a>
     </nav>
   </div>
 </header>
@@ -442,7 +443,7 @@ footer li{margin-bottom:8px}
       <p class="sub">Sube el CSV de tus facturas pendientes y Pagaplazo calcula en tu navegador qué está vencido, el interés de demora (con el tipo legal de cada semestre) y los 40&nbsp;€ de la Ley 3/2004, y escribe la carta que toca a cada cliente. Tus facturas no salen de tu ordenador.</p>
       <div class="acciones">
         <a class="boton" href="#prueba">Calcula cuánto te deben, gratis <span aria-hidden="true">→</span></a>
-        <a class="boton sec" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €, una vez">Apuntarme a la lista de espera</a>
+        <a class="boton sec" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €, una vez" href="https://buy.stripe.com/4gMcN70jJ7yo1M99theME04" rel="noopener">Comprar por 39 €, una vez</a>
       </div>
       <p class="ejemplo-cifra">Una factura de 1.000&nbsp;€ con 60 días de retraso al 10,40&nbsp;% (segundo semestre de 2026): <strong>17,10&nbsp;€ de interés y 40&nbsp;€ de costes de cobro</strong>. Se suman a lo que ya te deben.</p>
       <p class="letra-pequena" style="margin-top:12px">¿Miedo a perder al cliente? Las primeras cartas son un recordatorio amable; la formal solo llega a los 45 días. Sin registro. Si te sirve, el CSV completo y las cartas cuestan 39&nbsp;€ una sola vez, sin cuotas.</p>
@@ -507,7 +508,7 @@ footer li{margin-bottom:8px}
         <ul><li>Cálculo de interés y 40&nbsp;€ de una factura</li><li>Tabla de ejemplo con cinco facturas</li><li><a href="guias/carta-reclamacion-ejemplo.txt" download>Una carta de ejemplo (.txt)</a>, marcada como ejemplo</li><li><a href="calculadora-aplazamiento.html">Calculadora de cuotas e interés</a></li></ul>
         <h3>Con el pago de 39&nbsp;€</h3>
         <ul><li class="pago">Cargar tu propio CSV sin tope de facturas</li><li class="pago">Una carta por factura, en cuatro tonos</li><li class="pago">Calendario de avisos (.ics)</li><li class="pago">Resumen descargable (.csv)</li></ul>
-        <a class="boton" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera</a>
+        <a class="boton" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €" href="https://buy.stripe.com/4gMcN70jJ7yo1M99theME04" rel="noopener">Comprar por 39 €</a>
       </aside>
       <div class="pr-ej" id="p-ej" hidden>
         <div class="scroll" tabindex="0" role="region" aria-label="Cinco facturas de ejemplo calculadas" style="overflow-x:auto">
@@ -563,7 +564,7 @@ footer li{margin-bottom:8px}
       <div class="bloqueo" id="herr-bloqueo">
         <h3>La herramienta está disponible tras la compra</h3>
         <p>Pagas una vez, 39&nbsp;€, y se abre aquí mismo en el navegador con el que pagues. Tras el pago se abre una página con tu acceso: guarda su dirección, lleva tu clave.</p>
-        <div class="acciones"><a class="boton" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a><a class="boton sec" href="#prueba">Probar antes el cálculo gratis</a></div>
+        <div class="acciones"><a class="boton" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €" href="https://buy.stripe.com/4gMcN70jJ7yo1M99theME04" rel="noopener">Comprar por 39 €</a><a class="boton sec" href="#prueba">Probar antes el cálculo gratis</a></div>
       </div>
       <div id="herr-app" hidden></div>
     </div>
@@ -583,27 +584,30 @@ footer li{margin-bottom:8px}
         <li>Calendario de avisos (.ics) y resumen en CSV</li>
         <li>Funciona en tu navegador, sin subir datos</li>
       </ul>
-      <div><a class="boton" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a></div>
+      <div><a class="boton" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €" href="https://buy.stripe.com/4gMcN70jJ7yo1M99theME04" rel="noopener">Comprar por 39 €</a></div>
     </div>
-    <p class="letra-pequena sb leyenda" data-solo-pago hidden>Al pagar se abre la herramienta en este navegador. Es un producto digital que se entrega en el acto: al comprar aceptas que el acceso empiece de inmediato y pierdes el derecho de desistimiento de 14 días. Ver las <a href="../../comun/pagos/condiciones.html">condiciones</a>.</p>
-  </div>
+    <p class="letra-pequena sb leyenda" data-solo-pago>Al pagar se abre la herramienta en este navegador. Es un producto digital que se entrega en el acto: al comprar aceptas que el acceso empiece de inmediato y pierdes el derecho de desistimiento de 14 días. Ver las <a href="../../comun/pagos/condiciones.html">condiciones</a>.</p>
+  <style>.comprob{grid-column:1/-1;margin-top:48px;padding-top:20px;border-top:1px solid currentColor;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px 40px;font-size:.95rem;line-height:1.55;text-align:left}.comprob-t{margin:0;font-weight:600;font-size:1rem}.comprob dl{margin:0}.comprob dl div{display:grid;grid-template-columns:9rem 1fr;gap:2px 20px;padding:10px 0;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent)}.comprob dl div:first-child{border-top:0;padding-top:0}.comprob dt{opacity:.72}.comprob dd{margin:0}.comprob a{color:inherit;text-decoration:underline;text-underline-offset:3px}@media(max-width:700px){.comprob{grid-template-columns:1fr}.comprob dl div{grid-template-columns:1fr}}</style><div class="comprob"><p class="comprob-t">Cómo comprobamos cada dato</p><dl><div><dt>Fuente</dt><dd>Tipo legal de demora que publica el BOE cada semestre (Ley 3/2004). El último publicado es el del segundo semestre de 2026: 10,40&nbsp;% (<a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14327" rel="noopener">BOE-A-2026-14327</a>).</dd></div><div><dt>Primer semestre de 2027</dt><dd>El 26 de diciembre de 2026 todavía no estaba publicado. Se añade a la herramienta cuando salga en el BOE.</dd></div><div><dt>Tus datos</dt><dd>El archivo de facturas se lee y se calcula en tu navegador, sin servidor ni cuenta.</dd></div><div><dt>Última revisión</dt><dd>26 de diciembre de 2026.</dd></div><div><dt>Opiniones</dt><dd>Producto nuevo, todavía sin clientes que citar. No publicamos opiniones inventadas.</dd></div><div><dt>Si ves un error</dt><dd>Escribe a <a href="mailto:victor.berniz+negocios@gmail.com">victor.berniz+negocios@gmail.com</a> y lo revisamos contra la fuente oficial. Titular: Victor Berniz Mansilla.</dd></div></dl></div>
+</div>
 </section>
 
 <section class="sec-top comp">
   <div class="contenedor">
     <div class="scroll" tabindex="0" role="region" aria-label="Comparativa con otras opciones" style="overflow-x:auto">
     <table class="comparar">
-      <caption class="letra-pequena">Otras opciones, según sus páginas públicas a 9 de diciembre de 2026. Los precios pueden haber cambiado.</caption>
+      <caption class="letra-pequena">Otras opciones, según sus páginas públicas a 9 de diciembre de 2026 (eInforma, a 26 de diciembre). Los precios pueden haber cambiado.</caption>
       <thead><tr><th scope="col">Opción</th><th scope="col">Qué es</th><th scope="col">Precio</th></tr></thead>
       <tbody>
         <tr><td>AvisaFactura</td><td data-t="Qué es">Avisos automáticos por email desde un Excel o CSV, hasta 100 facturas activas</td><td data-t="Precio">19&nbsp;€ al mes tras 14 días de prueba</td></tr>
         <tr><td>CopilotGestoria</td><td data-t="Qué es">Suite de IA para gestorías; los avisos de impago entran en el plan Professional</td><td data-t="Precio">49&nbsp;€ al mes</td></tr>
         <tr><td>Holded</td><td data-t="Qué es">Recordatorios de factura dentro del programa, desde el plan Advanced</td><td data-t="Precio">115&nbsp;€ al mes de lista</td></tr>
+        <tr><td>eInforma (ICIRED)</td><td data-t="Qué es">Reclama por ti: comunicación certificada, alta del deudor en un fichero de impagados y llamada de un gestor</td><td data-t="Precio">29,90&nbsp;€ por reclamación y, si cobras, el 3&nbsp;% de lo recuperado (10&nbsp;% si venció hace más de 90 días)</td></tr>
         <tr class="nosotros"><td>Pagaplazo</td><td data-t="Qué es">Cálculo de intereses y 40&nbsp;€, cartas y calendario. No envía correos: los mandas tú</td><td data-t="Precio">39&nbsp;€ una vez</td></tr>
       </tbody>
     </table>
     </div>
-    <p class="letra-pequena" style="margin-top:16px">Esas opciones envían los avisos por ti. Pagaplazo te da el cálculo y el texto, y a cambio no hay cuota mensual ni tus datos viajan a ningún servidor.</p>
+    <p class="letra-pequena" style="margin-top:16px">Esas opciones envían los avisos o reclaman por ti. Pagaplazo te da el cálculo y el texto, y a cambio no hay cuota mensual ni tus datos viajan a ningún servidor.</p>
+    <p class="letra-pequena" style="margin-top:12px"><strong>Un ejemplo con números.</strong> Factura de 5.000&nbsp;€ vencida hace menos de 90 días. En <a href="https://www.einforma.com/reclamacion-impagos-online" rel="noopener">eInforma</a>: 29,90&nbsp;€ y, si cobras, 150&nbsp;€ más. Con Pagaplazo: 39&nbsp;€ una vez para todas tus facturas, pero la carta la envías tú y no hay fichero de impagados ni llamada al deudor. Si necesitas esa presión, lo suyo te conviene más.</p>
   </div>
 </section>
 
@@ -626,7 +630,7 @@ footer li{margin-bottom:8px}
   </div>
 </section>
 
-<section class="espera sec-top" id="lista-espera" data-solo-espera>
+<section class="espera sec-top" id="lista-espera" data-solo-espera hidden>
   <div class="contenedor g">
     <div class="espera-txt">
       <h2>Aún no se vende. Apúntate y te avisamos al abrir</h2>
@@ -662,7 +666,7 @@ footer li{margin-bottom:8px}
 <section class="cierre">
   <div class="contenedor g">
     <h2>Reclama con el interés y la carta ya hechos</h2>
-    <div class="acciones"><a class="boton inv" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €">Apuntarme a la lista de espera <span aria-hidden="true">→</span></a></div>
+    <div class="acciones"><a class="boton inv" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €" href="https://buy.stripe.com/4gMcN70jJ7yo1M99theME04" rel="noopener">Comprar por 39 €</a></div>
   </div>
 </section>
 
@@ -782,6 +786,6 @@ function a(){var on=!v.h&&!v.p&&!v.pr;b.classList.toggle('on',on);b.setAttribute
 </script>
 <script src="../../comun/lista-espera/waitlist-config.js"></script>
 <script src="../../comun/lista-espera/waitlist.js" defer></script>
-<aside aria-label="Más guías" style="max-width:1280px;margin:0 auto;padding:32px 20px 48px;border-top:1px solid currentColor;font:inherit;font-size:15px;line-height:1.6;color:inherit"><strong>Más guías</strong><ul style="list-style:none;margin:12px 0 0;padding:0"><li><a href="guias/autonomo-o-sociedad-reclamar-factura-impagada.html">Reclamar a un autónomo o a una sociedad: qué cambia</a></li><li><a href="guias/burofax-reclamacion-deuda-cuando-y-que-poner.html">Burofax para reclamar una deuda: cuándo y qué poner</a></li><li><a href="guias/cliente-autonomo-fallece-reclamar-factura-impagada-herederos.html">Cliente fallecido: reclamar la factura a sus herederos</a></li><li><a href="guias/cliente-con-varias-facturas-vencidas-reclamar-todas-a-la-vez-monitorio.html">Cliente con varias facturas vencidas: reclamarlas juntas</a></li><li><a href="guias/cliente-dice-que-pagara-cuando-cobre-de-su-cliente-pago-condicionado-factura-impagada.html">Tu cliente paga cuando cobre: qué dice la ley</a></li><li><a href="guias/cliente-dice-que-ya-ha-pagado-y-no-consta-el-pago-que-hacer.html">Cliente dice que ya pagó y no consta: qué hacer</a></li><li><a href="guias/cliente-no-contesta-reclamar-factura-impagada.html">Cliente que no contesta a tu reclamación: qué hacer</a></li><li><a href="guias/cliente-pago-con-pagare-o-cheque-y-no-se-cobro-reclamar-la-factura.html">Pagaré o cheque impagado: reclamar la factura</a></li><li><a href="guias/cliente-pago-con-retraso-reclamar-intereses-y-40-euros-factura-cobrada.html">Cliente pagó con retraso: reclamar intereses y 40 euros</a></li><li><a href="guias/cliente-particular-consumidor-no-paga-ley-morosidad-se-aplica.html">Cliente particular no paga: ¿se aplica la ley de morosidad?</a></li><li><a href="guias/cliente-sociedad-cierra-o-se-disuelve-reclamar-factura-administrador-socios.html">Tu cliente cierra la empresa: reclamar la factura a la sociedad disuelta</a></li><li><a href="guias/contrato-fija-interes-de-demora-bajo-o-lo-excluye-puedo-reclamar-el-legal.html">Contrato con interés de demora bajo o sin intereses</a></li><li><a href="guias/documentos-probar-deuda-factura-impagada.html">Documentos para probar una deuda y reclamar una factura</a></li><li><a href="guias/empresa-de-recobro-o-ceder-la-factura-impagada-cesion-de-credito.html">Empresa de recobro o ceder una factura impagada</a></li><li><a href="guias/factura-con-errores-cliente-no-paga-rectificar-antes-de-reclamar.html">Factura con errores y cliente que no paga: rectificar</a></li><li><a href="guias/factura-impagada-deterioro-credito-6-meses-impuesto-sociedades-cierre-ejercicio.html">Factura impagada y cierre de año: deterioro a 6 meses</a></li><li><a href="guias/factura-resumen-quincenal-entregas-periodicas-desde-cuando-cuenta-el-plazo-de-pago.html">Factura resumen de varias entregas: desde cuándo cuenta el plazo</a></li><li><a href="guias/hoja-de-encargo-gestoria-asesoria-clausula-de-pago-honorarios.html">Hoja de encargo de gestoría: cláusula de pago</a></li><li><a href="guias/incluir-cliente-en-fichero-de-morosos-asnef-factura-impagada-requisitos.html">Fichero de morosos por una factura impagada</a></li><li><a href="guias/ley-de-morosidad-crea-y-crece-plazos-de-pago.html">Ley de morosidad y Crea y Crece: plazos de 30 y 60 días</a></li><li><a href="guias/me-reclaman-intereses-de-demora-y-40-euros-por-pagar-tarde-a-un-proveedor-que-debo-pagar.html">Me reclaman intereses y 40 euros por pagar tarde: qué debo</a></li><li><a href="guias/no-puse-intereses-en-la-factura-ni-en-el-contrato-puedo-cobrarlos.html">No puse intereses en la factura: ¿puedo cobrarlos?</a></li><li><a href="guias/plazo-de-pago-30-dias-desde-recepcion-o-aceptacion-cuando-vence-la-factura.html">Cuándo vence una factura: 30 días desde qué fecha</a></li><li><a href="guias/reclamar-honorarios-impagados-asesoria-gestoria-clientes.html">Reclamar honorarios impagados de asesoría o gestoría</a></li><li><a href="guias/recuperar-iva-factura-impagada.html">Recuperar el IVA de una factura impagada: plazos</a></li><li><a href="guias/reserva-de-dominio-vender-sin-perder-la-mercancia-si-no-pagan-factura-impagada.html">Reserva de dominio: no perder la mercancía si no pagan</a></li></ul></aside>
+<aside aria-label="Más guías" style="max-width:1280px;margin:0 auto;padding:8px 20px 40px;font:inherit;font-size:15px;line-height:1.6;color:inherit"><details data-no-faq style="border:0;border-top:1px solid currentColor"><summary style="cursor:pointer;padding:16px 0;font:inherit;font-weight:600">Más guías (26)</summary><ul style="list-style:none;margin:0 0 12px;padding:0;columns:260px 3;column-gap:32px"><li><a href="guias/autonomo-o-sociedad-reclamar-factura-impagada.html">Reclamar a un autónomo o a una sociedad: qué cambia</a></li><li><a href="guias/burofax-reclamacion-deuda-cuando-y-que-poner.html">Burofax para reclamar una deuda: cuándo y qué poner</a></li><li><a href="guias/cliente-autonomo-fallece-reclamar-factura-impagada-herederos.html">Cliente fallecido: reclamar la factura a sus herederos</a></li><li><a href="guias/cliente-con-varias-facturas-vencidas-reclamar-todas-a-la-vez-monitorio.html">Cliente con varias facturas vencidas: reclamarlas juntas</a></li><li><a href="guias/cliente-dice-que-pagara-cuando-cobre-de-su-cliente-pago-condicionado-factura-impagada.html">Tu cliente paga cuando cobre: qué dice la ley</a></li><li><a href="guias/cliente-dice-que-ya-ha-pagado-y-no-consta-el-pago-que-hacer.html">Cliente dice que ya pagó y no consta: qué hacer</a></li><li><a href="guias/cliente-no-contesta-reclamar-factura-impagada.html">Cliente que no contesta a tu reclamación: qué hacer</a></li><li><a href="guias/cliente-pago-con-pagare-o-cheque-y-no-se-cobro-reclamar-la-factura.html">Pagaré o cheque impagado: reclamar la factura</a></li><li><a href="guias/cliente-pago-con-retraso-reclamar-intereses-y-40-euros-factura-cobrada.html">Cliente pagó con retraso: reclamar intereses y 40 euros</a></li><li><a href="guias/cliente-particular-consumidor-no-paga-ley-morosidad-se-aplica.html">Cliente particular no paga: ¿se aplica la ley de morosidad?</a></li><li><a href="guias/cliente-sociedad-cierra-o-se-disuelve-reclamar-factura-administrador-socios.html">Tu cliente cierra la empresa: reclamar la factura a la sociedad disuelta</a></li><li><a href="guias/contrato-fija-interes-de-demora-bajo-o-lo-excluye-puedo-reclamar-el-legal.html">Contrato con interés de demora bajo o sin intereses</a></li><li><a href="guias/documentos-probar-deuda-factura-impagada.html">Documentos para probar una deuda y reclamar una factura</a></li><li><a href="guias/empresa-de-recobro-o-ceder-la-factura-impagada-cesion-de-credito.html">Empresa de recobro o ceder una factura impagada</a></li><li><a href="guias/factura-con-errores-cliente-no-paga-rectificar-antes-de-reclamar.html">Factura con errores y cliente que no paga: rectificar</a></li><li><a href="guias/factura-impagada-deterioro-credito-6-meses-impuesto-sociedades-cierre-ejercicio.html">Factura impagada y cierre de año: deterioro a 6 meses</a></li><li><a href="guias/factura-resumen-quincenal-entregas-periodicas-desde-cuando-cuenta-el-plazo-de-pago.html">Factura resumen de varias entregas: desde cuándo cuenta el plazo</a></li><li><a href="guias/hoja-de-encargo-gestoria-asesoria-clausula-de-pago-honorarios.html">Hoja de encargo de gestoría: cláusula de pago</a></li><li><a href="guias/incluir-cliente-en-fichero-de-morosos-asnef-factura-impagada-requisitos.html">Fichero de morosos por una factura impagada</a></li><li><a href="guias/ley-de-morosidad-crea-y-crece-plazos-de-pago.html">Ley de morosidad y Crea y Crece: plazos de 30 y 60 días</a></li><li><a href="guias/me-reclaman-intereses-de-demora-y-40-euros-por-pagar-tarde-a-un-proveedor-que-debo-pagar.html">Me reclaman intereses y 40 euros por pagar tarde: qué debo</a></li><li><a href="guias/no-puse-intereses-en-la-factura-ni-en-el-contrato-puedo-cobrarlos.html">No puse intereses en la factura: ¿puedo cobrarlos?</a></li><li><a href="guias/plazo-de-pago-30-dias-desde-recepcion-o-aceptacion-cuando-vence-la-factura.html">Cuándo vence una factura: 30 días desde qué fecha</a></li><li><a href="guias/reclamar-honorarios-impagados-asesoria-gestoria-clientes.html">Reclamar honorarios impagados de asesoría o gestoría</a></li><li><a href="guias/recuperar-iva-factura-impagada.html">Recuperar el IVA de una factura impagada: plazos</a></li><li><a href="guias/reserva-de-dominio-vender-sin-perder-la-mercancia-si-no-pagan-factura-impagada.html">Reserva de dominio: no perder la mercancía si no pagan</a></li></ul></details></aside>
 </body>
 </html>
