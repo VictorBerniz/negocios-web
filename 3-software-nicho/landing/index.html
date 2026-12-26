@@ -439,12 +439,12 @@ footer li{margin-bottom:8px}
     <div class="hero-txt">
       <span class="micro">Para autónomos, pymes y despachos que reclaman facturas a otras empresas</span>
       <h1>Cobra tus facturas vencidas con el interés de la ley y la carta ya escrita</h1>
-      <p class="sub">Sube el CSV de tus facturas pendientes y Pagaplazo calcula en tu navegador qué está vencido, el interés de demora (10,40&nbsp;% este semestre) y los 40&nbsp;€ de la Ley 3/2004, y escribe la carta que toca a cada cliente. Tus facturas no salen de tu ordenador.</p>
+      <p class="sub">Sube el CSV de tus facturas pendientes y Pagaplazo calcula en tu navegador qué está vencido, el interés de demora (con el tipo legal de cada semestre) y los 40&nbsp;€ de la Ley 3/2004, y escribe la carta que toca a cada cliente. Tus facturas no salen de tu ordenador.</p>
       <div class="acciones">
         <a class="boton" href="#prueba">Calcula cuánto te deben, gratis <span aria-hidden="true">→</span></a>
         <a class="boton sec" href="#lista-espera-0" data-pago="pagaplazo" data-pago-texto="Comprar por 39 €, una vez">Apuntarme a la lista de espera</a>
       </div>
-      <p class="ejemplo-cifra">Una factura de 1.000&nbsp;€ con 60 días de retraso: <strong>17,10&nbsp;€ de interés y 40&nbsp;€ de costes de cobro</strong>. Se suman a lo que ya te deben.</p>
+      <p class="ejemplo-cifra">Una factura de 1.000&nbsp;€ con 60 días de retraso al 10,40&nbsp;% (segundo semestre de 2026): <strong>17,10&nbsp;€ de interés y 40&nbsp;€ de costes de cobro</strong>. Se suman a lo que ya te deben.</p>
       <p class="letra-pequena" style="margin-top:12px">¿Miedo a perder al cliente? Las primeras cartas son un recordatorio amable; la formal solo llega a los 45 días. Sin registro. Si te sirve, el CSV completo y las cartas cuestan 39&nbsp;€ una sola vez, sin cuotas.</p>
     </div>
     <aside class="hero-pieza" aria-label="Ejemplo de resultado">
@@ -484,9 +484,10 @@ footer li{margin-bottom:8px}
         <div class="pr-campos">
           <div><label for="p-imp">Importe de la factura (€)</label><input type="text" id="p-imp" name="importe" spellcheck="false" inputmode="decimal" autocomplete="off" value="5.120,00"></div>
           <div><label for="p-venc">Fecha de vencimiento</label><input type="date" id="p-venc" name="vencimiento" spellcheck="false"></div>
-          <div><label for="p-tipo">Interés de demora anual (%)</label><input type="text" id="p-tipo" name="tipo" spellcheck="false" inputmode="decimal" autocomplete="off" value="10,40"></div>
+          <div><label for="p-tipo">Tipo pactado (%), si lo hay</label><input type="text" id="p-tipo" name="tipo" spellcheck="false" inputmode="decimal" autocomplete="off" value="" placeholder="Vacío: tipo legal"></div>
         </div>
         <p class="msg" id="p-msg" role="alert"></p>
+        <p class="msg mal" id="p-aviso" role="status" hidden></p>
         <div class="pr-res" aria-live="polite">
           <span class="micro">Lo que puedes reclamar a hoy (ejemplo)</span>
           <p class="pr-total" id="p-total">0,00&nbsp;€</p>
@@ -496,8 +497,9 @@ footer li{margin-bottom:8px}
             <li><span>Interés de demora</span><b id="p-int">0,00 €</b></li>
             <li><span>Costes de cobro (art. 8)</span><b id="p-comp">0,00 €</b></li>
           </ul>
+          <p class="letra-pequena" id="p-tramos" style="margin-top:12px" hidden></p>
         </div>
-        <p class="letra-pequena" style="margin-top:16px">Cálculo orientativo: principal por tipo por días entre 365, con el 10,40&nbsp;% del segundo semestre de 2026 (BOE-A-2026-14327), salvo que tu contrato fije otro. Los 40&nbsp;€ se suman si la factura está vencida. No es asesoramiento jurídico.</p>
+        <p class="letra-pequena" style="margin-top:16px">Cálculo orientativo: principal por tipo por días entre 365. Sin pacto, cada semestre lleva su tipo legal y una factura que cruza de semestre se calcula por tramos (10,40&nbsp;% del 1 de julio al 31 de diciembre de 2026, BOE-A-2026-14327). Si tu contrato fija otro tipo, escríbelo y se aplica a todo el retraso. Los 40&nbsp;€ se suman si la factura está vencida. No es asesoramiento jurídico.</p>
         <div class="acciones"><button type="button" class="boton sec" id="p-ver5">Ver el cálculo con cinco facturas de ejemplo</button></div>
       </div>
       <aside class="pr-lado" aria-label="Qué es gratis y qué es de pago">
@@ -527,7 +529,7 @@ footer li{margin-bottom:8px}
     <div class="sh"><h2>De un Excel a las cartas, en tres pasos</h2></div>
     <ol class="pasos sb">
       <li class="paso"><span class="n">1</span><h3>Exporta tus facturas pendientes</h3><p>Desde Holded, Quipu, A3, Contasol o Excel, guarda un CSV con cuatro columnas: cliente, factura, importe y vencimiento. Con una quinta, el email, preparas el correo en un clic. También puedes pegar las filas desde Excel.</p></li>
-      <li class="paso"><span class="n">2</span><h3>Pagaplazo lo analiza aquí mismo</h3><p>Calcula días de retraso, el interés de demora al tipo vigente (10,40&nbsp;% en el segundo semestre de 2026, que puedes cambiar) y los 40&nbsp;€ por factura vencida. Ordena de más a menos urgente.</p></li>
+      <li class="paso"><span class="n">2</span><h3>Pagaplazo lo analiza aquí mismo</h3><p>Calcula días de retraso, el interés de demora con el tipo legal de cada semestre, por tramos si la factura cruza de uno a otro (o con el tipo pactado que escribas), y los 40&nbsp;€ por factura vencida. Ordena de más a menos urgente.</p></li>
       <li class="paso"><span class="n">3</span><h3>Copias la carta y marcas el calendario</h3><p>Cada factura trae su texto según el retraso: recordatorio, aviso amistoso, aviso firme o reclamación formal. Descargas el calendario (.ics) para Google, Outlook o Apple y el resumen en CSV.</p></li>
     </ol>
     <div class="sb muestra">
@@ -610,7 +612,7 @@ footer li{margin-bottom:8px}
     <div class="sn"><b>05</b><span class="micro">Antes de comprar</span></div>
     <div class="sh"><h2>Las dudas de siempre</h2></div>
     <dl class="obj">
-      <div><dt>¿Quién lo usa? ¿Hay opiniones?</dt><dd>Todavía ninguna: el producto es nuevo, no hay compradores ni reseñas y no vamos a poner ninguna inventada. Lo que sí puedes comprobar tú: el 10,40&nbsp;% y los 40&nbsp;€ salen de la Ley 3/2004 y del BOE (enlazados en las <a href="guias/index.html">guías</a>), y el cálculo gratuito de arriba es el mismo que hace la herramienta de pago.</dd></div>
+      <div><dt>¿Quién lo usa? ¿Hay opiniones?</dt><dd>Todavía ninguna: el producto es nuevo, no hay compradores ni reseñas y no vamos a poner ninguna inventada. Lo que sí puedes comprobar tú: los tipos y los 40&nbsp;€ salen de la Ley 3/2004 y del BOE (enlazados en las <a href="guias/index.html">guías</a>), y el cálculo gratuito de arriba es el mismo que hace la herramienta de pago.</dd></div>
       <div><dt>Ya hay calculadoras gratis</dt><dd>Sí, y esta web tiene una. Calculan una factura. Pagaplazo lee todo tu CSV, ordena de más a menos urgente, calcula el interés y los 40&nbsp;€ de cada factura y escribe la carta que corresponde según los días de retraso.</dd></div>
       <div><dt>Soy autónomo y tengo pocos clientes</dt><dd>Te sirve igual. La ley llama empresa a cualquier persona física o jurídica que actúa en su actividad económica o profesional (artículo 2), y vale entre empresas y profesionales. Con una sola factura te basta la calculadora gratis; con varias, el CSV ahorra el trabajo repetido.</dd></div>
       <div><dt>No quiero subir mis facturas a ningún sitio</dt><dd>No se suben. El archivo se lee y se calcula en tu navegador, sin servidor ni cuenta.</dd></div>
@@ -618,7 +620,7 @@ footer li{margin-bottom:8px}
       <div><dt>¿Compensa pagar 39&nbsp;€ si solo me deben una o dos facturas?</dt><dd>Con una factura, no hace falta: la <a href="calculadora-aplazamiento.html">calculadora gratis</a> te da el interés y los 40&nbsp;€, y la guía de <a href="guias/recordatorio-de-pago-de-factura-email-modelos-antes-y-despues-del-vencimiento.html">recordatorios de pago</a> trae tres emails modelo sin coste. Pagaplazo compensa cuando tienes una lista y no quieres rehacer la cuenta y la carta de cada fila. Una factura de 1.000&nbsp;€ con 60 días de retraso suma 57,10&nbsp;€ entre interés y costes de cobro; que la herramienta aplique los 40&nbsp;€ a cada factura es nuestro criterio (SUPOSICIÓN), no una lectura comprobada de la ley.</dd></div>
       <div><dt>¿Es asesoramiento jurídico? ¿Me da la razón ante un juez?</dt><dd>No. Calcula con la Ley 3/2004 y redacta cartas de reclamación; no sustituye a un abogado ni es una agencia de recobro. Si el cliente discute la deuda o llegas a juicio, las <a href="guias/procedimiento-monitorio-factura-impagada.html">guías</a> explican el siguiente paso y marcan lo que no hemos podido verificar.</dd></div>
       <div><dt>Mi cliente discute la factura o solo paga una parte</dt><dd>Pagaplazo calcula sobre el importe que tú pongas en el CSV: resta lo que ya te han pagado y deja la cifra pendiente, con sus intereses y la carta que toca. Lo que se discute de verdad (trabajo mal hecho, factura rechazada) lo resuelves tú con tus pruebas; las guías explican <a href="guias/cliente-discute-la-factura-dice-que-el-trabajo-esta-mal-reclamar.html">cómo reclamar si discute el trabajo</a>, <a href="guias/cliente-paga-solo-una-parte-de-la-factura-reclamar-el-resto.html">el resto tras un pago parcial</a> y <a href="guias/cliente-pide-quitar-intereses-y-40-euros-para-pagar-que-aceptar.html">qué hacer si pide quitar intereses y 40&nbsp;€</a>.</dd></div>
-      <div><dt>¿Qué pasa cuando cambie el tipo de demora?</dt><dd>Se fija cada semestre en el BOE. Ahora es el 10,40&nbsp;% del segundo semestre de 2026 (BOE-A-2026-14327). Cuando salga el de enero de 2027 actualizaremos la herramienta y la calculadora; tú puedes comprobar la cifra en el BOE antes de enviar una carta.</dd></div>
+      <div><dt>¿Qué pasa cuando cambie el tipo de demora?</dt><dd>Se fija cada semestre en el BOE. Del 1 de julio al 31 de diciembre de 2026 es el 10,40&nbsp;% (BOE-A-2026-14327), y cada semestre del retraso se calcula con el suyo. Cuando salga el de enero de 2027 lo añadiremos; hasta entonces, la herramienta y la calculadora usan el último conocido y lo avisan. Tú puedes comprobar la cifra en el BOE antes de enviar una carta.</dd></div>
       <div><dt>¿Y si no me sirve?</dt><dd>Prueba antes el cálculo gratis de arriba. Es un producto digital que se entrega al pagar, así que no hay desistimiento de 14 días, pero si falla por un error nuestro puedes pedir la devolución (ver las condiciones).</dd></div>
     </dl>
   </div>
@@ -705,6 +707,7 @@ footer li{margin-bottom:8px}
 
 <script src="../../comun/pagos/pagos-config.js"></script>
 <script src="../../comun/pagos/pagos.js"></script>
+<script src="tipos.js"></script>
 <script src="cobros.js"></script>
 <script src="acceso.js"></script>
 <script>
@@ -735,30 +738,32 @@ footer li{margin-bottom:8px}
   (function(){
     var DIA=86400000, hoy=C.hoyUTC();
     $('p-venc').value=new Date(hoy.getTime()-62*DIA).toISOString().slice(0,10);
+    function nota(i,t){$(i).textContent=t;$(i).hidden=!t}
     function pm(t){var m=$('p-msg');m.textContent=t||'';m.className='msg'+(t?' mal':'')}
     function pcalc(){
-      var imp=C.parseImporte($('p-imp').value), ven=C.parseFecha($('p-venc').value), t=parseFloat(String($('p-tipo').value).replace(',','.'));
-      $('p-imp').setAttribute('aria-invalid',String(!(imp>0)));$('p-venc').setAttribute('aria-invalid',String(!ven));$('p-tipo').setAttribute('aria-invalid',String(!(isFinite(t)&&t>=0)));
+      var imp=C.parseImporte($('p-imp').value), ven=C.parseFecha($('p-venc').value), vt=String($('p-tipo').value).trim(), t=vt===''?undefined:parseFloat(vt.replace(',','.'));
+      $('p-imp').setAttribute('aria-invalid',String(!(imp>0)));$('p-venc').setAttribute('aria-invalid',String(!ven));$('p-tipo').setAttribute('aria-invalid',String(!(vt===''||(isFinite(t)&&t>=0))));
       if(!(imp>0)){pm('Escribe un importe mayor que 0, por ejemplo 1.250,00.');return}
       if(!ven){pm('Elige la fecha de vencimiento.');return}
-      if(!(isFinite(t)&&t>=0)){pm('El interés debe ser un número igual o mayor que 0.');return}
+      if(!(vt===''||(isFinite(t)&&t>=0))){pm('El interés debe ser un número igual o mayor que 0.');return}
       var r=C.analizar([['cliente','factura','importe','vencimiento'],['x','x',String(imp),C.fechaES(ven)]],hoy,t), f=r.facturas[0];
       if(!f){pm('No se ha podido calcular.');return}
       pm(f.vencida?'':'Esa factura aún no ha vencido: no hay interés ni 40 € que reclamar.');
       $('p-total').textContent=e(f.importe+f.interes+f.compensacion);$('p-princ').textContent=e(f.importe);
-      $('p-dias').textContent=String(f.vencida?f.dias:0);$('p-int').textContent=e(f.interes);$('p-comp').textContent=e(f.compensacion);
+      $('p-dias').textContent=String(f.vencida?f.dias:0);
+      nota('p-aviso',r.avisos.join(' '));nota('p-tramos',f.tramos.length?'Tramos: '+window.TIPOS.describe(f.tramos)+'.':'');$('p-int').textContent=e(f.interes);$('p-comp').textContent=e(f.compensacion);
     }
     ['p-imp','p-venc','p-tipo'].forEach(function(i){$(i).addEventListener('input',pcalc)});pcalc();
     var b=$('p-ver5');
     b.addEventListener('click',function(){
       var cont=$('p-ej'),abre=cont.hidden;
       if(abre){
-        var r=C.analizar(C.parseCSV(EJEMPLO),hoy,C.TIPO_DEFECTO),tb=$('p-filas');tb.textContent='';
+        var r=C.analizar(C.parseCSV(EJEMPLO),hoy),tb=$('p-filas');tb.textContent='';
         r.facturas.forEach(function(f){var tr=document.createElement('tr');
           tr.appendChild(td(f.cliente,'cl','Cliente'));tr.appendChild(td(f.factura,'','Factura'));tr.appendChild(td(e(f.importe),'num','Importe'));tr.appendChild(td(C.fechaES(f.vencimiento),'','Vence'));
           tr.appendChild(td(String(f.dias),'num','Días'));tr.appendChild(td(f.vencida?e(f.interes):'-','num','Interés'));
           var s=document.createElement('td');s.setAttribute('data-t','Estado');var sp=document.createElement('span');sp.className='etp '+(f.vencida?'v':'f');sp.textContent=NOMBRE[f.etapa];s.appendChild(sp);tr.appendChild(s);tb.appendChild(tr)});
-        $('p-tot').textContent='Pendiente '+e(r.total)+'. Vencido '+e(r.vencido)+'. Intereses '+e(r.intereses)+' y '+e(r.compensaciones)+' de compensación.';
+        $('p-tot').textContent='Pendiente '+e(r.total)+'. Vencido '+e(r.vencido)+'. Intereses '+e(r.intereses)+' y '+e(r.compensaciones)+' de compensación.'+(r.avisos.length?' '+r.avisos.join(' '):'');
       }
       cont.hidden=!abre;b.textContent=abre?'Ocultar el ejemplo de cinco facturas':'Ver el cálculo con cinco facturas de ejemplo';b.setAttribute('aria-expanded',String(abre));
     });

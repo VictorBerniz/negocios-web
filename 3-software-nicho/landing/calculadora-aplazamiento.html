@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Calculadora de cuotas e interés de demora 2026 | Pagaplazo</title>
-<meta name="description" content="Calcula cuotas de un fraccionamiento e interés de demora (Ley 3/2004, 10,40 % en el 2.º semestre de 2026). Gratis, sin registro ni envío de datos.">
+<meta name="description" content="Calcula cuotas de un fraccionamiento e interés de demora (Ley 3/2004), con el tipo de cada semestre. Gratis, sin registro ni envío de datos.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f5f9f7">
 <link rel="icon" href="icono/favicon.svg" type="image/svg+xml"><link rel="icon" href="icono/favicon-32.png" type="image/png" sizes="32x32"><link rel="shortcut icon" href="icono/favicon.ico"><link rel="apple-touch-icon" href="icono/apple-touch-icon.png">
@@ -15,9 +15,9 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Calculadora de cuotas e interés de demora 2026 | Pagaplazo">
-<meta property="og:description" content="Calcula cuotas de un fraccionamiento e interés de demora (Ley 3/2004, 10,40 % en el 2.º semestre de 2026). Gratis, sin registro ni envío de datos.">
+<meta property="og:description" content="Calcula cuotas de un fraccionamiento e interés de demora (Ley 3/2004), con el tipo de cada semestre. Gratis, sin registro ni envío de datos.">
 <meta property="og:url" content="https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Calculadora de cuotas e interés de demora","description":"Calcula cuotas de un fraccionamiento e interés de demora (Ley 3/2004, 10,40 % en el 2.º semestre de 2026). Gratis, sin registro ni envío de datos.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Calculadora de cuotas e interés de demora","description":"Calcula cuotas de un fraccionamiento e interés de demora (Ley 3/2004), con el tipo de cada semestre. Gratis, sin registro ni envío de datos.","inLanguage":"es","mainEntityOfPage":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html","url":"https://victorberniz.github.io/negocios-web/3-software-nicho/landing/calculadora-aplazamiento.html"}]}</script>
 <meta property="og:image" content="https://victorberniz.github.io/negocios-web/og/og-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,24 +68,24 @@
 <div class="campo"><label for="d-imp">Importe de la factura (€)</label><input id="d-imp" name="d-imp" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="5120"></div>
 <div class="campo"><label for="d-ven">Fecha de vencimiento</label><input id="d-ven" name="d-ven" type="date"></div>
 <div class="campo"><label for="d-hoy">Calcular hasta</label><input id="d-hoy" name="d-hoy" type="date"></div>
-<div class="campo"><label for="d-tipo">Tipo de interés de demora anual (%)</label><input id="d-tipo" name="d-tipo" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="10,40"><p class="ayuda">10,40 % en el segundo semestre de 2026 (BOE-A-2026-14327).</p></div>
+<div class="campo"><label for="d-tipo">Tipo pactado anual (%), si lo hay</label><input id="d-tipo" name="d-tipo" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" value="" placeholder="Vacío: tipo legal"><p class="ayuda">Vacío: tipo legal de cada semestre, por tramos (10,40 % del 1 de julio al 31 de diciembre de 2026). Si escribes un tipo, se aplica a todo el retraso.</p></div>
 <div class="campo marca-chk"><input id="d-comp" name="d-comp" type="checkbox" checked><label for="d-comp">Añadir los 40 € de compensación por costes de cobro</label></div>
 </div>
 <div class="acciones"><button class="boton" type="submit">Calcular interés</button></div>
 <p class="msg" id="m-demora" role="status" aria-live="polite"></p>
 </form>
-<div id="r-demora" hidden><div class="cifras"><div><span class="micro">Días de retraso</span><b id="k-dias">0</b></div><div class="rojo"><span class="micro">Interés de demora</span><b id="k-dint">0,00 €</b></div><div><span class="micro">Total con principal</span><b id="k-dtot">0,00 €</b></div></div></div>
+<div id="r-demora" hidden><div class="cifras"><div><span class="micro">Días de retraso</span><b id="k-dias">0</b></div><div class="rojo"><span class="micro">Interés de demora</span><b id="k-dint">0,00 €</b></div><div><span class="micro">Total con principal</span><b id="k-dtot">0,00 €</b></div></div><p class="msg mal" id="d-aviso" role="status" hidden></p><p class="ayuda" id="d-tramos" hidden></p></div>
 
 <h2>Cómo se calcula y qué no hace</h2>
 <ul>
 <li>Interés de demora: importe × tipo anual × días / 365, contando desde el día siguiente al vencimiento. Es el mismo criterio que usa <a href="index.html">Pagaplazo</a>.</li>
-<li>Según el artículo 7 de la Ley 3/2004, sin pacto distinto el tipo legal es el del BCE más ocho puntos, fijado cada semestre. Si el retraso cruza de semestre, el tipo cambia: calcula cada tramo por separado con el tipo que publica el BOE.</li>
+<li>Según el artículo 7 de la Ley 3/2004, sin pacto distinto el tipo legal es el del BCE más ocho puntos, fijado cada semestre. Si el retraso cruza de semestre, la calculadora separa los días de cada semestre, aplica a cada tramo su tipo publicado en el BOE (desde 2021) y suma.</li>
 <li>La ley se aplica a operaciones entre empresas y profesionales, no a consumidores.</li>
 <li>Los 40 € son la cantidad fija del artículo 8. Reclamarlos por cada factura es la práctica habitual; confírmalo en tu caso.</li>
 <li>En el fraccionamiento, el interés nominal anual se divide entre los periodos del año. No es una TAE y no incluye comisiones. No es asesoramiento jurídico ni financiero.</li>
 <li>No se recoge ningún dato: nada se envía ni se guarda en el navegador.</li>
 </ul>
-<p>Fuentes: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830">Ley 3/2004 (BOE-A-2004-21830)</a> y <a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">tipo del segundo semestre de 2026 (BOE-A-2026-14327)</a>, consultadas el 9 de diciembre de 2026.</p>
+<p>Fuentes: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21830">Ley 3/2004 (BOE-A-2004-21830)</a> y <a href="https://boe.es/boe/dias/2026/07/01/pdfs/BOE-A-2026-14327.pdf">tipo del segundo semestre de 2026 (BOE-A-2026-14327)</a> y <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-27201">del primero (BOE-A-2025-27201)</a>, consultadas el 26 de diciembre de 2026.</p>
 <aside class="rel"><h2 style="font-size:1rem;margin:0 0 .5em">Guías relacionadas</h2><ul>
 <li><a href="guias/aplazamientos-fraccionamientos-pago-clientes.html">Aplazamientos y fraccionamientos de pago: cómo acordarlos y seguirlos</a></li>
 <li><a href="guias/controlar-cobros-pendientes-despacho.html">Cómo controlar los cobros pendientes de tus clientes</a></li>
@@ -132,6 +132,7 @@
     <div class="pie">Herramienta de apoyo: no es asesoramiento jurídico ni una agencia de recobro.</div>
   </div>
 </footer>
+<script src="tipos.js"></script>
 <script src="calculadora.js"></script>
 <script src="calculadora-pagina.js"></script>
 </body>

@@ -2,7 +2,7 @@
    Sin red, sin almacenamiento, sin dependencias. Las fechas se manejan en UTC para evitar saltos de hora. */
 (function () {
   "use strict";
-  var TIPO_DEMORA = 10.40; // % anual, 2.º semestre 2026 (BOE-A-2026-14327)
+  var T = typeof module !== "undefined" && module.exports ? require("./tipos.js") : window.TIPOS; // tabla de tipos por semestre
   var COMPENSACION = 40;   // art. 8 Ley 3/2004
   var DIA = 86400000;
 
@@ -35,13 +35,16 @@
     return { filas: filas, totalIntereses: totalInt, totalPagado: totalPago, cuota: cuota };
   }
 
-  /* Interés de demora = importe x tipo% x días / 365, desde el día siguiente al vencimiento (mismo criterio que Pagaplazo). */
+  /* Interés de demora = importe x tipo% x días / 365, desde el día siguiente al vencimiento (mismo criterio que Pagaplazo).
+     tipo: número = tipo pactado para todo el retraso; null = tipo legal de cada semestre natural, por tramos. */
   function demora(importe, vencimiento, calculo, tipo, conCompensacion) {
-    if (!(importe > 0) || !vencimiento || !calculo || !(tipo >= 0)) return null;
+    var legal = tipo === null || tipo === undefined;
+    if (!(importe > 0) || !vencimiento || !calculo || !(legal || tipo >= 0)) return null;
     var dias = Math.round((calculo - vencimiento) / DIA);
-    if (dias <= 0) return { dias: dias, interes: 0, compensacion: 0, total: redondea(importe), vencida: false };
-    var interes = redondea(importe * tipo / 100 * dias / 365), comp = conCompensacion ? COMPENSACION : 0;
-    return { dias: dias, interes: interes, compensacion: comp, total: redondea(importe + interes + comp), vencida: true };
+    if (dias <= 0) return { dias: dias, interes: 0, compensacion: 0, total: redondea(importe), vencida: false, tramos: [], avisos: [] };
+    var t = legal ? T.calcula(importe, vencimiento, calculo) : { interes: redondea(importe * tipo / 100 * dias / 365), tramos: [], avisos: [] };
+    var interes = t.interes, comp = conCompensacion ? COMPENSACION : 0;
+    return { dias: dias, interes: interes, compensacion: comp, total: redondea(importe + interes + comp), vencida: true, tramos: t.tramos, avisos: t.avisos };
   }
 
   function euros(n) { return n.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
@@ -111,7 +114,7 @@
     return r.ok ? r.valor : NaN;
   }
 
-  var api = { num: num, parseNumeroES: parseNumeroES, TIPO_DEMORA: TIPO_DEMORA, COMPENSACION: COMPENSACION, cuotas: cuotas, demora: demora, sumaMeses: sumaMeses, euros: euros, fechaES: fechaES, iso: iso, csvCuotas: csvCuotas };
+  var api = { num: num, parseNumeroES: parseNumeroES, COMPENSACION: COMPENSACION, cuotas: cuotas, demora: demora, sumaMeses: sumaMeses, euros: euros, fechaES: fechaES, iso: iso, csvCuotas: csvCuotas };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (typeof window !== "undefined") window.CALC = api;
 })();

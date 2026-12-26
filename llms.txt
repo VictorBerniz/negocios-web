@@ -21,7 +21,7 @@
 - [Calculadora de plazos de una licitación: ofertas, subsanación y requerimiento](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/calculadora-plazos.html)
 - [Comprobador de procedimiento y plazo según el valor estimado](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/comprobador-procedimiento.html)
 - [Licitaciones de limpieza y mantenimiento: informe cada lunes](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/)
-- [Tu informe semanal de licitaciones (Limpieza y mantenimiento): 2 oportunidades](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/muestra-informe.html)
+- [Tu informe semanal de licitaciones (Limpieza y mantenimiento): 10 oportunidades de 188](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/muestra-informe.html)
 - [Preguntas frecuentes del informe semanal de licitaciones](https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/preguntas-frecuentes.html)
 - Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/2-servicio-suscripcion/landing/guias/
 
@@ -34,6 +34,7 @@
 - Índice completo de guías y artículos: https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/
 
 ## Certificados de ahorro energético (CAE)
+- [Archivo de avisos CAE | Vigía CAE](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/archivo.html)
 - [Calculadora de CAE: kWh de ahorro por actuación | Vigía CAE](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/calculadora-cae.html)
 - [Checklist de solicitud de emisión de CAE, con fuentes](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/checklist-cae.html)
 - [Glosario CAE: términos del sistema, con fuente](https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/glosario-cae.html)

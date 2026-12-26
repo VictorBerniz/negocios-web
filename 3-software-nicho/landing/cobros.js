@@ -2,7 +2,8 @@
    Ley 3/2004 (morosidad): art. 5 y 7 (interés de demora = tipo BCE + 8 puntos), art. 8 (40 € por factura). */
 (function () {
   "use strict";
-  var TIPO_DEFECTO = 10.40; // % anual de demora, 2.º semestre 2026 (BOE-A-2026-14327). Editable en la herramienta.
+  var T = typeof module !== "undefined" && module.exports ? require("./tipos.js") : window.TIPOS; // tabla de tipos por semestre
+  var TIPO_DEFECTO = T.ULTIMO;
   var COMPENSACION = 40;
   var DIA = 86400000;
 
@@ -124,10 +125,12 @@
     return "formal";
   }
 
-  /* filas: salida de parseCSV (con cabecera). Devuelve {facturas, errores, total, ...}. */
+  /* filas: salida de parseCSV (con cabecera). Devuelve {facturas, errores, total, avisos, ...}.
+     tipo: número = tipo pactado, para todo el retraso. Sin número = tipo legal de cada semestre (tipos.js). */
   function analizar(filas, hoy, tipo) {
-    hoy = hoy || hoyUTC(); tipo = isFinite(tipo) ? tipo : TIPO_DEFECTO;
-    var res = { facturas: [], errores: [], faltan: [] };
+    hoy = hoy || hoyUTC();
+    var pactado = typeof tipo === "number" && isFinite(tipo);
+    var res = { facturas: [], errores: [], faltan: [], avisos: [] };
     if (!filas || filas.length < 2) { res.errores.push({ fila: 1, motivo: "El archivo no tiene filas de facturas." }); return res; }
     var m = mapaColumnas(filas[0]);
     ["cliente", "factura", "importe", "vencimiento"].forEach(function (k) { if (!(k in m)) res.faltan.push(k); });
@@ -138,10 +141,17 @@
       if (!(imp > 0)) { res.errores.push({ fila: i + 1, motivo: "Importe no válido: " + (f[m.importe] || "vacío") + "." }); continue; }
       if (!ven) { res.errores.push({ fila: i + 1, motivo: "Fecha de vencimiento no válida: " + (f[m.vencimiento] || "vacía") + "." }); continue; }
       var dias = Math.round((hoy - ven) / DIA), vencida = dias > 0;
+      var interes = 0, tramos = [];
+      if (vencida && pactado) interes = redondea(imp * tipo / 100 * dias / 365);
+      else if (vencida) {
+        var t = T.calcula(imp, ven, hoy);
+        interes = t.interes; tramos = t.tramos;
+        t.avisos.forEach(function (a) { if (res.avisos.indexOf(a) < 0) res.avisos.push(a); });
+      }
       res.facturas.push({
         cliente: cli, factura: num, importe: imp, vencimiento: ven, email: m.email in m ? (f[m.email] || "").trim() : "",
         dias: dias, vencida: vencida, etapa: etapaDe(dias),
-        interes: vencida ? redondea(imp * tipo / 100 * dias / 365) : 0,
+        interes: interes, tramos: tramos,
         compensacion: vencida ? COMPENSACION : 0
       });
     }

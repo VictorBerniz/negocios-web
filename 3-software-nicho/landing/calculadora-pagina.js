@@ -41,13 +41,15 @@
 
   $("f-demora").addEventListener("submit", function (ev) {
     ev.preventDefault();
-    var imp = num($("d-imp").value), v = fecha($("d-ven").value), h = fecha($("d-hoy").value), t = num($("d-tipo").value);
-    marca($("d-imp"), !(imp > 0)); marca($("d-ven"), !v); marca($("d-hoy"), !h); marca($("d-tipo"), !(t >= 0));
-    var r = (imp > 0 && v && h && t >= 0) ? K.demora(imp, v, h, t, $("d-comp").checked) : null;
+    var imp = num($("d-imp").value), v = fecha($("d-ven").value), h = fecha($("d-hoy").value), vt = $("d-tipo").value.trim(), t = vt === "" ? null : num(vt);
+    marca($("d-imp"), !(imp > 0)); marca($("d-ven"), !v); marca($("d-hoy"), !h); marca($("d-tipo"), !(t === null || t >= 0));
+    var r = (imp > 0 && v && h && (t === null || t >= 0)) ? K.demora(imp, v, h, t, $("d-comp").checked) : null;
     if (!r) { $("r-demora").hidden = true; msg("m-demora", "Revisa los campos marcados: importe mayor que 0, dos fechas válidas y un tipo de 0 o más.", true); return; }
     $("k-dias").textContent = r.vencida ? String(r.dias) : "0";
     $("k-dint").textContent = e(r.interes);
     $("k-dtot").textContent = e(r.total);
+    $("d-aviso").textContent = r.avisos.join(" "); $("d-aviso").hidden = !r.avisos.length;
+    $("d-tramos").textContent = r.tramos.length ? "Tramos: " + window.TIPOS.describe(r.tramos) + "." : ""; $("d-tramos").hidden = !r.tramos.length;
     $("r-demora").hidden = false;
     msg("m-demora", r.vencida ? "Interés " + e(r.interes) + (r.compensacion ? " más " + e(r.compensacion) + " de compensación." : ".") : "La factura no está vencida a esa fecha: no hay interés.", false);
   });

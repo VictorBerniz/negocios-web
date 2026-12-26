@@ -191,6 +191,7 @@ https://victorberniz.github.io/negocios-web/3-software-nicho/landing/guias/reser
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/hoja-seguimiento-cobros.html
 https://victorberniz.github.io/negocios-web/3-software-nicho/landing/preguntas-frecuentes.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/
+https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/archivo.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/01-ficha-res060-fm-resolucion-3-diciembre-2026.html
 https://victorberniz.github.io/negocios-web/4-newsletter-sector/landing/articulos/02-multiplicador-bomba-de-calor-cae-coeficientes-cupo-plazos.html
